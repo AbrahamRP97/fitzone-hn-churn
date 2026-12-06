@@ -1,0 +1,1259 @@
+id_miembro,nombre_completo,fecha_corte,genero,edad,canal_registro,nombre_plan,nombre_sucursal,antiguedad_dias,visitas_30d,cambio_visitas,visitas_semana,dias_sin_visita,pct_clase_grupal,pct_pagos_atrasados,prob,nivel
+1,Juan Mejía,2026-10-31,M,20,Web,Mensual,FitZone Circunvalación,253,11,1,2.88,3,0.462,0.0,0.2768593264630583,Bajo
+3,Ana Hernández,2026-10-31,F,46,App,Anual,FitZone Norte,342,8,0,3.34,3,0.025,0.0,0.0723222738546026,Bajo
+4,Karla Ramírez,2026-10-31,F,28,App,Mensual,FitZone Centro,659,11,-4,3.38,2,0.921,0.409,0.0568654527579609,Bajo
+7,Luis Aguilar,2026-10-31,M,39,App,Trimestral,FitZone Los Próceres,242,5,-2,1.68,18,0.81,0.333,0.4042322152692358,Medio
+8,Nicole Hernández,2026-10-31,F,36,Web,Trimestral,FitZone Circunvalación,456,11,-6,3.09,1,0.582,0.333,0.1046856547545692,Bajo
+9,Óscar Hernández,2026-10-31,M,31,Recepción,Mensual,FitZone Centro,262,11,-4,3.34,3,0.232,0.111,0.2449349538527347,Bajo
+10,Nicole Martínez,2026-10-31,F,26,App,Anual,FitZone Circunvalación,435,7,3,1.87,6,0.698,0.0,0.0845366088520359,Bajo
+11,Karla Zelaya,2026-10-31,F,32,Web,Mensual,FitZone La Ceiba,171,16,2,3.56,1,0.655,0.0,0.221465077960997,Bajo
+12,José Sierra,2026-10-31,M,17,App,Mensual,FitZone Norte,597,12,-6,3.52,2,0.557,0.15,0.0619992022746948,Bajo
+15,Mario Murillo,2026-10-31,M,41,App,Anual,FitZone La Ceiba,528,20,8,3.54,2,0.236,0.0,0.0273522020517448,Bajo
+17,Jorge Sierra,2026-10-31,M,26,Recepción,Trimestral,FitZone La Ceiba,194,8,1,1.59,3,0.205,0.333,0.4610895211261715,Medio
+18,Andrea Euceda,2026-10-31,F,26,Recepción,Anual,FitZone Centro,213,11,-5,2.73,2,0.301,1.0,0.2039613386910077,Bajo
+19,Ricardo Rodríguez,2026-10-31,M,24,App,Estudiante,FitZone Los Próceres,289,8,-4,2.13,2,0.443,0.2,0.3044464050296586,Bajo
+20,Fernando Ramírez,2026-10-31,M,29,App,Trimestral,FitZone La Ceiba,180,15,-6,3.5,2,0.367,0.0,0.1451586856524072,Bajo
+21,Karla Euceda,2026-10-31,F,28,Web,Mensual,FitZone Norte,539,4,2,0.65,2,0.26,0.167,0.3715116542756915,Bajo
+23,Ana Andino,2026-10-31,F,17,Web,Mensual,FitZone Norte,235,16,4,3.43,3,0.183,0.0,0.2533027803827262,Bajo
+24,Lourdes Banegas,2026-10-31,F,29,Recepción,Mensual,FitZone Circunvalación,141,10,2,2.83,1,0.123,0.0,0.3960977129735321,Bajo
+25,Nicole Fúnez,2026-10-31,F,35,Recepción,Anual,FitZone Circunvalación,510,7,-1,2.07,12,0.377,0.0,0.089199783158786,Bajo
+26,Edgardo Sierra,2026-10-31,M,31,Recepción,Mensual,FitZone Centro,287,9,-2,3.39,2,0.417,0.1,0.2193315893101129,Bajo
+27,Edgardo Ramírez,2026-10-31,M,31,App,Mensual,FitZone Los Próceres,145,7,-3,1.59,6,0.121,0.2,0.5565687109176812,Alto
+29,Ricardo Zelaya,2026-10-31,M,33,Recepción,Mensual,FitZone Centro,442,10,8,2.49,5,0.28,0.333,0.2860056895609866,Bajo
+30,Gabriela Sierra,2026-10-31,F,33,Recepción,Mensual,FitZone Norte,231,10,2,1.88,5,0.355,0.25,0.4652298341345169,Medio
+32,Valeria Fúnez,2026-10-31,F,39,Recepción,Mensual,FitZone Norte,284,14,0,3.2,1,0.346,0.1,0.2208223978443041,Bajo
+34,Gabriela Rodríguez,2026-10-31,F,31,Web,Mensual,FitZone Los Próceres,155,13,-5,3.48,2,0.286,0.0,0.2679443931595412,Bajo
+36,Daniela Fúnez,2026-10-31,F,38,Recepción,Trimestral,FitZone Centro,259,14,-1,3.57,2,0.106,0.0,0.159201338024141,Bajo
+38,Kevin Martínez,2026-10-31,M,34,Recepción,Anual,FitZone Los Próceres,265,14,0,2.3,7,0.425,0.0,0.1266732986169942,Bajo
+39,Luis Euceda,2026-10-31,M,17,App,Mensual,FitZone Centro,611,13,1,3.18,4,0.104,0.0,0.0894583062720877,Bajo
+40,Juan Fúnez,2026-10-31,M,40,App,Trimestral,FitZone Centro,636,9,-6,2.52,1,0.594,0.25,0.0640977876116826,Bajo
+42,Allan Sierra,2026-10-31,M,32,App,Mensual,FitZone Los Próceres,273,10,1,2.18,2,0.365,0.3,0.3456654337110104,Bajo
+45,Valeria Paz,2026-10-31,F,21,App,Mensual,FitZone Centro,180,2,-1,0.97,2,0.36,0.167,0.576282726321639,Alto
+50,Alejandra López,2026-10-31,F,34,Web,Anual,FitZone Centro,305,19,8,3.44,1,0.14,0.0,0.0723951048183379,Bajo
+51,Edgardo Ramírez,2026-10-31,M,34,Recepción,Mensual,FitZone La Ceiba,343,10,0,2.71,1,0.098,0.25,0.2881263066315838,Bajo
+52,Daniela Andino,2026-10-31,F,30,App,Mensual,FitZone Circunvalación,649,7,-7,2.89,2,0.347,0.227,0.0882920252141489,Bajo
+53,Jorge Banegas,2026-10-31,M,39,Recepción,Mensual,FitZone Centro,633,14,-9,3.76,2,0.2,0.045,0.0576443245260687,Bajo
+55,Andrea Mejía,2026-10-31,F,36,App,Trimestral,FitZone Los Próceres,81,6,5,1.04,2,0.667,0.0,0.4907470293835569,Medio
+59,Edgardo Cruz,2026-10-31,M,20,App,Mensual,FitZone Los Próceres,391,12,-5,3.53,4,0.228,0.143,0.1428941173064896,Bajo
+60,Héctor Mejía,2026-10-31,M,44,App,Anual,FitZone La Ceiba,513,15,4,2.63,1,0.425,0.0,0.0400128023498949,Bajo
+61,Kevin Euceda,2026-10-31,M,26,Recepción,Trimestral,FitZone Centro,262,6,-9,2.48,4,0.613,0.0,0.2096283732184448,Bajo
+62,Héctor Aguilar,2026-10-31,M,21,Recepción,Trimestral,FitZone Circunvalación,371,13,-2,3.19,1,0.178,0.4,0.160190433373718,Bajo
+65,Mario Hernández,2026-10-31,M,30,App,Trimestral,FitZone Circunvalación,161,11,-3,2.74,9,0.143,0.0,0.2891672153468863,Bajo
+66,Daniela Mejía,2026-10-31,F,33,App,Trimestral,FitZone La Ceiba,413,11,0,2.34,5,0.326,0.0,0.1528491006202622,Bajo
+68,Paola López,2026-10-31,F,39,App,Trimestral,FitZone Norte,392,11,-4,2.77,7,0.11,0.2,0.1663211923646906,Bajo
+69,Valeria Sierra,2026-10-31,F,26,App,Trimestral,FitZone Centro,252,8,-4,2.86,9,0.301,0.0,0.2177446296389721,Bajo
+71,Roberto López,2026-10-31,M,20,App,Trimestral,FitZone Los Próceres,449,16,-4,3.93,1,0.361,0.0,0.0529352343457672,Bajo
+72,Sofía Aguilar,2026-10-31,F,41,App,Mensual,FitZone Los Próceres,378,13,-1,2.98,3,0.05,0.077,0.1927867726523431,Bajo
+74,Juan Mejía,2026-10-31,M,30,Recepción,Mensual,FitZone Circunvalación,459,14,-5,3.72,1,0.336,0.125,0.1036983210356869,Bajo
+75,Ingrid Andino,2026-10-31,F,25,Web,Mensual,FitZone Los Próceres,462,19,-2,4.18,2,0.188,0.063,0.0859673182792598,Bajo
+76,José Ortez,2026-10-31,M,31,Web,Mensual,FitZone La Ceiba,286,5,-1,1.13,5,0.413,0.0,0.4792121294043855,Medio
+77,Francisco Cruz,2026-10-31,M,32,App,Anual,FitZone Circunvalación,431,10,1,1.64,1,0.545,0.5,0.1086796214914398,Bajo
+78,Francisco Cruz,2026-10-31,M,28,App,Mensual,FitZone Los Próceres,391,12,2,2.67,2,0.315,0.143,0.2025734823390025,Bajo
+79,Jorge Banegas,2026-10-31,M,24,Web,Mensual,FitZone Los Próceres,63,9,4,1.56,4,0.929,0.0,0.5428890275243569,Alto
+80,Wendy Martínez,2026-10-31,F,29,App,Trimestral,FitZone Los Próceres,295,11,-5,2.89,2,0.254,0.25,0.1774599473743197,Bajo
+81,Lourdes Hernández,2026-10-31,F,28,App,Trimestral,FitZone Circunvalación,301,8,1,2.12,4,0.451,0.0,0.2265223271975668,Bajo
+82,Lourdes Ortez,2026-10-31,F,17,Recepción,Estudiante,FitZone Los Próceres,617,18,4,4.1,2,0.501,0.143,0.0548065528629256,Bajo
+85,Ana Rodríguez,2026-10-31,F,27,Web,Trimestral,FitZone La Ceiba,265,1,-5,1.24,6,0.511,0.667,0.5028987340387324,Alto
+88,Karla Ramírez,2026-10-31,F,31,Web,Trimestral,FitZone Circunvalación,512,4,2,0.6,18,0.614,0.333,0.3937029364885227,Bajo
+90,Lourdes Andino,2026-10-31,F,19,App,Mensual,FitZone Los Próceres,69,2,-1,0.61,15,0.167,0.667,0.8362594337215262,Alto
+91,Francisco Mejía,2026-10-31,M,37,Recepción,Mensual,FitZone Circunvalación,100,5,1,1.19,2,0.118,0.0,0.6450855793170185,Alto
+98,Sofía Rodríguez,2026-10-31,F,28,Web,Mensual,FitZone Centro,187,27,12,4.83,1,0.667,0.0,0.1200681594766864,Bajo
+99,Fátima Castillo,2026-10-31,F,42,App,Anual,FitZone Los Próceres,337,14,1,3.55,2,0.591,0.0,0.0436633682928023,Bajo
+100,Valeria Flores,2026-10-31,F,31,App,Mensual,FitZone La Ceiba,249,17,0,4.3,3,0.242,0.0,0.1383841638265615,Bajo
+103,Alejandra Mejía,2026-10-31,F,20,App,Trimestral,FitZone Circunvalación,181,2,-2,1.28,14,1.0,0.333,0.4680975622961426,Medio
+104,Carlos Pineda,2026-10-31,M,46,Recepción,Mensual,FitZone Centro,309,8,0,1.29,3,0.702,0.182,0.4017062414697893,Medio
+105,Roberto Cálix,2026-10-31,M,21,App,Anual,FitZone Los Próceres,476,12,-8,3.25,10,0.163,0.5,0.0592232093775898,Bajo
+106,Luis Castillo,2026-10-31,M,25,App,Mensual,FitZone Circunvalación,170,11,2,2.92,1,0.31,0.167,0.3273148408370654,Bajo
+107,Ingrid Ramírez,2026-10-31,F,21,Recepción,Mensual,FitZone Circunvalación,409,14,2,2.89,1,0.509,0.143,0.1738828521479077,Bajo
+108,Ricardo Ramírez,2026-10-31,M,32,Recepción,Mensual,FitZone Norte,134,11,4,2.82,3,0.426,0.0,0.3816052783227055,Bajo
+109,Paola Euceda,2026-10-31,F,27,Recepción,Trimestral,FitZone Centro,215,10,3,2.15,2,0.288,0.333,0.3628315803639264,Bajo
+111,Paola Andino,2026-10-31,F,30,Web,Mensual,FitZone Circunvalación,431,2,-1,1.12,7,0.406,0.0,0.3944719103434622,Bajo
+112,Fernando Zelaya,2026-10-31,M,36,Recepción,Mensual,FitZone Circunvalación,478,9,1,2.69,2,0.136,0.0,0.1877247232000152,Bajo
+115,Allan Ramírez,2026-10-31,M,31,App,Mensual,FitZone La Ceiba,357,7,0,1.86,6,0.779,0.25,0.2989553554403291,Bajo
+116,Carlos López,2026-10-31,M,30,App,Anual,FitZone Los Próceres,326,17,7,3.52,1,0.165,0.0,0.0566826905822709,Bajo
+118,Claudia Reyes,2026-10-31,F,17,App,Estudiante,FitZone Circunvalación,446,3,-1,1.73,5,0.082,0.267,0.3377943614177688,Bajo
+121,Luis Zelaya,2026-10-31,M,30,App,Trimestral,FitZone Circunvalación,219,2,-5,1.57,2,0.224,0.0,0.3550328033763826,Bajo
+122,Jorge Zelaya,2026-10-31,M,17,Recepción,Trimestral,FitZone Los Próceres,207,9,-3,1.72,1,0.333,0.0,0.3306677287832065,Bajo
+123,Valeria Reyes,2026-10-31,F,17,App,Trimestral,FitZone Los Próceres,495,10,0,2.73,9,0.316,0.167,0.128901884428286,Bajo
+125,Allan Andino,2026-10-31,M,18,Recepción,Mensual,FitZone Norte,631,12,-7,3.89,2,0.615,0.045,0.0489989317091851,Bajo
+126,Carlos Banegas,2026-10-31,M,38,App,Mensual,FitZone La Ceiba,201,10,-6,2.79,1,0.463,0.143,0.271661040114575,Bajo
+127,Alejandra Cálix,2026-10-31,F,24,App,Mensual,FitZone Circunvalación,192,20,5,3.54,1,0.371,0.0,0.1977154412232568,Bajo
+132,Juan Hernández,2026-10-31,M,44,App,Mensual,FitZone Los Próceres,592,10,2,3.18,7,0.368,0.15,0.1082162953407558,Bajo
+133,Francisco Ortez,2026-10-31,M,44,Web,Trimestral,FitZone La Ceiba,88,17,3,4.22,1,0.321,0.0,0.1830358745001852,Bajo
+136,Sofía López,2026-10-31,F,19,Recepción,Anual,FitZone Norte,106,5,0,1.85,18,0.143,1.0,0.540893652356686,Alto
+138,Lesly Cálix,2026-10-31,F,17,App,Trimestral,FitZone Los Próceres,594,3,-1,1.3,14,0.045,0.286,0.2536854726118893,Bajo
+139,Mario Andino,2026-10-31,M,28,App,Mensual,FitZone Los Próceres,224,5,5,0.78,1,0.84,0.375,0.5367019782468013,Alto
+141,Alejandra Mejía,2026-10-31,F,30,App,Anual,FitZone Circunvalación,558,12,2,1.79,1,0.622,0.0,0.0469736261230147,Bajo
+142,Sofía López,2026-10-31,F,28,Web,Trimestral,FitZone La Ceiba,336,10,-2,4.48,3,0.274,0.0,0.0930534921404638,Bajo
+143,María Cálix,2026-10-31,F,18,App,Trimestral,FitZone La Ceiba,166,5,1,1.05,1,0.28,0.0,0.448502528117249,Medio
+144,Karla Pineda,2026-10-31,F,22,App,Mensual,FitZone Los Próceres,181,15,5,2.86,2,0.297,0.143,0.3180179768724148,Bajo
+145,Mario Aguilar,2026-10-31,M,20,Recepción,Trimestral,FitZone La Ceiba,531,6,2,0.83,3,0.381,0.167,0.2539204450096437,Bajo
+148,Fernando Murillo,2026-10-31,M,46,App,Mensual,FitZone Los Próceres,492,5,2,1.49,6,0.695,0.176,0.2581218666803556,Bajo
+149,Ingrid Zelaya,2026-10-31,F,41,Web,Mensual,FitZone Norte,620,17,4,3.39,1,0.393,0.286,0.0867381622924992,Bajo
+150,Juan Castillo,2026-10-31,M,22,Recepción,Anual,FitZone Circunvalación,165,9,-4,3.73,4,0.432,1.0,0.1694779887336355,Bajo
+151,Nicole Mejía,2026-10-31,F,38,App,Mensual,FitZone Circunvalación,130,13,2,2.85,5,0.151,0.6,0.4684314727838681,Medio
+152,Ana Ramírez,2026-10-31,F,19,Recepción,Mensual,FitZone Los Próceres,156,4,1,0.58,3,0.538,0.167,0.6536916812262661,Alto
+153,Edgardo Paz,2026-10-31,M,46,App,Anual,FitZone Circunvalación,642,10,-3,3.24,2,0.599,0.0,0.0189470202129735,Bajo
+155,Josué Mejía,2026-10-31,M,43,Recepción,Mensual,FitZone Los Próceres,416,5,0,1.63,3,0.268,0.071,0.3353088033844517,Bajo
+156,Sofía Pineda,2026-10-31,F,33,App,Trimestral,FitZone Norte,399,11,2,3.05,1,0.31,0.0,0.1144227320503629,Bajo
+157,Ingrid López,2026-10-31,F,23,App,Anual,FitZone Circunvalación,169,16,-3,3.81,2,0.174,0.0,0.0720836095163965,Bajo
+158,Edgardo Flores,2026-10-31,M,31,Recepción,Mensual,FitZone Circunvalación,108,5,1,1.1,2,0.882,0.25,0.5962514474447221,Alto
+159,Carlos Mejía,2026-10-31,M,41,Recepción,Trimestral,FitZone Los Próceres,226,13,0,2.63,5,0.329,0.333,0.2905032533503511,Bajo
+160,Ricardo Mejía,2026-10-31,M,27,App,Anual,FitZone Circunvalación,386,12,2,2.56,1,0.553,0.5,0.0828128376203919,Bajo
+161,Allan Andino,2026-10-31,M,37,Web,Mensual,FitZone Circunvalación,158,13,-2,3.54,6,0.313,0.0,0.2910423967873,Bajo
+162,Karla Euceda,2026-10-31,F,40,App,Anual,FitZone Circunvalación,367,4,-3,1.2,8,0.19,0.0,0.1717781307980049,Bajo
+163,Ana Fúnez,2026-10-31,F,16,App,Mensual,FitZone Los Próceres,269,10,3,2.11,2,0.827,0.222,0.3008255040647467,Bajo
+164,Josué Pineda,2026-10-31,M,19,App,Anual,FitZone Circunvalación,662,12,-8,3.97,4,0.619,0.0,0.0115766283410543,Bajo
+165,Valeria Rodríguez,2026-10-31,F,40,Recepción,Mensual,FitZone Norte,381,11,2,3.31,5,0.283,0.231,0.2159578691934788,Bajo
+166,José Zelaya,2026-10-31,M,26,App,Mensual,FitZone Centro,352,13,-3,2.59,1,0.677,0.167,0.1793485456797801,Bajo
+167,Fernando Castillo,2026-10-31,M,29,Recepción,Trimestral,FitZone Los Próceres,618,13,4,2.83,4,0.812,0.0,0.0615811164010578,Bajo
+168,José Rodríguez,2026-10-31,M,39,Web,Mensual,FitZone Norte,510,7,0,1.56,7,0.474,0.118,0.2764493040357751,Bajo
+170,María Hernández,2026-10-31,F,16,App,Estudiante,FitZone Los Próceres,240,7,1,1.43,4,0.347,0.25,0.478044495510867,Medio
+171,Lesly Fúnez,2026-10-31,F,39,App,Mensual,FitZone Circunvalación,468,14,-3,2.69,2,0.217,0.0,0.1377907479619941,Bajo
+172,Josué Andino,2026-10-31,M,15,Recepción,Mensual,FitZone Centro,236,15,7,2.61,3,0.716,0.5,0.3560597602615752,Bajo
+174,Héctor Ortez,2026-10-31,M,17,Recepción,Trimestral,FitZone Circunvalación,409,17,-2,3.75,3,0.297,0.0,0.0816851308374377,Bajo
+178,Héctor Euceda,2026-10-31,M,23,Recepción,Trimestral,FitZone Norte,197,14,9,2.56,1,0.347,0.333,0.3237245180421245,Bajo
+179,Fernando Ortez,2026-10-31,M,45,Recepción,Anual,FitZone Los Próceres,219,13,-5,3.32,3,0.433,0.0,0.082033245074875,Bajo
+180,Mario Aguilar,2026-10-31,M,43,App,Anual,FitZone Los Próceres,151,19,1,3.8,2,0.329,0.0,0.0708793349015586,Bajo
+181,Jorge Cruz,2026-10-31,M,52,App,Mensual,FitZone Norte,390,4,-9,1.6,3,0.135,0.077,0.3084986965334588,Bajo
+182,Lesly Fúnez,2026-10-31,F,27,App,Mensual,FitZone Circunvalación,103,9,3,1.63,1,0.542,0.25,0.5237045120118646,Alto
+184,Paola Aguilar,2026-10-31,F,28,App,Mensual,FitZone Centro,91,6,-6,2.08,9,0.519,0.5,0.5594803034978675,Alto
+189,Héctor Mejía,2026-10-31,M,17,Recepción,Anual,FitZone Circunvalación,526,8,6,2.06,3,0.316,0.0,0.077348979770791,Bajo
+190,Edgardo Zelaya,2026-10-31,M,29,Web,Mensual,FitZone Centro,197,7,2,1.78,10,0.02,0.0,0.5655924453979001,Alto
+191,Jorge Cruz,2026-10-31,M,36,Recepción,Trimestral,FitZone Los Próceres,251,8,3,1.48,2,0.34,0.0,0.3587603328664184,Bajo
+193,Óscar Flores,2026-10-31,M,38,App,Mensual,FitZone Los Próceres,544,6,-5,1.74,1,0.43,0.105,0.1748729510459112,Bajo
+195,Francisco Fúnez,2026-10-31,M,43,Recepción,Mensual,FitZone Circunvalación,426,10,5,2.05,2,0.448,0.133,0.2645622431510702,Bajo
+196,Kevin Reyes,2026-10-31,M,28,App,Trimestral,FitZone Circunvalación,159,2,-4,0.84,26,0.579,0.5,0.6809819911508651,Alto
+198,Luis Ramírez,2026-10-31,M,33,App,Trimestral,FitZone Circunvalación,176,11,2,2.03,1,0.039,0.0,0.3319450947357668,Bajo
+199,María Fúnez,2026-10-31,F,30,App,Mensual,FitZone Circunvalación,170,17,9,2.8,1,0.176,0.0,0.323425920980999,Bajo
+201,Carlos Cruz,2026-10-31,M,17,App,Anual,FitZone Norte,68,12,-3,3.4,1,0.333,0.0,0.1158819061165179,Bajo
+202,Juan Pineda,2026-10-31,M,21,App,Trimestral,FitZone La Ceiba,379,13,2,2.07,3,0.107,0.4,0.2377653206897375,Bajo
+203,Roberto Pineda,2026-10-31,M,30,Recepción,Mensual,FitZone Los Próceres,489,14,3,3.02,3,0.1,0.412,0.1942323240995311,Bajo
+207,Héctor Martínez,2026-10-31,M,40,App,Anual,FitZone Norte,135,12,2,2.64,3,0.647,0.0,0.1271063795991811,Bajo
+208,Ricardo Castillo,2026-10-31,M,42,App,Anual,FitZone Los Próceres,287,8,-4,2.46,4,0.554,0.0,0.0919430447556978,Bajo
+209,Sofía Aguilar,2026-10-31,F,39,App,Mensual,FitZone Los Próceres,330,15,3,2.35,2,0.171,0.091,0.2603419417100606,Bajo
+210,Claudia Cruz,2026-10-31,F,27,Recepción,Mensual,FitZone Centro,92,8,2,1.83,6,0.75,0.5,0.5983873736274098,Alto
+211,Sofía Euceda,2026-10-31,F,29,App,Mensual,FitZone Los Próceres,381,12,3,2.44,2,0.158,0.231,0.2544845814007268,Bajo
+212,Josué Sierra,2026-10-31,M,30,Recepción,Mensual,FitZone Circunvalación,90,8,-6,3.11,4,0.225,0.0,0.3904278785868066,Bajo
+213,Allan Fúnez,2026-10-31,M,18,App,Estudiante,FitZone Centro,198,13,0,3.29,2,0.269,0.0,0.2414282412858603,Bajo
+216,Nicole Hernández,2026-10-31,F,39,App,Mensual,FitZone Circunvalación,68,12,1,2.78,2,0.519,0.0,0.3653650034599268,Bajo
+218,Gabriela Castillo,2026-10-31,F,17,Recepción,Anual,FitZone Circunvalación,497,5,-5,1.58,3,0.339,0.5,0.1224334492611996,Bajo
+220,Paola Hernández,2026-10-31,F,40,Web,Mensual,FitZone La Ceiba,343,11,-7,3.59,1,0.528,0.0,0.1391606596678689,Bajo
+221,Claudia Rodríguez,2026-10-31,F,24,Recepción,Anual,FitZone Circunvalación,396,6,2,2.09,1,0.466,0.0,0.0990142754615591,Bajo
+222,Lesly López,2026-10-31,F,39,Recepción,Trimestral,FitZone La Ceiba,127,6,2,1.16,5,0.571,0.0,0.4945815686293726,Medio
+223,Fátima Euceda,2026-10-31,F,32,Web,Anual,FitZone Circunvalación,435,6,-1,1.74,2,0.102,0.0,0.1190946744535405,Bajo
+224,Kevin Castillo,2026-10-31,M,26,App,Anual,FitZone Circunvalación,264,8,-3,2.63,3,0.323,0.0,0.1016250266390219,Bajo
+229,Daniela Reyes,2026-10-31,F,40,App,Mensual,FitZone La Ceiba,177,13,0,3.48,2,0.341,0.167,0.2542818947313224,Bajo
+230,Roberto Cálix,2026-10-31,M,24,App,Trimestral,FitZone Los Próceres,230,7,0,0.97,9,0.719,0.0,0.385562765660884,Bajo
+231,Roberto Pineda,2026-10-31,M,37,App,Mensual,FitZone Los Próceres,133,4,-7,2.05,12,0.154,0.2,0.5525315636889022,Alto
+232,Fernando Murillo,2026-10-31,M,30,Web,Trimestral,FitZone Norte,197,24,0,4.3,1,0.355,0.0,0.1033237232365667,Bajo
+233,Lesly Pineda,2026-10-31,F,20,Recepción,Trimestral,FitZone Los Próceres,84,2,-1,0.75,19,0.111,0.0,0.7253630268532241,Alto
+234,Ricardo Castillo,2026-10-31,M,36,Recepción,Mensual,FitZone La Ceiba,153,15,1,4.07,1,0.303,0.0,0.2202825400789927,Bajo
+237,Carlos López,2026-10-31,M,43,App,Trimestral,FitZone Los Próceres,116,10,-5,3.32,2,0.655,0.0,0.1868397715922876,Bajo
+239,Lourdes Pineda,2026-10-31,F,22,App,Mensual,FitZone Norte,198,13,5,3.04,4,0.302,0.286,0.3319668410668654,Bajo
+240,Valeria Zelaya,2026-10-31,F,24,Web,Mensual,FitZone Los Próceres,529,11,-5,2.9,2,0.091,0.333,0.1644236944087145,Bajo
+241,Edgardo Rodríguez,2026-10-31,M,29,Recepción,Mensual,FitZone Los Próceres,90,9,-9,3.66,1,0.723,0.333,0.2916591993424153,Bajo
+242,Kevin Paz,2026-10-31,M,35,Recepción,Mensual,FitZone Norte,207,10,0,2.33,2,0.116,0.143,0.4181631144971232,Medio
+243,Valeria Euceda,2026-10-31,F,31,Web,Mensual,FitZone Los Próceres,510,17,10,3.24,5,0.208,0.353,0.174475161646381,Bajo
+244,Francisco Pineda,2026-10-31,M,15,App,Estudiante,FitZone Centro,139,3,1,1.16,18,0.565,0.2,0.6714981435678703,Alto
+245,Andrea Reyes,2026-10-31,F,16,Recepción,Estudiante,FitZone La Ceiba,271,8,-3,2.56,3,0.465,0.3,0.3306084365222684,Bajo
+247,Fernando Cálix,2026-10-31,M,19,Recepción,Trimestral,FitZone Centro,226,5,-9,1.64,11,0.132,0.333,0.4644789093633559,Medio
+248,Mario Cruz,2026-10-31,M,24,Recepción,Mensual,FitZone Norte,250,15,0,3.5,6,0.376,0.111,0.2349779792040008,Bajo
+249,Miguel Martínez,2026-10-31,M,27,Recepción,Mensual,FitZone Norte,64,10,-5,3.17,4,0.241,0.0,0.3946850470006922,Bajo
+250,Sofía López,2026-10-31,F,33,Web,Trimestral,FitZone Norte,566,13,-3,3.82,1,0.259,0.143,0.0571025505673065,Bajo
+252,Claudia Aguilar,2026-10-31,F,34,App,Mensual,FitZone Centro,312,11,-3,2.42,3,0.62,0.273,0.2494701647627749,Bajo
+253,Daniela Martínez,2026-10-31,F,50,App,Mensual,FitZone Los Próceres,630,1,-3,0.89,6,0.413,0.333,0.2710918469318753,Bajo
+256,Andrea Andino,2026-10-31,F,16,Recepción,Mensual,FitZone Los Próceres,168,13,-7,3.25,1,0.218,0.0,0.2686074412510008,Bajo
+259,Ricardo Flores,2026-10-31,M,39,Recepción,Mensual,FitZone Circunvalación,101,12,-9,3.88,3,0.429,0.25,0.2778019766098718,Bajo
+260,Héctor Ortez,2026-10-31,M,30,Web,Trimestral,FitZone Norte,666,7,3,1.39,3,0.583,0.25,0.1402908387674821,Bajo
+261,María Castillo,2026-10-31,F,39,Web,Mensual,FitZone Circunvalación,379,8,0,1.81,2,0.469,0.308,0.339578655444686,Bajo
+262,Miguel Fúnez,2026-10-31,M,30,Recepción,Mensual,FitZone Norte,222,8,-1,2.11,1,0.881,0.0,0.3183918943448607,Bajo
+264,Ana Murillo,2026-10-31,F,42,App,Mensual,FitZone Centro,137,6,-4,1.64,2,0.313,0.2,0.5082814783023103,Alto
+265,Lourdes Ramírez,2026-10-31,F,23,App,Trimestral,FitZone Los Próceres,114,14,-2,3.44,1,0.446,0.0,0.1841689336198487,Bajo
+268,Gabriela Banegas,2026-10-31,F,39,App,Mensual,FitZone La Ceiba,501,14,3,3.44,1,0.106,0.059,0.1092866487730868,Bajo
+269,Héctor Pineda,2026-10-31,M,21,Recepción,Trimestral,FitZone Circunvalación,285,16,-4,3.17,3,0.171,0.0,0.1559265921463223,Bajo
+270,Lourdes Zelaya,2026-10-31,F,24,App,Trimestral,FitZone Los Próceres,165,7,-6,2.25,3,0.245,0.0,0.2978870878585808,Bajo
+271,Ingrid López,2026-10-31,F,37,Recepción,Mensual,FitZone Los Próceres,463,8,-3,3.01,2,0.221,0.063,0.1668043588948204,Bajo
+273,Luis Mejía,2026-10-31,M,40,Recepción,Trimestral,FitZone Norte,213,12,4,1.84,2,0.375,0.0,0.3272697614588076,Bajo
+274,Wendy Sierra,2026-10-31,F,24,App,Trimestral,FitZone Circunvalación,429,14,-4,3.36,2,0.209,0.2,0.0938198485781987,Bajo
+277,Andrea Cálix,2026-10-31,F,37,Recepción,Mensual,FitZone Circunvalación,539,18,8,3.21,1,0.381,0.056,0.1066120078617121,Bajo
+278,Óscar Hernández,2026-10-31,M,16,Web,Anual,FitZone Circunvalación,354,14,-1,3.92,3,0.177,0.0,0.0505351513820432,Bajo
+279,Ingrid Mejía,2026-10-31,F,30,App,Anual,FitZone Los Próceres,467,16,-1,3.7,3,0.53,0.0,0.0259568881964442,Bajo
+280,Francisco Fúnez,2026-10-31,M,20,App,Trimestral,FitZone La Ceiba,204,12,-4,2.85,1,0.53,0.0,0.1745668116152874,Bajo
+281,Allan Mejía,2026-10-31,M,37,Recepción,Mensual,FitZone Centro,268,18,1,4.02,1,0.305,0.111,0.1631218532980062,Bajo
+282,Andrea Andino,2026-10-31,F,20,App,Mensual,FitZone Circunvalación,118,16,-3,3.74,3,0.365,0.0,0.2262760411946654,Bajo
+283,Sofía Martínez,2026-10-31,F,42,App,Mensual,FitZone Los Próceres,330,15,4,2.59,2,0.098,0.455,0.2993764419500241,Bajo
+285,Nicole Pineda,2026-10-31,F,17,App,Anual,FitZone La Ceiba,69,12,-7,3.75,6,0.216,0.0,0.1116806481756352,Bajo
+286,Mario Pineda,2026-10-31,M,57,App,Mensual,FitZone Circunvalación,142,5,-4,2.12,2,0.372,0.2,0.4495205744107498,Medio
+287,Ingrid Sierra,2026-10-31,F,25,Web,Mensual,FitZone Los Próceres,268,9,4,0.91,9,0.829,0.222,0.5275193587872031,Alto
+288,Carlos Paz,2026-10-31,M,35,App,Mensual,FitZone Los Próceres,561,5,1,1.58,16,0.244,0.263,0.3126425887962086,Bajo
+289,Óscar Hernández,2026-10-31,M,29,App,Mensual,FitZone Norte,333,15,4,2.82,1,0.06,0.083,0.2275459204815714,Bajo
+291,Mario Cálix,2026-10-31,M,33,App,Mensual,FitZone Los Próceres,218,10,-5,3.21,1,0.49,0.125,0.2246212092879184,Bajo
+293,Wendy Ortez,2026-10-31,F,17,Recepción,Mensual,FitZone Norte,484,15,-1,3.08,1,0.155,0.235,0.1496302514940327,Bajo
+297,Claudia López,2026-10-31,F,31,App,Mensual,FitZone Los Próceres,130,11,-1,3.02,5,0.25,0.0,0.3404145512332596,Bajo
+298,Lesly Hernández,2026-10-31,F,43,App,Mensual,FitZone Circunvalación,526,5,-1,1.08,2,0.247,0.444,0.3224877376738546,Bajo
+299,Ingrid Euceda,2026-10-31,F,30,Recepción,Mensual,FitZone Los Próceres,653,15,0,3.26,10,0.359,0.182,0.0941480902770411,Bajo
+302,Allan Castillo,2026-10-31,M,37,App,Mensual,FitZone Los Próceres,146,7,-2,2.49,6,0.442,0.4,0.4525885454071398,Medio
+303,Luis Castillo,2026-10-31,M,16,App,Mensual,FitZone Centro,126,14,8,2.72,1,0.0,0.0,0.4006071137938105,Medio
+304,Óscar Reyes,2026-10-31,M,30,Web,Mensual,FitZone Los Próceres,596,19,8,3.27,1,0.299,0.1,0.0932764502181228,Bajo
+305,Óscar Cálix,2026-10-31,M,34,Recepción,Trimestral,FitZone Circunvalación,256,3,-3,0.85,9,0.323,0.667,0.587376258857821,Alto
+306,Edgardo Banegas,2026-10-31,M,21,Recepción,Trimestral,FitZone Los Próceres,183,17,-5,4.86,1,0.118,0.0,0.1017685551947343,Bajo
+307,Wendy Hernández,2026-10-31,F,23,App,Anual,FitZone La Ceiba,75,16,6,3.27,1,0.686,0.0,0.1078504276864857,Bajo
+308,Valeria Paz,2026-10-31,F,20,Web,Mensual,FitZone Centro,62,7,-1,1.81,3,0.375,0.667,0.6740504820626948,Alto
+309,Roberto Martínez,2026-10-31,M,20,Web,Anual,FitZone Los Próceres,199,7,-16,3.17,1,0.367,0.0,0.0891466559534734,Bajo
+310,Lourdes Hernández,2026-10-31,F,23,Recepción,Anual,FitZone Centro,433,7,-1,2.09,5,0.341,0.0,0.0958170573171997,Bajo
+312,Héctor Cálix,2026-10-31,M,23,App,Mensual,FitZone Circunvalación,255,21,8,3.65,1,0.459,0.0,0.1575487699171073,Bajo
+314,Sofía López,2026-10-31,F,34,Recepción,Mensual,FitZone Circunvalación,93,6,2,1.51,7,0.1,0.25,0.6862862833123484,Alto
+315,Valeria Martínez,2026-10-31,F,20,Recepción,Anual,FitZone Norte,72,10,-3,2.63,17,0.259,0.0,0.2643034180800283,Bajo
+316,Valeria Castillo,2026-10-31,F,48,Recepción,Mensual,FitZone La Ceiba,180,5,1,1.44,2,0.703,0.0,0.4794017548277491,Medio
+318,Valeria Murillo,2026-10-31,F,17,Recepción,Estudiante,FitZone Los Próceres,318,12,-8,4.09,4,0.22,0.091,0.1490272152339357,Bajo
+319,Josué Murillo,2026-10-31,M,29,App,Anual,FitZone La Ceiba,462,13,-10,4.26,2,0.107,0.0,0.0227045088897888,Bajo
+326,Josué Ortez,2026-10-31,M,36,App,Mensual,FitZone Centro,345,7,-2,1.77,13,0.31,0.25,0.4059627300806784,Medio
+327,Claudia Cruz,2026-10-31,F,28,App,Anual,FitZone Circunvalación,154,10,-3,2.91,1,0.094,0.0,0.1272114986734341,Bajo
+328,Fernando Reyes,2026-10-31,M,26,App,Mensual,FitZone Circunvalación,173,6,4,1.01,1,0.4,0.5,0.6173370991183504,Alto
+330,Luis Mejía,2026-10-31,M,36,App,Mensual,FitZone Los Próceres,153,7,-7,2.7,11,0.305,0.0,0.3851470335577699,Bajo
+331,Josué Castillo,2026-10-31,M,31,Recepción,Mensual,FitZone Circunvalación,479,9,-2,2.72,2,0.441,0.0,0.1551895077093628,Bajo
+332,Alejandra Mejía,2026-10-31,F,44,Web,Anual,FitZone Los Próceres,80,7,-2,1.75,7,0.3,0.0,0.3053145132285729,Bajo
+333,Josué Castillo,2026-10-31,M,27,App,Mensual,FitZone Norte,178,6,-4,2.08,3,0.358,0.167,0.4205259764881455,Medio
+334,Karla Ramírez,2026-10-31,F,16,App,Mensual,FitZone Centro,189,3,0,0.63,1,0.706,0.286,0.5741690218866339,Alto
+335,Óscar Banegas,2026-10-31,M,33,App,Trimestral,FitZone Circunvalación,211,12,-4,3.91,1,0.415,0.333,0.1455276417848349,Bajo
+336,Allan Cruz,2026-10-31,M,35,Web,Anual,FitZone Norte,84,6,-5,1.83,6,0.727,1.0,0.3840156847822688,Bajo
+337,María Flores,2026-10-31,F,26,Recepción,Anual,FitZone La Ceiba,83,13,5,2.7,1,0.25,0.0,0.1901485568552021,Bajo
+338,Carlos Banegas,2026-10-31,M,32,App,Mensual,FitZone Los Próceres,62,10,-3,2.82,2,0.44,0.667,0.479376058407753,Medio
+340,Roberto Mejía,2026-10-31,M,40,Recepción,Mensual,FitZone Norte,389,15,8,3.24,1,0.2,0.154,0.1985059547812179,Bajo
+341,Nicole Ramírez,2026-10-31,F,25,App,Mensual,FitZone La Ceiba,127,5,0,1.54,16,0.25,0.2,0.6516358779762795,Alto
+342,Francisco Fúnez,2026-10-31,M,31,App,Mensual,FitZone Centro,183,11,-7,3.63,2,0.379,0.143,0.2177419217754073,Bajo
+343,Karla Fúnez,2026-10-31,F,31,Recepción,Mensual,FitZone Los Próceres,81,12,0,3.54,2,0.317,0.333,0.3827718103045333,Bajo
+344,María Fúnez,2026-10-31,F,30,Web,Estudiante,FitZone Los Próceres,415,3,-9,1.5,8,0.191,0.143,0.3777139770571731,Bajo
+345,Fátima Cruz,2026-10-31,F,21,Recepción,Mensual,FitZone La Ceiba,192,10,1,2.08,3,0.053,0.143,0.4777042697373211,Medio
+349,Luis Cruz,2026-10-31,M,25,Recepción,Anual,FitZone La Ceiba,466,10,-1,2.58,3,0.477,0.0,0.0584295706535452,Bajo
+350,Francisco Sierra,2026-10-31,M,18,Recepción,Estudiante,FitZone La Ceiba,283,6,1,0.77,1,0.194,0.3,0.5676151629371831,Alto
+351,Gabriela Ramírez,2026-10-31,F,32,App,Mensual,FitZone Centro,144,3,-3,1.41,11,0.034,0.0,0.613886063000238,Alto
+353,José Castillo,2026-10-31,M,23,Web,Anual,FitZone Los Próceres,439,8,-2,1.75,8,0.5,0.0,0.1060173900211672,Bajo
+354,Jorge Martínez,2026-10-31,M,31,App,Mensual,FitZone Los Próceres,157,11,-8,3.25,8,0.781,0.333,0.2780607702360126,Bajo
+355,Andrea Cálix,2026-10-31,F,23,App,Anual,FitZone Norte,201,2,-7,1.39,3,0.4,0.0,0.2034314793683107,Bajo
+357,Héctor Aguilar,2026-10-31,M,33,App,Mensual,FitZone Centro,363,8,-11,3.3,3,0.825,0.077,0.1216182804246696,Bajo
+359,Fernando Ramírez,2026-10-31,M,29,Web,Anual,FitZone Circunvalación,253,15,1,2.88,1,0.106,0.0,0.1059499749549114,Bajo
+360,Nicole López,2026-10-31,F,29,Recepción,Trimestral,FitZone Circunvalación,639,4,-2,2.21,6,0.119,0.125,0.1304235415784136,Bajo
+363,José Aguilar,2026-10-31,M,33,App,Trimestral,FitZone La Ceiba,66,8,-1,2.12,2,0.4,0.0,0.3767320008325763,Bajo
+365,Sofía Cálix,2026-10-31,F,35,App,Trimestral,FitZone Norte,75,13,6,2.8,1,0.7,0.0,0.2650511848648475,Bajo
+367,José Euceda,2026-10-31,M,17,Recepción,Mensual,FitZone Norte,135,3,-6,1.71,9,0.576,0.6,0.6287626337393378,Alto
+368,Mario Flores,2026-10-31,M,42,Recepción,Mensual,FitZone Los Próceres,531,8,-3,2.94,2,0.018,0.111,0.1584307175825914,Bajo
+369,Valeria Aguilar,2026-10-31,F,38,Recepción,Mensual,FitZone La Ceiba,205,7,-2,1.84,8,0.241,0.286,0.5334585008476996,Alto
+370,Fátima Murillo,2026-10-31,F,35,Recepción,Mensual,FitZone Centro,553,16,5,3.76,1,0.36,0.211,0.0904327239200756,Bajo
+371,Andrea Castillo,2026-10-31,F,34,App,Trimestral,FitZone Norte,240,3,-3,1.17,14,0.175,0.333,0.5244846636099216,Alto
+372,Héctor Cruz,2026-10-31,M,41,App,Trimestral,FitZone Los Próceres,237,7,0,1.65,2,0.143,0.0,0.3338369966737861,Bajo
+374,Valeria Euceda,2026-10-31,F,37,App,Mensual,FitZone La Ceiba,132,8,-6,3.39,2,0.438,0.2,0.2907753272504607,Bajo
+376,Daniela Cálix,2026-10-31,F,39,Recepción,Mensual,FitZone Centro,72,3,-5,1.26,7,0.308,0.333,0.703208900354853,Alto
+377,Ricardo Hernández,2026-10-31,M,27,Web,Trimestral,FitZone Los Próceres,87,5,0,1.37,4,0.471,0.0,0.5142105039389107,Alto
+378,Fernando Pineda,2026-10-31,M,37,Recepción,Mensual,FitZone Los Próceres,62,4,-3,1.35,11,0.75,0.333,0.6792015723174643,Alto
+382,Kevin Mejía,2026-10-31,M,46,Web,Trimestral,FitZone Circunvalación,590,10,1,2.78,4,0.628,0.286,0.0935039459076245,Bajo
+383,Lourdes Zelaya,2026-10-31,F,15,App,Anual,FitZone Norte,251,17,0,3.37,3,0.215,0.0,0.0693395659008696,Bajo
+387,Paola Ramírez,2026-10-31,F,41,App,Trimestral,FitZone Circunvalación,338,10,-3,2.82,4,0.434,0.0,0.1432943490179904,Bajo
+388,Claudia Sierra,2026-10-31,F,24,Web,Estudiante,FitZone La Ceiba,114,14,5,2.95,2,0.521,0.25,0.3954988257008692,Bajo
+389,Lourdes López,2026-10-31,F,19,Web,Mensual,FitZone La Ceiba,419,16,8,2.82,1,0.024,0.071,0.2183509781567073,Bajo
+390,Nicole Cruz,2026-10-31,F,38,Recepción,Mensual,FitZone Norte,561,12,-4,3.23,3,0.309,0.105,0.1040668410099247,Bajo
+391,Kevin Pineda,2026-10-31,M,40,App,Mensual,FitZone La Ceiba,126,16,2,3.56,1,0.766,0.0,0.2076815659522871,Bajo
+392,Fernando Cruz,2026-10-31,M,36,Web,Mensual,FitZone Norte,265,12,5,2.4,2,0.154,0.333,0.405914537837831,Medio
+393,Claudia Fúnez,2026-10-31,F,28,App,Trimestral,FitZone Norte,256,10,-3,2.82,1,0.447,0.333,0.2017156442157895,Bajo
+395,Claudia Sierra,2026-10-31,F,48,Recepción,Mensual,FitZone Norte,118,15,-3,3.8,1,0.266,0.0,0.2530680166537342,Bajo
+397,Ingrid Pineda,2026-10-31,F,19,App,Trimestral,FitZone Circunvalación,362,8,-4,2.01,7,0.442,0.0,0.1988701581928144,Bajo
+400,Francisco Cruz,2026-10-31,M,35,Recepción,Mensual,FitZone La Ceiba,97,5,0,1.15,1,0.0,0.0,0.6546636638872783,Alto
+402,Roberto López,2026-10-31,M,39,App,Mensual,FitZone Norte,177,9,-8,3.05,5,0.312,0.0,0.2799796447036537,Bajo
+403,Mario Martínez,2026-10-31,M,17,Recepción,Trimestral,FitZone Los Próceres,103,11,-10,3.67,2,0.352,0.0,0.1977040558604118,Bajo
+404,Nicole Banegas,2026-10-31,F,26,Recepción,Trimestral,FitZone Los Próceres,149,11,5,2.3,5,0.837,0.0,0.305699897977263,Bajo
+405,Valeria López,2026-10-31,F,29,App,Mensual,FitZone La Ceiba,108,10,1,1.56,17,0.75,0.25,0.5919486987606672,Alto
+407,Josué Ortez,2026-10-31,M,39,Recepción,Mensual,FitZone Norte,278,10,-1,2.49,5,0.677,0.0,0.2765786454168178,Bajo
+408,Lesly Zelaya,2026-10-31,F,44,Web,Anual,FitZone Circunvalación,418,10,1,3.08,3,0.185,0.0,0.0672288175203269,Bajo
+409,Jorge Zelaya,2026-10-31,M,27,App,Trimestral,FitZone Los Próceres,193,14,1,2.9,1,0.138,0.0,0.214606679480717,Bajo
+410,Mario Mejía,2026-10-31,M,31,App,Anual,FitZone Los Próceres,239,16,0,3.4,1,0.241,0.0,0.0684578947679141,Bajo
+411,Ingrid Paz,2026-10-31,F,36,App,Anual,FitZone Circunvalación,397,14,1,2.89,3,0.841,1.0,0.0817933571079589,Bajo
+414,José López,2026-10-31,M,37,App,Mensual,FitZone La Ceiba,227,11,-4,3.27,2,0.491,0.25,0.2327143547755103,Bajo
+415,Mario Zelaya,2026-10-31,M,27,Web,Mensual,FitZone Centro,618,3,-10,2.1,2,0.422,0.238,0.1571411972165905,Bajo
+416,Ana Cálix,2026-10-31,F,42,Web,Anual,FitZone Circunvalación,467,6,2,1.32,4,0.409,0.5,0.1640834664622466,Bajo
+421,Andrea Pineda,2026-10-31,F,28,Recepción,Mensual,FitZone La Ceiba,615,11,-1,2.62,8,0.6,0.143,0.1230446000752904,Bajo
+423,Héctor Zelaya,2026-10-31,M,33,Web,Mensual,FitZone Centro,94,5,-5,1.94,5,0.0,0.25,0.622959427230084,Alto
+424,María López,2026-10-31,F,25,App,Mensual,FitZone Circunvalación,201,18,-2,5.26,1,0.503,0.0,0.0870097336056615,Bajo
+426,Claudia Fúnez,2026-10-31,F,51,Web,Anual,FitZone Circunvalación,536,9,-4,2.1,8,0.702,0.5,0.0796880879756579,Bajo
+428,Josué Zelaya,2026-10-31,M,19,App,Trimestral,FitZone Centro,473,3,2,0.67,13,0.4,0.167,0.3497697689796711,Bajo
+429,Óscar López,2026-10-31,M,23,App,Trimestral,FitZone La Ceiba,568,12,-6,2.5,4,0.31,0.429,0.1018522577733006,Bajo
+432,Carlos Reyes,2026-10-31,M,36,App,Mensual,FitZone La Ceiba,164,8,0,2.01,1,0.532,0.0,0.383443819206897,Bajo
+433,Valeria Paz,2026-10-31,F,34,Web,Mensual,FitZone La Ceiba,212,11,3,2.91,1,0.636,0.25,0.3160813593057796,Bajo
+434,Nicole Hernández,2026-10-31,F,50,Recepción,Mensual,FitZone La Ceiba,554,8,-5,2.11,1,0.21,0.316,0.1979020417086228,Bajo
+435,Héctor Zelaya,2026-10-31,M,20,App,Trimestral,FitZone Circunvalación,82,11,2,2.22,1,0.192,1.0,0.5319161646641771,Alto
+436,Nicole Ramírez,2026-10-31,F,51,App,Trimestral,FitZone La Ceiba,394,22,0,3.43,1,0.238,0.0,0.0761104214974759,Bajo
+437,Paola Banegas,2026-10-31,F,38,App,Mensual,FitZone Circunvalación,347,11,3,2.46,3,0.664,0.083,0.218677985143312,Bajo
+438,José Fúnez,2026-10-31,M,29,Web,Trimestral,FitZone Los Próceres,469,14,-1,3.85,1,0.279,0.0,0.0700174613856988,Bajo
+439,Nicole Ramírez,2026-10-31,F,38,Web,Mensual,FitZone Norte,479,9,-1,3.04,5,0.75,0.125,0.1436204558505393,Bajo
+441,Carlos Murillo,2026-10-31,M,30,App,Mensual,FitZone Los Próceres,150,11,-6,3.17,5,0.191,0.2,0.3259634123446221,Bajo
+442,Josué Hernández,2026-10-31,M,33,App,Mensual,FitZone Circunvalación,642,11,-3,3.02,2,0.26,0.182,0.0842137180671152,Bajo
+444,Fernando Murillo,2026-10-31,M,40,App,Mensual,FitZone Norte,282,13,-2,3.15,1,0.724,0.2,0.1795516793391618,Bajo
+445,Fernando Zelaya,2026-10-31,M,25,App,Trimestral,FitZone La Ceiba,199,9,-5,3.87,9,0.518,0.333,0.1844941256049089,Bajo
+446,Edgardo Zelaya,2026-10-31,M,23,App,Mensual,FitZone Los Próceres,140,8,-3,2.25,2,0.267,0.0,0.4020560634870495,Medio
+447,Claudia Murillo,2026-10-31,F,26,Recepción,Mensual,FitZone Circunvalación,639,8,4,1.58,2,0.563,0.182,0.1795765639961905,Bajo
+450,Daniela Zelaya,2026-10-31,F,45,App,Anual,FitZone Los Próceres,627,16,6,3.66,1,0.171,0.0,0.0201699603904942,Bajo
+451,Valeria Aguilar,2026-10-31,F,26,Web,Estudiante,FitZone Circunvalación,455,7,-5,2.08,3,0.178,0.188,0.2642716058928767,Bajo
+452,José Andino,2026-10-31,M,31,App,Mensual,FitZone Los Próceres,218,14,-1,3.79,1,0.212,0.0,0.1865016581239121,Bajo
+454,José Reyes,2026-10-31,M,21,App,Mensual,FitZone Circunvalación,253,12,0,2.24,12,0.531,0.222,0.3689434968111845,Bajo
+455,María Andino,2026-10-31,F,21,App,Trimestral,FitZone Los Próceres,219,11,2,2.68,1,0.298,0.0,0.2195636992206528,Bajo
+456,Sofía Aguilar,2026-10-31,F,44,Recepción,Mensual,FitZone Los Próceres,528,8,-4,3.1,3,0.064,0.111,0.148406421597453,Bajo
+457,Ana Martínez,2026-10-31,F,30,App,Trimestral,FitZone Norte,246,12,-1,2.79,3,0.602,0.0,0.1689128654366872,Bajo
+458,Ricardo Cruz,2026-10-31,M,36,Recepción,Mensual,FitZone Norte,441,16,7,3.48,2,0.397,0.0,0.1299314303611139,Bajo
+460,Jorge Hernández,2026-10-31,M,28,App,Mensual,FitZone Centro,111,14,6,2.14,1,0.382,0.25,0.4609973065032438,Medio
+461,Ricardo Fúnez,2026-10-31,M,31,App,Mensual,FitZone Centro,549,11,0,1.7,5,0.647,0.211,0.1794819505406313,Bajo
+462,Lourdes Flores,2026-10-31,F,20,Web,Mensual,FitZone Los Próceres,220,22,9,3.66,2,0.183,0.0,0.2267954142801532,Bajo
+464,Ana Murillo,2026-10-31,F,29,Recepción,Trimestral,FitZone Los Próceres,314,18,8,2.45,1,0.291,0.0,0.1972933073922001,Bajo
+465,Wendy Ramírez,2026-10-31,F,26,App,Trimestral,FitZone Los Próceres,639,15,0,2.72,1,0.181,0.0,0.058119916374605,Bajo
+466,Juan Ortez,2026-10-31,M,35,App,Trimestral,FitZone Circunvalación,492,7,-8,3.49,3,0.237,0.0,0.0724955314084939,Bajo
+467,Ricardo Rodríguez,2026-10-31,M,36,App,Mensual,FitZone Circunvalación,593,14,4,3.14,5,0.12,0.05,0.1035223881557339,Bajo
+470,Alejandra Aguilar,2026-10-31,F,27,Recepción,Anual,FitZone Los Próceres,192,14,6,2.48,4,0.574,0.0,0.140784703982293,Bajo
+471,Jorge Euceda,2026-10-31,M,33,App,Mensual,FitZone Norte,597,20,13,3.28,1,0.329,0.1,0.0827495394978146,Bajo
+472,Fernando Cruz,2026-10-31,M,33,Web,Mensual,FitZone Los Próceres,641,10,-4,2.82,1,0.601,0.182,0.0903082524224987,Bajo
+473,Alejandra Murillo,2026-10-31,F,42,Recepción,Mensual,FitZone Circunvalación,324,3,-3,0.99,1,0.283,0.364,0.5112430207830821,Alto
+474,Nicole Hernández,2026-10-31,F,31,App,Mensual,FitZone Norte,544,20,3,4.25,2,0.227,0.105,0.0589100381899794,Bajo
+476,Fernando Ramírez,2026-10-31,M,28,Recepción,Mensual,FitZone Centro,403,5,-8,2.64,12,0.572,0.286,0.2664066508930099,Bajo
+477,Lesly Reyes,2026-10-31,F,20,App,Mensual,FitZone Centro,609,9,-5,3.01,6,0.298,0.095,0.097523430959842,Bajo
+478,Fátima Ramírez,2026-10-31,F,16,App,Anual,FitZone Norte,179,7,-8,2.35,1,0.533,0.0,0.1194901586980642,Bajo
+479,Allan López,2026-10-31,M,22,Recepción,Trimestral,FitZone Circunvalación,228,12,-3,3.16,3,0.272,0.333,0.2326783021998857,Bajo
+480,Nicole Zelaya,2026-10-31,F,48,App,Mensual,FitZone La Ceiba,406,6,-4,1.98,4,0.478,0.071,0.2419731930573808,Bajo
+482,Francisco Martínez,2026-10-31,M,17,App,Mensual,FitZone Centro,506,9,1,1.66,1,0.292,0.118,0.2184839664665627,Bajo
+483,Edgardo Hernández,2026-10-31,M,35,Recepción,Trimestral,FitZone Circunvalación,358,22,7,4.13,1,0.512,0.0,0.0727613962635142,Bajo
+484,José Castillo,2026-10-31,M,27,Web,Trimestral,FitZone Los Próceres,442,17,1,3.42,4,0.653,0.0,0.0791351680605182,Bajo
+485,Fernando Hernández,2026-10-31,M,18,App,Mensual,FitZone Circunvalación,559,8,-13,3.63,5,0.607,0.211,0.0712619547527234,Bajo
+486,Fátima Ramírez,2026-10-31,F,26,App,Mensual,FitZone Norte,212,6,-4,2.25,2,0.015,0.375,0.4444062917264753,Medio
+488,José Castillo,2026-10-31,M,20,Recepción,Trimestral,FitZone Norte,440,6,-4,2.02,5,0.008,0.4,0.2652420268563288,Bajo
+489,Juan Castillo,2026-10-31,M,34,App,Trimestral,FitZone Circunvalación,602,9,1,1.98,3,0.541,0.286,0.1105463884239241,Bajo
+490,Andrea López,2026-10-31,F,45,Recepción,Anual,FitZone La Ceiba,300,11,-4,2.85,3,0.697,1.0,0.1342069987769685,Bajo
+494,Francisco Castillo,2026-10-31,M,23,Recepción,Trimestral,FitZone La Ceiba,337,4,-4,1.2,2,0.241,0.0,0.3273607145032231,Bajo
+495,Kevin Banegas,2026-10-31,M,22,Web,Anual,FitZone Los Próceres,596,21,11,2.92,1,0.104,0.0,0.0364626392553767,Bajo
+496,Mario Banegas,2026-10-31,M,35,Recepción,Anual,FitZone Norte,136,10,-4,2.26,3,0.409,0.0,0.175398446080166,Bajo
+497,Daniela López,2026-10-31,F,29,Web,Trimestral,FitZone Los Próceres,579,14,-1,3.26,5,0.356,0.0,0.0677042911738101,Bajo
+498,Andrea Mejía,2026-10-31,F,38,App,Mensual,FitZone Circunvalación,232,8,2,1.93,3,0.438,0.125,0.3909470670956803,Bajo
+499,Óscar Fúnez,2026-10-31,M,16,App,Trimestral,FitZone Circunvalación,191,18,4,3.81,1,0.519,0.0,0.1252338527317733,Bajo
+500,Juan Ortez,2026-10-31,M,38,App,Mensual,FitZone Circunvalación,301,3,-4,1.4,14,0.667,0.182,0.4506193829758044,Medio
+502,Gabriela Pineda,2026-10-31,F,45,App,Mensual,FitZone Centro,222,2,-1,0.88,14,0.357,0.125,0.6236274892836496,Alto
+503,Fernando Cruz,2026-10-31,M,29,Recepción,Mensual,FitZone Los Próceres,122,8,-1,2.7,4,0.553,0.4,0.4572705180184983,Medio
+504,Ricardo Zelaya,2026-10-31,M,17,Recepción,Anual,FitZone Los Próceres,372,16,5,3.01,6,0.506,0.5,0.0911794042498452,Bajo
+505,Nicole Hernández,2026-10-31,F,30,Web,Anual,FitZone Circunvalación,620,7,3,1.78,1,0.304,0.0,0.0616690886646031,Bajo
+506,José Banegas,2026-10-31,M,37,App,Mensual,FitZone Norte,146,12,0,2.68,4,0.018,0.0,0.3824728728097482,Bajo
+507,Fátima Flores,2026-10-31,F,41,App,Anual,FitZone Circunvalación,120,13,1,3.09,3,0.774,0.0,0.1007347913853347,Bajo
+508,Nicole Rodríguez,2026-10-31,F,36,App,Mensual,FitZone Los Próceres,250,14,-11,4.54,5,0.296,0.0,0.1148044535419102,Bajo
+511,Karla Aguilar,2026-10-31,F,37,Web,Mensual,FitZone La Ceiba,119,7,2,1.53,2,0.538,0.25,0.5808528802566709,Alto
+512,Allan Ortez,2026-10-31,M,41,App,Trimestral,FitZone La Ceiba,409,21,0,3.53,2,0.354,0.0,0.0693263311424376,Bajo
+514,Mario Aguilar,2026-10-31,M,35,Recepción,Mensual,FitZone Circunvalación,218,5,-3,1.44,5,0.067,0.125,0.5506773806331153,Alto
+516,Paola Euceda,2026-10-31,F,33,Recepción,Mensual,FitZone Circunvalación,192,5,-3,1.71,2,0.17,0.0,0.4878821023685919,Medio
+517,Karla Murillo,2026-10-31,F,44,Recepción,Mensual,FitZone La Ceiba,116,9,1,1.81,2,0.3,0.0,0.5162738494241126,Alto
+518,Roberto Castillo,2026-10-31,M,36,Recepción,Mensual,FitZone Los Próceres,515,12,2,2.47,4,0.253,0.111,0.1850427116673971,Bajo
+520,Héctor Castillo,2026-10-31,M,25,App,Trimestral,FitZone La Ceiba,147,8,2,1.67,4,0.257,0.5,0.4868869840218972,Medio
+522,Óscar Flores,2026-10-31,M,46,Recepción,Trimestral,FitZone Norte,148,5,-6,1.75,2,0.351,0.0,0.3888516409120202,Bajo
+523,Óscar Zelaya,2026-10-31,M,31,Recepción,Mensual,FitZone Los Próceres,113,11,2,2.42,1,0.385,0.0,0.4246319229676944,Medio
+524,Mario Murillo,2026-10-31,M,30,App,Anual,FitZone Centro,385,9,-3,2.87,5,0.165,0.0,0.0700217909772328,Bajo
+526,Gabriela Cruz,2026-10-31,F,36,App,Mensual,FitZone Circunvalación,162,11,-2,2.68,6,0.097,0.333,0.4241374318048712,Medio
+527,Héctor Zelaya,2026-10-31,M,25,Recepción,Mensual,FitZone Norte,538,7,-1,2.49,4,0.377,0.111,0.1743112134156702,Bajo
+528,Ingrid Pineda,2026-10-31,F,30,App,Mensual,FitZone La Ceiba,301,11,3,2.3,2,0.081,0.091,0.3162582166958803,Bajo
+529,Paola Cálix,2026-10-31,F,19,App,Mensual,FitZone Los Próceres,637,7,4,1.38,1,0.246,0.227,0.2007047764577497,Bajo
+531,Edgardo Martínez,2026-10-31,M,45,Recepción,Trimestral,FitZone Norte,391,14,0,2.9,1,0.08,0.0,0.1415772812342747,Bajo
+532,Karla López,2026-10-31,F,21,Recepción,Mensual,FitZone Circunvalación,183,5,1,1.3,15,0.0,0.286,0.7055845880228386,Alto
+534,Edgardo Ramírez,2026-10-31,M,52,Recepción,Trimestral,FitZone La Ceiba,273,2,0,0.67,18,0.115,0.25,0.6293788618819721,Alto
+535,Ana Murillo,2026-10-31,F,26,App,Mensual,FitZone Norte,119,12,-8,3.65,7,0.242,0.25,0.3013637406639631,Bajo
+536,Óscar Rodríguez,2026-10-31,M,25,Recepción,Trimestral,FitZone Los Próceres,666,15,8,2.77,1,0.773,0.25,0.0613054605267212,Bajo
+537,Ana Reyes,2026-10-31,F,37,Recepción,Anual,FitZone La Ceiba,533,18,1,3.74,2,0.06,0.0,0.0288335284756041,Bajo
+540,Ricardo Ortez,2026-10-31,M,30,App,Mensual,FitZone Centro,143,9,-3,2.55,2,0.192,0.0,0.3704457479561547,Bajo
+541,Claudia Paz,2026-10-31,F,34,Recepción,Mensual,FitZone Norte,249,13,4,2.39,2,0.376,0.111,0.3414188635355409,Bajo
+542,María Rodríguez,2026-10-31,F,48,App,Mensual,FitZone Circunvalación,573,6,0,1.61,20,0.083,0.15,0.3157870799800046,Bajo
+543,Miguel Reyes,2026-10-31,M,33,App,Mensual,FitZone Norte,626,21,0,4.1,4,0.283,0.238,0.0498166356733629,Bajo
+544,José Ramírez,2026-10-31,M,33,App,Mensual,FitZone Centro,471,4,2,0.61,3,0.098,0.125,0.4075413440526808,Medio
+545,Juan Mejía,2026-10-31,M,17,Recepción,Trimestral,FitZone Centro,523,8,-3,2.65,1,0.753,0.333,0.1043919859987412,Bajo
+548,Fernando López,2026-10-31,M,30,Recepción,Anual,FitZone Circunvalación,415,8,-2,2.23,8,0.091,0.0,0.1106666907973779,Bajo
+549,Juan Aguilar,2026-10-31,M,37,Recepción,Trimestral,FitZone Los Próceres,637,7,0,1.23,3,0.598,0.375,0.1611620464224571,Bajo
+551,Roberto Hernández,2026-10-31,M,22,Recepción,Estudiante,FitZone Los Próceres,612,15,10,2.15,12,0.293,0.19,0.2056587633271789,Bajo
+554,Valeria Hernández,2026-10-31,F,27,App,Trimestral,FitZone Los Próceres,106,12,6,2.18,2,0.545,0.5,0.407184439521353,Medio
+557,Sofía Cálix,2026-10-31,F,33,App,Anual,FitZone La Ceiba,111,6,1,1.51,1,0.042,0.0,0.2804411256015351,Bajo
+558,Luis Cálix,2026-10-31,M,20,App,Estudiante,FitZone Norte,158,9,-3,3.28,10,0.041,0.0,0.3491761825882207,Bajo
+560,Claudia Aguilar,2026-10-31,F,15,Web,Mensual,FitZone Circunvalación,162,12,-7,3.63,3,0.274,0.333,0.299518636848216,Bajo
+562,Andrea Aguilar,2026-10-31,F,27,App,Trimestral,FitZone Circunvalación,135,13,-1,3.53,2,0.471,0.5,0.2310982586707064,Bajo
+563,Ana Murillo,2026-10-31,F,30,App,Trimestral,FitZone Circunvalación,416,20,4,3.74,1,0.054,0.0,0.0768456279760439,Bajo
+564,Miguel Aguilar,2026-10-31,M,21,Recepción,Mensual,FitZone Los Próceres,568,8,-2,2.21,1,0.302,0.053,0.1599539618944154,Bajo
+566,Alejandra Cálix,2026-10-31,F,25,App,Estudiante,FitZone Los Próceres,619,4,-4,1.95,4,0.773,0.095,0.126337978495575,Bajo
+567,Lourdes Cruz,2026-10-31,F,28,App,Mensual,FitZone La Ceiba,380,16,-7,4.64,1,0.516,0.077,0.0647025376245516,Bajo
+568,Francisco Reyes,2026-10-31,M,24,Recepción,Trimestral,FitZone Norte,324,11,-12,4.0,1,0.47,0.25,0.0953857381200149,Bajo
+569,María Aguilar,2026-10-31,F,26,Web,Mensual,FitZone Norte,241,19,5,3.49,1,0.408,0.0,0.2044807985278062,Bajo
+570,Daniela Aguilar,2026-10-31,F,37,Web,Trimestral,FitZone Centro,101,3,0,1.18,18,0.176,0.0,0.663406706272409,Alto
+571,Karla Hernández,2026-10-31,F,31,App,Mensual,FitZone Centro,186,8,-9,3.05,8,0.519,0.286,0.3103308789753785,Bajo
+572,Wendy Sierra,2026-10-31,F,16,Recepción,Trimestral,FitZone Circunvalación,105,8,-5,3.2,4,0.0,0.0,0.312842719496497,Bajo
+574,Ricardo Mejía,2026-10-31,M,23,Recepción,Mensual,FitZone Norte,316,4,-2,1.82,3,0.634,0.182,0.3644201317760884,Bajo
+575,María Martínez,2026-10-31,F,43,Recepción,Mensual,FitZone Centro,660,15,8,2.37,3,0.758,0.227,0.1092772567691976,Bajo
+576,Mario Cálix,2026-10-31,M,17,App,Trimestral,FitZone Circunvalación,524,12,-4,3.18,1,0.16,0.167,0.0774513975256992,Bajo
+577,Wendy Hernández,2026-10-31,F,33,App,Trimestral,FitZone Centro,373,21,11,4.03,1,0.163,0.0,0.0816218558498881,Bajo
+580,Miguel Murillo,2026-10-31,M,30,Web,Mensual,FitZone Centro,633,24,2,3.9,1,0.255,0.0,0.0485614574216683,Bajo
+581,Daniela Pineda,2026-10-31,F,30,App,Mensual,FitZone Los Próceres,458,7,0,1.3,2,0.153,0.125,0.3070372618676154,Bajo
+583,Karla Cruz,2026-10-31,F,41,Recepción,Mensual,FitZone Norte,595,3,1,0.6,7,0.549,0.2,0.3319576859264552,Bajo
+584,Valeria Reyes,2026-10-31,F,30,App,Mensual,FitZone La Ceiba,128,9,0,2.08,3,0.184,0.0,0.4550376318810308,Medio
+585,Andrea Mejía,2026-10-31,F,40,App,Mensual,FitZone Circunvalación,414,11,-5,2.94,12,0.477,0.214,0.1916372632965071,Bajo
+587,Fátima Martínez,2026-10-31,F,29,Recepción,Mensual,FitZone Los Próceres,450,19,4,4.09,4,0.133,0.133,0.1125535912494535,Bajo
+589,Daniela Cálix,2026-10-31,F,21,Recepción,Anual,FitZone Centro,270,15,-4,3.16,1,0.279,0.0,0.0741248356505037,Bajo
+590,Óscar Andino,2026-10-31,M,36,App,Mensual,FitZone La Ceiba,93,10,2,2.26,1,0.467,0.0,0.4180896754867929,Medio
+591,Wendy Andino,2026-10-31,F,32,App,Mensual,FitZone Los Próceres,577,6,0,2.16,4,0.697,0.35,0.1617039114810216,Bajo
+593,Ricardo Sierra,2026-10-31,M,47,App,Mensual,FitZone Centro,567,19,2,3.44,4,0.685,0.053,0.0634865385798378,Bajo
+594,Lourdes Martínez,2026-10-31,F,42,App,Trimestral,FitZone Centro,349,20,9,4.03,1,0.607,0.0,0.0705980277189273,Bajo
+595,Francisco Pineda,2026-10-31,M,30,Recepción,Anual,FitZone Los Próceres,325,5,-6,1.7,3,0.696,1.0,0.2127148725788139,Bajo
+599,Lourdes Martínez,2026-10-31,F,32,Recepción,Anual,FitZone Los Próceres,642,14,-4,2.91,4,0.262,0.0,0.0279789062398237,Bajo
+601,Fátima Rodríguez,2026-10-31,F,29,App,Trimestral,FitZone Norte,278,4,-5,1.44,13,0.07,0.0,0.3979175446120416,Bajo
+603,Edgardo Euceda,2026-10-31,M,31,App,Mensual,FitZone Circunvalación,168,9,-2,1.92,6,0.587,0.0,0.3999947240608411,Bajo
+604,Roberto Cálix,2026-10-31,M,16,Recepción,Mensual,FitZone Los Próceres,195,12,-1,3.55,1,0.152,0.286,0.2974118216684093,Bajo
+605,Nicole Murillo,2026-10-31,F,35,App,Mensual,FitZone Centro,491,21,7,3.31,4,0.375,0.118,0.1058837263159697,Bajo
+606,Óscar Aguilar,2026-10-31,M,41,App,Anual,FitZone Circunvalación,554,9,3,2.3,3,0.005,0.0,0.0596753706623249,Bajo
+608,Miguel Ortez,2026-10-31,M,30,App,Trimestral,FitZone Norte,473,19,-1,3.94,1,0.767,0.0,0.0391704358179971,Bajo
+609,Josué Ortez,2026-10-31,M,32,Recepción,Anual,FitZone La Ceiba,543,8,-1,2.62,2,0.241,0.0,0.0516633585409477,Bajo
+610,Ricardo López,2026-10-31,M,44,Recepción,Mensual,FitZone Circunvalación,160,23,7,3.68,3,0.345,0.0,0.2351140642649583,Bajo
+612,Valeria Ortez,2026-10-31,F,28,App,Mensual,FitZone Norte,81,8,1,1.9,2,0.0,0.333,0.5976908040889125,Alto
+613,Óscar Ortez,2026-10-31,M,34,App,Mensual,FitZone La Ceiba,269,19,1,4.5,1,0.266,0.333,0.1344269664760173,Bajo
+614,Edgardo Flores,2026-10-31,M,35,Web,Anual,FitZone Circunvalación,260,14,2,3.02,3,0.223,1.0,0.1817401896166968,Bajo
+617,Mario Ramírez,2026-10-31,M,38,App,Anual,FitZone Norte,346,11,6,1.42,2,0.329,0.0,0.1357847891576284,Bajo
+619,Luis Ortez,2026-10-31,M,18,Recepción,Trimestral,FitZone Circunvalación,214,5,-4,2.06,5,0.365,0.333,0.3830270277770052,Bajo
+620,Josué Pineda,2026-10-31,M,22,Web,Mensual,FitZone Los Próceres,254,25,5,4.88,1,0.345,0.222,0.1186124243742486,Bajo
+621,Ana Martínez,2026-10-31,F,21,App,Mensual,FitZone Circunvalación,196,4,-1,1.5,2,0.119,0.143,0.5171822614575909,Alto
+623,Fátima Pineda,2026-10-31,F,16,Recepción,Trimestral,FitZone Circunvalación,86,8,1,2.12,3,0.308,0.0,0.4236965414442915,Medio
+624,Gabriela Martínez,2026-10-31,F,31,Web,Mensual,FitZone Circunvalación,579,13,4,3.3,6,0.535,0.05,0.1029759793009669,Bajo
+625,Josué Cruz,2026-10-31,M,38,Recepción,Mensual,FitZone Centro,366,8,-8,3.35,2,0.651,0.077,0.1493234308528494,Bajo
+627,Luis Andino,2026-10-31,M,35,Recepción,Mensual,FitZone La Ceiba,401,8,0,2.39,6,0.358,0.071,0.2649893646779874,Bajo
+628,Karla Reyes,2026-10-31,F,34,App,Anual,FitZone Los Próceres,119,13,2,2.76,4,0.17,0.0,0.1566673629966904,Bajo
+629,Sofía Banegas,2026-10-31,F,36,App,Trimestral,FitZone Los Próceres,154,16,9,3.77,1,0.241,0.0,0.1808548905130075,Bajo
+632,Miguel Andino,2026-10-31,M,42,App,Trimestral,FitZone Norte,631,7,2,1.43,4,0.209,0.375,0.1670612740187695,Bajo
+634,Juan Andino,2026-10-31,M,34,Recepción,Mensual,FitZone Circunvalación,281,15,1,3.39,6,0.463,0.0,0.2082521347303476,Bajo
+635,Héctor Ortez,2026-10-31,M,39,Recepción,Mensual,FitZone Centro,322,18,-1,3.91,3,0.261,0.091,0.1489978105854092,Bajo
+636,Mario Castillo,2026-10-31,M,25,Recepción,Mensual,FitZone Norte,387,10,2,2.41,1,0.09,0.308,0.3022688563539983,Bajo
+640,Josué Zelaya,2026-10-31,M,39,App,Trimestral,FitZone Los Próceres,121,20,6,3.64,4,0.175,0.0,0.1993219238828583,Bajo
+643,Ricardo Cruz,2026-10-31,M,32,Recepción,Anual,FitZone Los Próceres,269,5,-4,2.39,19,0.565,0.0,0.1728035577872742,Bajo
+644,Ricardo Cálix,2026-10-31,M,32,App,Trimestral,FitZone Circunvalación,331,9,-5,2.24,7,0.094,0.25,0.2512156908465049,Bajo
+645,Claudia Paz,2026-10-31,F,37,App,Trimestral,FitZone La Ceiba,472,11,3,1.99,3,0.037,0.333,0.2011951134432278,Bajo
+648,Karla Pineda,2026-10-31,F,36,Web,Mensual,FitZone La Ceiba,361,3,-3,2.37,2,0.402,0.231,0.3106530320572032,Bajo
+650,Alejandra Ortez,2026-10-31,F,26,Recepción,Mensual,FitZone La Ceiba,210,11,-2,2.53,1,0.211,0.143,0.3610677211965072,Bajo
+651,Ingrid Sierra,2026-10-31,F,23,Recepción,Estudiante,FitZone La Ceiba,236,3,-6,1.93,5,0.138,0.125,0.468831889687337,Medio
+652,Karla Castillo,2026-10-31,F,15,Recepción,Trimestral,FitZone Norte,222,10,0,2.96,2,0.394,0.0,0.2164818186807426,Bajo
+653,Wendy Ramírez,2026-10-31,F,31,App,Mensual,FitZone La Ceiba,620,14,0,3.04,4,0.342,0.095,0.0838710183014711,Bajo
+654,Claudia Cruz,2026-10-31,F,36,App,Trimestral,FitZone Centro,231,8,4,1.61,6,0.113,0.0,0.3823500953203243,Bajo
+655,Miguel Sierra,2026-10-31,M,29,Web,Trimestral,FitZone La Ceiba,168,8,2,2.29,5,0.036,0.0,0.3959641976178133,Bajo
+656,Mario Ramírez,2026-10-31,M,30,App,Mensual,FitZone Los Próceres,252,8,-1,2.56,3,0.402,0.111,0.3011347234987313,Bajo
+657,Fátima Hernández,2026-10-31,F,24,App,Mensual,FitZone Centro,214,10,-8,3.5,3,0.29,0.375,0.2519668394857392,Bajo
+658,Edgardo Zelaya,2026-10-31,M,18,App,Mensual,FitZone Norte,275,6,3,1.58,3,0.371,0.3,0.4486813156988344,Medio
+660,José Murillo,2026-10-31,M,46,Recepción,Mensual,FitZone Centro,74,10,-3,3.22,2,0.176,0.0,0.3853998708005609,Bajo
+662,Roberto Cálix,2026-10-31,M,43,App,Trimestral,FitZone Centro,191,4,0,1.21,5,0.273,0.333,0.4953729210030244,Medio
+663,Juan López,2026-10-31,M,23,Recepción,Mensual,FitZone Centro,399,10,0,1.95,3,0.586,0.143,0.2653274466963383,Bajo
+665,Mario Murillo,2026-10-31,M,39,Recepción,Trimestral,FitZone Los Próceres,548,6,-3,2.58,2,0.342,0.429,0.1362285453083681,Bajo
+668,Ana Mejía,2026-10-31,F,31,Recepción,Mensual,FitZone La Ceiba,204,7,-3,1.51,4,0.114,0.571,0.6023181041460447,Alto
+670,Ana López,2026-10-31,F,17,App,Trimestral,FitZone La Ceiba,473,11,6,1.84,7,0.226,0.5,0.2435967218907197,Bajo
+671,Ana López,2026-10-31,F,55,App,Mensual,FitZone Circunvalación,460,9,-6,3.12,2,0.161,0.125,0.1405985753102207,Bajo
+673,Karla Pineda,2026-10-31,F,20,App,Mensual,FitZone Norte,631,4,-1,1.13,9,0.52,0.273,0.2393428246000214,Bajo
+674,Alejandra Euceda,2026-10-31,F,39,App,Anual,FitZone Centro,387,2,0,0.34,8,0.368,0.0,0.2254664444487085,Bajo
+676,Roberto Sierra,2026-10-31,M,17,App,Trimestral,FitZone La Ceiba,294,5,-4,1.52,8,0.172,0.0,0.3319930921340602,Bajo
+677,Sofía Reyes,2026-10-31,F,25,App,Trimestral,FitZone Los Próceres,455,17,1,3.09,2,0.279,0.333,0.1029188944668934,Bajo
+680,Sofía López,2026-10-31,F,22,App,Mensual,FitZone Centro,456,5,-9,2.13,5,0.122,0.188,0.238943028486005,Bajo
+682,Lesly Rodríguez,2026-10-31,F,29,Recepción,Trimestral,FitZone La Ceiba,319,7,3,1.82,2,0.59,0.25,0.2901840683942415,Bajo
+683,Gabriela Cálix,2026-10-31,F,29,App,Mensual,FitZone Los Próceres,162,3,-2,1.38,2,0.281,0.333,0.5720707098617066,Alto
+685,Héctor Cruz,2026-10-31,M,26,Recepción,Anual,FitZone Centro,298,10,1,2.09,1,0.36,0.0,0.1244888386401632,Bajo
+686,Héctor López,2026-10-31,M,17,App,Mensual,FitZone La Ceiba,383,9,-5,2.28,7,0.256,0.231,0.2696706530736663,Bajo
+688,Miguel Andino,2026-10-31,M,36,Web,Mensual,FitZone Centro,187,13,0,3.63,1,0.072,0.143,0.287744251303612,Bajo
+689,Edgardo Andino,2026-10-31,M,47,App,Anual,FitZone Los Próceres,470,7,0,1.83,9,0.098,0.0,0.1041521393990851,Bajo
+690,Ingrid Banegas,2026-10-31,F,47,Web,Mensual,FitZone Circunvalación,260,19,4,4.07,1,0.007,0.111,0.1942425615949349,Bajo
+691,Óscar Flores,2026-10-31,M,33,App,Trimestral,FitZone Norte,273,13,0,2.51,4,0.592,0.25,0.2033603946669994,Bajo
+694,Carlos Cruz,2026-10-31,M,29,App,Trimestral,FitZone La Ceiba,542,10,-2,2.45,4,0.053,0.143,0.1193346057714067,Bajo
+695,Ricardo Zelaya,2026-10-31,M,38,App,Anual,FitZone Norte,501,17,8,2.91,1,0.846,0.0,0.0306139219292911,Bajo
+696,Daniela Martínez,2026-10-31,F,34,Web,Anual,FitZone Centro,546,14,4,2.9,4,0.686,0.5,0.0511087849457247,Bajo
+698,Lourdes Mejía,2026-10-31,F,38,App,Trimestral,FitZone Norte,434,13,1,2.68,1,0.066,0.4,0.1575689687256389,Bajo
+699,Kevin Reyes,2026-10-31,M,35,Recepción,Mensual,FitZone Los Próceres,656,4,-3,2.34,1,0.452,0.091,0.1217577537321011,Bajo
+700,Josué Andino,2026-10-31,M,23,App,Anual,FitZone La Ceiba,101,9,-3,2.36,2,0.588,0.0,0.1546621201264854,Bajo
+702,Kevin Andino,2026-10-31,M,20,Recepción,Trimestral,FitZone Circunvalación,637,6,-6,2.59,2,0.059,0.375,0.1090730393205407,Bajo
+704,Roberto Hernández,2026-10-31,M,40,App,Mensual,FitZone Centro,550,19,6,4.05,4,0.318,0.0,0.0641387459840499,Bajo
+710,Lesly Flores,2026-10-31,F,17,Web,Anual,FitZone Los Próceres,435,14,4,2.45,2,0.053,0.0,0.0821067787673026,Bajo
+711,Óscar Rodríguez,2026-10-31,M,39,Recepción,Mensual,FitZone Los Próceres,341,4,-8,2.61,1,0.457,0.417,0.2859652876556567,Bajo
+714,Fátima Castillo,2026-10-31,F,24,App,Anual,FitZone Los Próceres,608,7,-6,2.81,5,0.451,0.0,0.0304898350901897,Bajo
+715,Ana Castillo,2026-10-31,F,29,App,Trimestral,FitZone Circunvalación,478,6,-2,2.14,3,0.795,0.167,0.1271613212747303,Bajo
+716,Nicole Paz,2026-10-31,F,27,Recepción,Mensual,FitZone Circunvalación,409,15,-2,3.97,1,0.784,0.0,0.0844606699747929,Bajo
+717,Ingrid Castillo,2026-10-31,F,38,App,Mensual,FitZone Centro,255,6,-1,1.29,10,0.085,0.333,0.5678641197954013,Alto
+718,Andrea Cálix,2026-10-31,F,20,Recepción,Anual,FitZone Los Próceres,659,22,3,3.62,2,0.249,0.5,0.0237654274235957,Bajo
+720,Josué López,2026-10-31,M,31,App,Mensual,FitZone Circunvalación,624,12,0,2.92,4,0.692,0.143,0.0799519265647067,Bajo
+725,Juan Andino,2026-10-31,M,44,App,Mensual,FitZone Centro,287,12,-10,3.68,1,0.066,0.0,0.1545697711160929,Bajo
+726,Paola Cruz,2026-10-31,F,31,Recepción,Mensual,FitZone Norte,384,6,-8,2.83,2,0.368,0.154,0.2113107365181146,Bajo
+727,Allan Banegas,2026-10-31,M,27,Web,Mensual,FitZone Centro,159,10,2,1.76,1,0.2,0.333,0.5521131352181661,Alto
+730,Óscar Sierra,2026-10-31,M,22,Recepción,Mensual,FitZone La Ceiba,306,9,3,1.42,1,0.435,0.273,0.4321911713975935,Medio
+731,Roberto Reyes,2026-10-31,M,17,App,Anual,FitZone Los Próceres,308,9,-1,2.7,1,0.37,0.0,0.0812359780725401,Bajo
+732,Wendy Andino,2026-10-31,F,29,Recepción,Mensual,FitZone Centro,512,7,-9,2.56,4,0.08,0.222,0.1938056126238839,Bajo
+733,Luis Sierra,2026-10-31,M,35,App,Anual,FitZone Los Próceres,462,8,-3,1.83,2,0.231,0.0,0.0782406127078642,Bajo
+734,Daniela Mejía,2026-10-31,F,17,Web,Estudiante,FitZone Centro,416,3,1,1.35,7,0.613,0.357,0.4151558577563521,Medio
+737,Daniela Ramírez,2026-10-31,F,30,Web,Mensual,FitZone Norte,282,2,1,0.57,7,0.522,0.5,0.6538629863716074,Alto
+740,Mario Cálix,2026-10-31,M,36,Recepción,Trimestral,FitZone Circunvalación,415,11,1,2.41,2,0.182,0.2,0.1894580502668141,Bajo
+741,José Hernández,2026-10-31,M,39,App,Trimestral,FitZone Centro,148,4,-2,1.51,4,0.25,0.5,0.5126389768260785,Alto
+742,José Hernández,2026-10-31,M,38,App,Trimestral,FitZone La Ceiba,204,10,-1,2.57,7,0.453,0.0,0.2469055853762733,Bajo
+744,Gabriela Cruz,2026-10-31,F,17,Web,Trimestral,FitZone Los Próceres,469,19,5,3.81,3,0.349,0.0,0.0711208874554769,Bajo
+745,Jorge Zelaya,2026-10-31,M,32,Recepción,Mensual,FitZone Circunvalación,197,11,2,3.2,1,0.333,0.143,0.3070546535092764,Bajo
+746,Fernando Reyes,2026-10-31,M,29,App,Mensual,FitZone Circunvalación,281,12,-2,2.64,5,0.887,0.1,0.2137754478863461,Bajo
+748,José Cálix,2026-10-31,M,17,App,Trimestral,FitZone Circunvalación,483,17,4,2.99,2,0.136,0.167,0.1000812306213722,Bajo
+749,Luis Cálix,2026-10-31,M,30,Recepción,Mensual,FitZone La Ceiba,621,12,-13,4.01,3,0.351,0.238,0.0568696511486968,Bajo
+750,Andrea Banegas,2026-10-31,F,37,App,Trimestral,FitZone La Ceiba,330,6,-3,2.46,1,0.414,0.0,0.1731529262033401,Bajo
+751,Jorge Mejía,2026-10-31,M,27,Web,Anual,FitZone Los Próceres,479,14,-2,4.52,6,0.11,0.0,0.028552519460686,Bajo
+755,Nicole Castillo,2026-10-31,F,28,App,Trimestral,FitZone Norte,644,6,2,1.14,2,0.143,0.375,0.1803745252676518,Bajo
+756,Carlos Ramírez,2026-10-31,M,30,App,Mensual,FitZone Los Próceres,178,13,-3,2.95,4,0.333,0.333,0.3255943856154977,Bajo
+758,José Ramírez,2026-10-31,M,36,Recepción,Trimestral,FitZone Circunvalación,289,6,0,1.31,6,0.667,0.5,0.4116515994188199,Medio
+760,Josué Banegas,2026-10-31,M,22,App,Anual,FitZone La Ceiba,268,11,-4,2.46,4,0.681,0.0,0.0853818244649388,Bajo
+761,Andrea Andino,2026-10-31,F,20,Web,Mensual,FitZone Centro,202,11,4,1.73,1,0.62,0.286,0.460921076111767,Medio
+762,María Aguilar,2026-10-31,F,15,App,Mensual,FitZone Circunvalación,244,11,3,2.41,3,0.524,0.111,0.3070429149638538,Bajo
+764,Josué Rodríguez,2026-10-31,M,24,Recepción,Estudiante,FitZone Los Próceres,150,5,1,1.03,6,0.227,0.2,0.6639580565099943,Alto
+767,Lourdes Hernández,2026-10-31,F,30,App,Mensual,FitZone Norte,363,14,0,3.3,1,0.456,0.077,0.1425477680911304,Bajo
+770,Ingrid Reyes,2026-10-31,F,31,Web,Mensual,FitZone Los Próceres,658,14,-1,2.98,1,0.664,0.364,0.083294888870806,Bajo
+772,María Ramírez,2026-10-31,F,28,App,Trimestral,FitZone La Ceiba,248,12,0,3.08,3,0.312,0.0,0.173164567850822,Bajo
+773,Allan Rodríguez,2026-10-31,M,44,App,Mensual,FitZone Circunvalación,644,9,1,1.42,16,0.168,0.364,0.2698073820060819,Bajo
+774,Valeria Flores,2026-10-31,F,17,App,Anual,FitZone La Ceiba,355,7,-5,2.27,5,0.104,0.0,0.1025435614251322,Bajo
+775,Valeria Sierra,2026-10-31,F,30,App,Mensual,FitZone Los Próceres,566,14,-8,4.24,5,0.536,0.105,0.0489958778082172,Bajo
+776,Miguel Pineda,2026-10-31,M,37,App,Trimestral,FitZone Norte,328,9,2,1.94,2,0.253,0.0,0.2316525512530638,Bajo
+778,Daniela Murillo,2026-10-31,F,24,App,Mensual,FitZone La Ceiba,138,7,-5,2.28,6,0.133,0.2,0.4741772273998044,Medio
+779,Fernando Zelaya,2026-10-31,M,30,Recepción,Anual,FitZone La Ceiba,131,7,2,1.12,2,0.571,0.0,0.2821367227303428,Bajo
+780,Allan Flores,2026-10-31,M,26,App,Mensual,FitZone Los Próceres,311,8,-1,2.75,9,0.139,0.273,0.3274249173309601,Bajo
+782,Luis Banegas,2026-10-31,M,36,App,Mensual,FitZone Los Próceres,145,16,4,3.48,1,0.417,0.0,0.2403385006888579,Bajo
+783,Karla Cálix,2026-10-31,F,17,Recepción,Mensual,FitZone Circunvalación,343,10,-2,2.92,7,0.105,0.167,0.2821317419779552,Bajo
+784,Juan Ramírez,2026-10-31,M,27,Recepción,Mensual,FitZone Circunvalación,92,15,7,3.88,2,0.275,0.0,0.3062683916426822,Bajo
+785,Karla Cruz,2026-10-31,F,33,App,Trimestral,FitZone La Ceiba,203,11,1,2.79,11,0.704,0.0,0.2281187154132025,Bajo
+788,María Ramírez,2026-10-31,F,31,App,Trimestral,FitZone Norte,100,8,-1,2.1,1,0.233,0.5,0.4467851750435345,Medio
+789,Lourdes Murillo,2026-10-31,F,36,Recepción,Trimestral,FitZone Los Próceres,626,12,-3,3.39,2,0.188,0.0,0.0549482824368623,Bajo
+790,Héctor Aguilar,2026-10-31,M,38,App,Anual,FitZone Los Próceres,514,3,-9,1.87,11,0.248,0.0,0.0828191256265626,Bajo
+793,Óscar Ortez,2026-10-31,M,34,App,Mensual,FitZone Norte,235,4,-4,1.49,2,0.36,0.625,0.5217038427063896,Alto
+799,Edgardo Ortez,2026-10-31,M,45,Recepción,Mensual,FitZone Norte,393,16,9,2.73,1,0.686,0.071,0.1836764963944433,Bajo
+800,Héctor Sierra,2026-10-31,M,30,App,Trimestral,FitZone Norte,171,11,-5,2.91,1,0.521,1.0,0.3136964235734013,Bajo
+801,Óscar Mejía,2026-10-31,M,27,App,Mensual,FitZone Los Próceres,366,7,-2,1.53,2,0.463,0.231,0.3246537692817153,Bajo
+804,Fernando Castillo,2026-10-31,M,22,App,Trimestral,FitZone Los Próceres,150,6,-3,1.12,1,0.708,1.0,0.542046331283132,Alto
+807,Paola Fúnez,2026-10-31,F,31,App,Mensual,FitZone Los Próceres,125,7,1,1.62,1,0.655,0.2,0.4873683251603004,Medio
+808,Ingrid Ramírez,2026-10-31,F,34,Recepción,Mensual,FitZone Centro,577,5,1,1.43,3,0.136,0.35,0.2969680039692032,Bajo
+809,Daniela Zelaya,2026-10-31,F,35,App,Trimestral,FitZone Centro,116,15,-6,3.62,1,0.233,0.5,0.2256205942667245,Bajo
+814,Francisco Mejía,2026-10-31,M,25,App,Estudiante,FitZone Circunvalación,262,5,-3,2.35,5,0.33,0.111,0.3416874972536912,Bajo
+815,Mario Murillo,2026-10-31,M,25,Recepción,Mensual,FitZone La Ceiba,90,12,1,2.41,1,0.548,0.0,0.4131659499836655,Medio
+816,Andrea Aguilar,2026-10-31,F,42,App,Mensual,FitZone Centro,74,13,-9,4.07,2,0.163,0.0,0.2336817998764963,Bajo
+817,Claudia Reyes,2026-10-31,F,16,App,Mensual,FitZone Norte,112,12,2,2.25,3,0.361,0.25,0.4583847242171433,Medio
+818,Jorge Cálix,2026-10-31,M,39,Recepción,Mensual,FitZone La Ceiba,185,11,-1,3.59,1,0.389,0.286,0.2812933824371006,Bajo
+819,Karla Castillo,2026-10-31,F,36,App,Mensual,FitZone Circunvalación,511,20,13,3.62,2,0.394,0.0,0.0876770413338955,Bajo
+821,Lesly Martínez,2026-10-31,F,36,App,Mensual,FitZone Circunvalación,521,24,11,3.37,2,0.235,0.111,0.0950851097745361,Bajo
+823,Kevin Zelaya,2026-10-31,M,29,Recepción,Trimestral,FitZone Norte,505,21,3,3.84,2,0.798,0.333,0.0545159300162905,Bajo
+824,Josué Cálix,2026-10-31,M,40,App,Trimestral,FitZone Circunvalación,282,4,-1,0.99,5,0.1,0.0,0.4058131388878957,Medio
+825,Roberto Ortez,2026-10-31,M,17,Recepción,Trimestral,FitZone Los Próceres,638,3,-1,1.12,9,0.569,0.125,0.1814407755188763,Bajo
+826,Carlos Mejía,2026-10-31,M,27,App,Mensual,FitZone Los Próceres,619,15,-2,3.14,1,0.586,0.19,0.0666671240938571,Bajo
+827,Claudia Andino,2026-10-31,F,21,Recepción,Anual,FitZone La Ceiba,332,19,11,3.58,1,0.4,0.0,0.0570377299411692,Bajo
+828,Francisco López,2026-10-31,M,37,App,Trimestral,FitZone Los Próceres,337,6,-7,2.66,1,0.07,0.0,0.171132741957373,Bajo
+829,Paola Aguilar,2026-10-31,F,26,Web,Mensual,FitZone Norte,567,9,4,1.02,6,0.325,0.105,0.2997206453347187,Bajo
+830,Nicole Zelaya,2026-10-31,F,36,App,Anual,FitZone La Ceiba,351,7,-8,2.03,1,0.686,0.0,0.0751289620632028,Bajo
+835,Héctor Cálix,2026-10-31,M,41,Recepción,Trimestral,FitZone Norte,285,7,-1,1.47,4,0.517,0.25,0.3525933260109488,Bajo
+836,Jorge Aguilar,2026-10-31,M,24,App,Anual,FitZone Circunvalación,468,10,2,2.38,8,0.34,0.0,0.0701061885742518,Bajo
+840,Edgardo López,2026-10-31,M,17,Recepción,Mensual,FitZone Circunvalación,617,15,1,3.31,6,0.26,0.238,0.1028111574921864,Bajo
+842,Ricardo Cálix,2026-10-31,M,27,Web,Trimestral,FitZone Circunvalación,218,15,3,3.34,1,0.462,0.333,0.2088390120099551,Bajo
+843,Juan López,2026-10-31,M,44,Recepción,Mensual,FitZone Centro,100,9,2,2.1,3,0.433,0.5,0.5754566899797654,Alto
+844,Wendy Banegas,2026-10-31,F,38,App,Mensual,FitZone Centro,325,5,3,0.84,15,0.359,0.364,0.5888849639952529,Alto
+845,Jorge Martínez,2026-10-31,M,35,Recepción,Trimestral,FitZone Circunvalación,654,13,5,1.99,2,0.194,0.0,0.1008717480130907,Bajo
+846,Héctor Euceda,2026-10-31,M,21,App,Trimestral,FitZone Circunvalación,180,10,3,2.18,5,0.214,0.0,0.3284377071683295,Bajo
+848,Lourdes Pineda,2026-10-31,F,28,App,Trimestral,FitZone Los Próceres,205,8,-1,2.39,2,0.257,0.0,0.26510535267532,Bajo
+851,Fernando Banegas,2026-10-31,M,39,App,Mensual,FitZone La Ceiba,339,1,1,0.66,17,0.188,0.333,0.64168569580953,Alto
+852,Ingrid López,2026-10-31,F,33,App,Trimestral,FitZone Norte,467,13,-8,3.3,1,0.409,0.0,0.064030987091042,Bajo
+854,Fátima Aguilar,2026-10-31,F,33,App,Trimestral,FitZone La Ceiba,532,17,10,3.14,2,0.238,0.167,0.0857809004994891,Bajo
+860,Claudia Cruz,2026-10-31,F,36,Web,Trimestral,FitZone Centro,472,14,-11,4.35,3,0.519,0.0,0.0439414592287853,Bajo
+861,Francisco Martínez,2026-10-31,M,20,App,Anual,FitZone Centro,501,8,-6,2.93,2,0.857,0.0,0.0302257874664915,Bajo
+862,Carlos Hernández,2026-10-31,M,34,Web,Trimestral,FitZone Norte,274,9,4,2.15,2,0.417,0.5,0.344489457469161,Bajo
+863,Nicole Aguilar,2026-10-31,F,36,App,Mensual,FitZone Circunvalación,399,10,-7,3.09,5,0.506,0.071,0.1457273525393378,Bajo
+865,Claudia Rodríguez,2026-10-31,F,30,Web,Mensual,FitZone Norte,219,9,-2,2.53,1,0.203,0.375,0.4106541579496306,Medio
+866,Paola Murillo,2026-10-31,F,39,App,Anual,FitZone Norte,482,8,-3,2.29,4,0.734,0.0,0.0500770812035532,Bajo
+869,Edgardo Reyes,2026-10-31,M,34,Web,Mensual,FitZone Centro,518,4,2,0.92,7,0.353,0.333,0.407002560133374,Medio
+872,Lourdes Banegas,2026-10-31,F,17,App,Mensual,FitZone Norte,464,11,4,2.2,2,0.178,0.188,0.2244873116464701,Bajo
+873,Paola Mejía,2026-10-31,F,48,App,Mensual,FitZone Circunvalación,127,4,1,1.16,4,0.143,0.2,0.6392742931878714,Alto
+877,Mario Banegas,2026-10-31,M,32,Recepción,Anual,FitZone Circunvalación,191,24,6,3.99,2,0.046,0.0,0.0733332691142066,Bajo
+878,Alejandra Zelaya,2026-10-31,F,18,App,Mensual,FitZone La Ceiba,246,9,-7,2.73,2,0.438,0.111,0.2526175585472998,Bajo
+880,Héctor Aguilar,2026-10-31,M,25,App,Mensual,FitZone Circunvalación,125,10,2,2.46,2,0.841,0.2,0.3642462868114042,Bajo
+881,Daniela Banegas,2026-10-31,F,33,Recepción,Mensual,FitZone Circunvalación,92,14,2,3.35,6,0.818,0.0,0.3064756484276255,Bajo
+882,María Castillo,2026-10-31,F,28,App,Mensual,FitZone Los Próceres,635,11,0,2.01,1,0.588,0.045,0.105385172035887,Bajo
+884,Andrea Fúnez,2026-10-31,F,18,App,Mensual,FitZone Circunvalación,159,17,-2,4.14,3,0.043,0.0,0.1993090884457009,Bajo
+885,Valeria Banegas,2026-10-31,F,27,Recepción,Trimestral,FitZone Norte,504,15,3,2.85,4,0.605,0.333,0.1099068603532141,Bajo
+886,Nicole Andino,2026-10-31,F,25,App,Estudiante,FitZone Los Próceres,69,10,-10,3.75,3,0.297,0.0,0.2660538333014092,Bajo
+887,Luis Paz,2026-10-31,M,38,Recepción,Mensual,FitZone Los Próceres,259,9,0,2.73,9,0.149,0.111,0.3759108449253543,Bajo
+889,Roberto Cruz,2026-10-31,M,33,Recepción,Mensual,FitZone Circunvalación,497,8,-4,2.41,7,0.164,0.235,0.2329210851095337,Bajo
+890,José Hernández,2026-10-31,M,38,Web,Mensual,FitZone Los Próceres,249,14,-2,3.09,1,0.518,0.444,0.2764912376800889,Bajo
+891,Fátima Mejía,2026-10-31,F,21,Web,Mensual,FitZone Circunvalación,216,5,1,1.39,8,0.047,0.125,0.6049151715871879,Alto
+892,Josué Ramírez,2026-10-31,M,24,Recepción,Trimestral,FitZone La Ceiba,150,18,1,3.83,4,0.561,0.0,0.1596146078012746,Bajo
+893,María Paz,2026-10-31,F,19,Recepción,Estudiante,FitZone La Ceiba,528,5,1,1.3,3,0.551,0.278,0.287725573118321,Bajo
+894,María Reyes,2026-10-31,F,46,Web,Mensual,FitZone Centro,494,5,3,1.63,5,0.13,0.176,0.3388175723960846,Bajo
+896,Roberto Castillo,2026-10-31,M,45,App,Mensual,FitZone Circunvalación,449,11,2,2.18,4,0.093,0.333,0.2644352163701709,Bajo
+899,Ricardo Ortez,2026-10-31,M,22,Recepción,Mensual,FitZone Centro,550,10,-5,3.41,4,0.392,0.158,0.1051157740904435,Bajo
+900,Miguel Mejía,2026-10-31,M,37,Recepción,Mensual,FitZone Los Próceres,300,11,6,2.96,2,0.362,0.1,0.2702773012843444,Bajo
+901,Fernando Cruz,2026-10-31,M,27,App,Mensual,FitZone Norte,69,9,-2,2.54,10,0.84,0.0,0.4081879255264309,Medio
+902,Daniela Andino,2026-10-31,F,26,Recepción,Mensual,FitZone Los Próceres,214,11,-1,3.34,5,0.471,0.0,0.2592944837929735,Bajo
+903,Gabriela Paz,2026-10-31,F,17,Recepción,Estudiante,FitZone La Ceiba,507,11,-2,3.2,2,0.927,0.176,0.1002091858873055,Bajo
+904,Roberto Reyes,2026-10-31,M,43,App,Anual,FitZone Los Próceres,161,11,1,2.39,3,0.545,1.0,0.2372232563498931,Bajo
+905,Valeria Reyes,2026-10-31,F,35,Recepción,Mensual,FitZone Centro,477,8,-3,2.48,2,0.509,0.125,0.1790802700290637,Bajo
+906,Josué Hernández,2026-10-31,M,30,App,Mensual,FitZone Centro,547,2,-1,0.86,12,0.269,0.105,0.3537379875651508,Bajo
+909,Jorge Castillo,2026-10-31,M,24,Recepción,Trimestral,FitZone La Ceiba,310,13,-2,3.09,1,0.234,0.0,0.1538313227182474,Bajo
+910,Kevin Zelaya,2026-10-31,M,30,App,Mensual,FitZone Circunvalación,81,7,-3,1.73,4,0.4,0.333,0.567811637799776,Alto
+911,Mario Banegas,2026-10-31,M,30,Recepción,Mensual,FitZone Los Próceres,176,14,12,1.95,5,0.122,0.167,0.5400788132499622,Alto
+912,Allan Euceda,2026-10-31,M,30,App,Mensual,FitZone Centro,480,17,-2,3.82,4,0.542,0.125,0.0779607986134453,Bajo
+913,Ana Banegas,2026-10-31,F,31,Web,Mensual,FitZone La Ceiba,78,8,-4,2.78,1,0.29,0.667,0.5354831225064028,Alto
+915,Valeria Zelaya,2026-10-31,F,32,Recepción,Anual,FitZone Los Próceres,336,8,-4,2.94,3,0.057,0.0,0.091682689337541,Bajo
+916,Valeria Flores,2026-10-31,F,33,App,Mensual,FitZone Circunvalación,214,9,0,2.22,1,0.353,0.375,0.3964658491597454,Bajo
+917,Carlos Flores,2026-10-31,M,16,App,Trimestral,FitZone Circunvalación,649,3,-2,1.27,1,0.61,0.25,0.1262565400121968,Bajo
+918,Fátima Ortez,2026-10-31,F,36,Web,Trimestral,FitZone Norte,629,8,3,1.57,1,0.674,0.143,0.1225218752374264,Bajo
+919,Allan Paz,2026-10-31,M,40,Recepción,Mensual,FitZone Norte,347,7,1,1.45,4,0.056,0.083,0.4347730871569182,Medio
+920,Roberto Ortez,2026-10-31,M,44,Recepción,Mensual,FitZone Norte,316,13,-8,3.46,1,0.5,0.0,0.1471610504023889,Bajo
+921,Miguel Aguilar,2026-10-31,M,44,Recepción,Trimestral,FitZone Centro,488,9,-5,2.08,2,0.021,0.167,0.1748141548359266,Bajo
+923,Gabriela Flores,2026-10-31,F,37,App,Trimestral,FitZone Centro,271,10,-2,2.4,2,0.204,0.0,0.2155401251680783,Bajo
+924,Alejandra Cálix,2026-10-31,F,29,App,Mensual,FitZone Los Próceres,416,11,0,2.14,2,0.039,0.214,0.2613392481429619,Bajo
+925,Carlos López,2026-10-31,M,30,App,Anual,FitZone Circunvalación,561,14,3,3.61,1,0.72,0.0,0.0194128245712292,Bajo
+926,José Paz,2026-10-31,M,17,App,Mensual,FitZone Los Próceres,445,3,-4,1.76,6,0.152,0.067,0.2939779266391559,Bajo
+927,Fátima Rodríguez,2026-10-31,F,37,App,Mensual,FitZone Los Próceres,146,23,14,4.03,3,0.452,0.0,0.2039327904261674,Bajo
+929,Valeria Mejía,2026-10-31,F,21,App,Trimestral,FitZone Circunvalación,334,8,0,1.34,1,0.313,0.25,0.2994039653639898,Bajo
+930,José Reyes,2026-10-31,M,35,Web,Mensual,FitZone Centro,583,16,2,3.76,1,0.345,0.0,0.0707330369368203,Bajo
+931,Kevin Cálix,2026-10-31,M,40,App,Mensual,FitZone Circunvalación,353,9,-1,2.08,4,0.248,0.333,0.323512945018832,Bajo
+932,Sofía Fúnez,2026-10-31,F,17,App,Trimestral,FitZone Los Próceres,483,8,-7,3.32,4,0.192,0.333,0.1019743590215151,Bajo
+933,Karla Paz,2026-10-31,F,23,Recepción,Estudiante,FitZone Los Próceres,168,12,-10,3.75,4,0.422,0.0,0.2163262248711905,Bajo
+935,Allan Pineda,2026-10-31,M,34,App,Trimestral,FitZone Circunvalación,167,7,-3,2.39,9,0.368,0.0,0.316484545060103,Bajo
+940,Andrea Ramírez,2026-10-31,F,30,Recepción,Mensual,FitZone Norte,70,0,-2,0.4,40,0.75,0.333,0.8871522997141398,Alto
+941,Allan Cruz,2026-10-31,M,21,App,Mensual,FitZone Los Próceres,395,7,1,1.56,2,0.693,0.071,0.2666744948779512,Bajo
+945,Allan Rodríguez,2026-10-31,M,37,Web,Anual,FitZone Norte,511,7,1,3.19,11,0.099,0.0,0.0659009892361386,Bajo
+947,Juan Murillo,2026-10-31,M,51,Web,Mensual,FitZone La Ceiba,316,13,-2,2.92,1,0.492,0.364,0.2450955474473521,Bajo
+949,Gabriela Martínez,2026-10-31,F,31,Recepción,Trimestral,FitZone Los Próceres,249,8,2,1.52,5,0.352,0.0,0.3691468167400023,Bajo
+950,Francisco Euceda,2026-10-31,M,30,App,Anual,FitZone Los Próceres,314,5,0,1.25,3,0.25,0.0,0.1746730396446287,Bajo
+951,Francisco Euceda,2026-10-31,M,30,App,Mensual,FitZone Norte,86,11,-7,3.83,5,0.043,0.0,0.2919373611854261,Bajo
+953,Andrea Rodríguez,2026-10-31,F,16,Recepción,Mensual,FitZone Circunvalación,87,8,-9,2.82,1,0.257,0.0,0.3869982447501603,Bajo
+954,María Martínez,2026-10-31,F,36,App,Mensual,FitZone Circunvalación,167,6,-1,1.97,1,0.468,0.333,0.4562693222861455,Medio
+955,Lourdes Banegas,2026-10-31,F,24,App,Mensual,FitZone Centro,96,17,0,4.3,1,0.373,0.0,0.1923432974855942,Bajo
+957,Francisco Andino,2026-10-31,M,27,App,Trimestral,FitZone La Ceiba,552,8,-3,2.56,1,0.342,0.143,0.0931320011744832,Bajo
+958,Sofía Cálix,2026-10-31,F,18,App,Mensual,FitZone Los Próceres,209,11,-2,2.65,1,0.38,0.0,0.2779035140368141,Bajo
+959,Luis Reyes,2026-10-31,M,25,Web,Estudiante,FitZone Circunvalación,91,7,0,1.62,3,0.714,0.0,0.5257175979108653,Alto
+960,José Paz,2026-10-31,M,17,Recepción,Anual,FitZone Norte,430,19,7,3.22,1,0.172,0.0,0.0505280428127692,Bajo
+961,Lesly Cálix,2026-10-31,F,47,App,Trimestral,FitZone Los Próceres,273,13,-2,3.51,1,0.401,0.0,0.1186609978213921,Bajo
+963,Daniela Martínez,2026-10-31,F,46,Recepción,Mensual,FitZone Centro,372,15,7,2.56,1,0.25,0.231,0.2639307217730242,Bajo
+964,Nicole Rodríguez,2026-10-31,F,17,Recepción,Trimestral,FitZone Circunvalación,259,13,6,2.95,1,0.193,0.0,0.2146834387234125,Bajo
+965,María Ramírez,2026-10-31,F,31,App,Mensual,FitZone Circunvalación,394,19,7,3.66,4,0.573,0.071,0.1147272914300324,Bajo
+968,Ricardo Aguilar,2026-10-31,M,15,Recepción,Mensual,FitZone Centro,126,10,-1,2.39,1,0.186,0.4,0.5016909830310908,Alto
+970,María Aguilar,2026-10-31,F,28,App,Mensual,FitZone Los Próceres,637,13,4,2.48,3,0.283,0.136,0.1127602414978925,Bajo
+971,Ana Banegas,2026-10-31,F,37,Recepción,Mensual,FitZone Los Próceres,499,12,6,2.13,1,0.342,0.235,0.2239482482320265,Bajo
+972,Josué Martínez,2026-10-31,M,28,App,Anual,FitZone Centro,292,12,1,2.92,1,0.279,0.0,0.0782399456435719,Bajo
+973,Karla Aguilar,2026-10-31,F,28,Recepción,Mensual,FitZone Los Próceres,126,13,-4,3.11,2,0.232,0.2,0.3576763280493724,Bajo
+975,Gabriela López,2026-10-31,F,38,Web,Anual,FitZone Circunvalación,642,13,-3,3.91,2,0.337,0.0,0.017669991079261,Bajo
+976,Francisco Andino,2026-10-31,M,24,App,Trimestral,FitZone La Ceiba,163,11,1,3.52,8,0.098,0.0,0.2342562201385496,Bajo
+978,Kevin Euceda,2026-10-31,M,21,App,Mensual,FitZone Los Próceres,373,4,-5,1.35,12,0.486,0.308,0.4156144182200086,Medio
+984,Karla Hernández,2026-10-31,F,30,App,Anual,FitZone Circunvalación,124,8,-7,3.16,7,0.411,1.0,0.2167557085531433,Bajo
+985,Lourdes Rodríguez,2026-10-31,F,26,Web,Trimestral,FitZone Norte,389,15,3,2.47,1,0.219,0.0,0.1655870226804086,Bajo
+987,Carlos Castillo,2026-10-31,M,23,App,Anual,FitZone La Ceiba,306,6,3,1.92,1,0.107,0.0,0.1445791481431518,Bajo
+989,Daniela Martínez,2026-10-31,F,33,App,Mensual,FitZone Norte,556,16,5,3.39,3,0.509,0.0,0.0781807223529087,Bajo
+993,Claudia Martínez,2026-10-31,F,32,App,Anual,FitZone Norte,280,8,3,1.53,7,0.262,0.0,0.1846493465609688,Bajo
+995,José López,2026-10-31,M,33,App,Mensual,FitZone Circunvalación,115,7,-1,1.58,1,0.231,0.25,0.5530377780683279,Alto
+997,Roberto Murillo,2026-10-31,M,41,App,Mensual,FitZone Los Próceres,352,7,-2,2.88,12,0.503,0.083,0.2421381155006741,Bajo
+999,Ana Fúnez,2026-10-31,F,40,App,Mensual,FitZone Centro,222,11,2,1.99,7,0.19,0.125,0.4299285206778062,Medio
+1000,Alejandra Sierra,2026-10-31,F,28,App,Mensual,FitZone Centro,116,5,-1,1.57,10,0.654,0.0,0.5317609949271204,Alto
+1001,Edgardo Banegas,2026-10-31,M,36,Web,Mensual,FitZone Los Próceres,574,13,7,2.77,2,0.22,0.1,0.1459786887945621,Bajo
+1002,Daniela Mejía,2026-10-31,F,28,App,Trimestral,FitZone Los Próceres,359,19,9,3.37,2,0.399,0.0,0.1038899683719372,Bajo
+1004,Ricardo Cálix,2026-10-31,M,22,App,Anual,FitZone Norte,401,10,1,2.81,2,0.199,0.5,0.0890487227933247,Bajo
+1005,Nicole Banegas,2026-10-31,F,25,App,Estudiante,FitZone Los Próceres,263,6,0,1.04,3,0.051,0.222,0.5306235053929564,Alto
+1006,Francisco Ortez,2026-10-31,M,25,App,Mensual,FitZone Los Próceres,177,12,-3,2.69,3,0.118,0.0,0.3266929789407228,Bajo
+1007,Héctor Sierra,2026-10-31,M,31,App,Trimestral,FitZone Norte,403,15,1,3.65,3,0.1,0.0,0.0915984478768338,Bajo
+1008,Juan Murillo,2026-10-31,M,16,App,Mensual,FitZone Circunvalación,250,12,0,2.27,1,0.506,0.444,0.3372097592729122,Bajo
+1012,Roberto Sierra,2026-10-31,M,22,App,Estudiante,FitZone Norte,499,15,4,2.61,3,0.543,0.176,0.1389781469683662,Bajo
+1013,Nicole Zelaya,2026-10-31,F,22,App,Anual,FitZone Los Próceres,120,14,1,2.74,2,0.319,1.0,0.2351580315585777,Bajo
+1015,Francisco Andino,2026-10-31,M,17,Web,Anual,FitZone Centro,607,6,1,2.06,4,0.307,0.0,0.0608875685709179,Bajo
+1017,Roberto López,2026-10-31,M,23,Web,Mensual,FitZone Los Próceres,231,14,5,2.09,3,0.217,0.125,0.4191931927043572,Medio
+1018,Juan Castillo,2026-10-31,M,23,Recepción,Anual,FitZone La Ceiba,381,19,9,3.64,1,0.242,0.5,0.068015756828512,Bajo
+1020,Ricardo Sierra,2026-10-31,M,37,App,Mensual,FitZone Centro,250,3,-4,1.26,10,0.022,0.222,0.5705152557785329,Alto
+1021,José Murillo,2026-10-31,M,31,Recepción,Mensual,FitZone Circunvalación,563,2,-2,0.7,7,0.446,0.316,0.3690728709958097,Bajo
+1022,Mario Sierra,2026-10-31,M,34,App,Mensual,FitZone Circunvalación,250,10,-2,2.58,2,0.413,0.444,0.3262945118244265,Bajo
+1024,Allan Ramírez,2026-10-31,M,16,Recepción,Mensual,FitZone La Ceiba,636,12,3,2.55,1,0.155,0.136,0.1277385723842797,Bajo
+1025,Gabriela Euceda,2026-10-31,F,39,App,Mensual,FitZone Norte,216,9,8,1.75,2,0.389,0.0,0.4237388486269306,Medio
+1026,Valeria Cruz,2026-10-31,F,25,App,Trimestral,FitZone Centro,633,7,-1,2.06,2,0.516,0.125,0.0884374450538993,Bajo
+1028,Andrea Andino,2026-10-31,F,53,App,Mensual,FitZone Centro,256,3,-6,0.98,13,0.0,0.444,0.6441929536456592,Alto
+1030,Wendy Ortez,2026-10-31,F,24,App,Estudiante,FitZone Los Próceres,249,16,0,3.77,3,0.657,0.111,0.1533585710045233,Bajo
+1033,Edgardo Euceda,2026-10-31,M,37,App,Mensual,FitZone La Ceiba,497,7,-1,1.97,1,0.707,0.059,0.1652774960363274,Bajo
+1035,Alejandra Hernández,2026-10-31,F,22,Recepción,Trimestral,FitZone Los Próceres,554,12,-1,2.78,2,0.564,0.286,0.0920093194436994,Bajo
+1037,Josué Castillo,2026-10-31,M,22,Recepción,Estudiante,FitZone Circunvalación,229,9,-13,4.4,4,0.167,0.0,0.163666570706262,Bajo
+1038,Ingrid Fúnez,2026-10-31,F,30,App,Mensual,FitZone Norte,69,7,-4,2.03,2,0.35,0.0,0.476586104371725,Medio
+1041,Lourdes Reyes,2026-10-31,F,24,Recepción,Estudiante,FitZone Circunvalación,646,13,-3,3.35,3,0.191,0.136,0.0811210415699142,Bajo
+1042,Luis Flores,2026-10-31,M,40,App,Anual,FitZone Circunvalación,494,11,-11,3.51,1,0.113,0.0,0.0285080877518904,Bajo
+1043,Roberto Ramírez,2026-10-31,M,21,App,Estudiante,FitZone Los Próceres,183,7,-1,1.8,11,0.532,0.286,0.5048040644350759,Alto
+1044,Alejandra Cruz,2026-10-31,F,15,Recepción,Trimestral,FitZone Los Próceres,253,11,3,2.41,2,0.483,0.333,0.2821046824503328,Bajo
+1045,Ingrid Mejía,2026-10-31,F,26,App,Mensual,FitZone La Ceiba,247,4,-7,2.61,11,0.424,0.111,0.3431808146891821,Bajo
+1046,Paola Martínez,2026-10-31,F,34,Recepción,Mensual,FitZone Circunvalación,70,11,5,1.7,2,0.529,0.0,0.543684260643857,Alto
+1047,Allan Ramírez,2026-10-31,M,42,Recepción,Trimestral,FitZone Los Próceres,342,13,2,3.64,1,0.275,0.25,0.1375583564288612,Bajo
+1048,Jorge Ramírez,2026-10-31,M,23,Recepción,Mensual,FitZone Los Próceres,627,10,-5,2.01,1,0.233,0.238,0.152109355592365,Bajo
+1050,Mario Fúnez,2026-10-31,M,38,Recepción,Mensual,FitZone Circunvalación,540,8,1,2.31,5,0.545,0.056,0.1728430137012238,Bajo
+1052,Héctor Pineda,2026-10-31,M,33,Recepción,Mensual,FitZone La Ceiba,170,12,5,2.35,1,0.561,0.0,0.3720173417089121,Bajo
+1053,Carlos Rodríguez,2026-10-31,M,22,Web,Estudiante,FitZone Centro,97,11,3,2.45,4,0.176,0.25,0.5324561068413519,Alto
+1056,Fernando Castillo,2026-10-31,M,15,App,Estudiante,FitZone Norte,150,12,2,2.99,1,0.469,0.0,0.2864378716964353,Bajo
+1057,Héctor Aguilar,2026-10-31,M,43,App,Mensual,FitZone Circunvalación,487,18,-1,3.64,2,0.458,0.118,0.0804025888773454,Bajo
+1060,Ana Fúnez,2026-10-31,F,28,App,Mensual,FitZone Los Próceres,79,15,1,3.54,2,0.3,0.0,0.2892033992905096,Bajo
+1061,Lourdes Flores,2026-10-31,F,27,App,Trimestral,FitZone Centro,419,16,2,3.54,1,0.274,0.0,0.0794827028736595,Bajo
+1062,Francisco Hernández,2026-10-31,M,19,Recepción,Trimestral,FitZone Centro,435,13,-10,3.96,1,0.199,0.6,0.0956567052904043,Bajo
+1063,María Martínez,2026-10-31,F,21,Recepción,Trimestral,FitZone Norte,98,18,-3,5.64,2,0.367,0.5,0.1198887284995871,Bajo
+1064,José Euceda,2026-10-31,M,45,Recepción,Trimestral,FitZone La Ceiba,109,7,4,1.54,16,0.042,0.0,0.610028232246021,Alto
+1065,Miguel Ortez,2026-10-31,M,16,App,Trimestral,FitZone Circunvalación,78,19,9,3.68,2,0.415,1.0,0.3357818773516388,Bajo
+1067,Francisco Rodríguez,2026-10-31,M,44,App,Mensual,FitZone Circunvalación,482,18,3,3.83,1,0.758,0.176,0.0710826278447042,Bajo
+1068,Luis Castillo,2026-10-31,M,34,App,Mensual,FitZone Los Próceres,668,8,6,1.46,2,0.388,0.261,0.1775184190547215,Bajo
+1071,Luis Paz,2026-10-31,M,39,App,Anual,FitZone Los Próceres,322,14,-5,3.83,1,0.409,0.0,0.0387716403708848,Bajo
+1073,Ricardo Ortez,2026-10-31,M,31,App,Mensual,FitZone Los Próceres,420,2,-8,1.27,24,0.447,0.214,0.4538903085130472,Medio
+1076,Daniela Martínez,2026-10-31,F,42,App,Anual,FitZone Los Próceres,189,7,0,1.85,3,0.44,1.0,0.2936057590553887,Bajo
+1077,Claudia Ramírez,2026-10-31,F,17,App,Mensual,FitZone La Ceiba,275,8,-4,2.09,2,0.256,0.2,0.3411921544149357,Bajo
+1080,Claudia Pineda,2026-10-31,F,37,Recepción,Anual,FitZone Los Próceres,162,14,5,2.72,1,0.302,0.0,0.1446448687927506,Bajo
+1081,Valeria Martínez,2026-10-31,F,44,App,Mensual,FitZone Norte,167,18,5,4.11,1,0.214,0.0,0.1917230693854842,Bajo
+1082,Karla Mejía,2026-10-31,F,29,App,Trimestral,FitZone Los Próceres,581,7,-4,2.81,4,0.416,0.0,0.0737120903350364,Bajo
+1083,Fátima López,2026-10-31,F,25,App,Mensual,FitZone Circunvalación,325,14,6,1.83,1,0.788,0.364,0.2957661240057238,Bajo
+1088,Juan Ramírez,2026-10-31,M,17,Recepción,Estudiante,FitZone Norte,454,8,1,2.41,2,0.263,0.188,0.235540299329478,Bajo
+1089,Héctor Cruz,2026-10-31,M,22,App,Mensual,FitZone Circunvalación,651,13,0,3.45,2,0.237,0.136,0.0675108275655295,Bajo
+1090,Jorge Ramírez,2026-10-31,M,20,Recepción,Anual,FitZone Norte,491,11,-2,2.25,1,0.361,0.0,0.0597196483708215,Bajo
+1091,Allan Cruz,2026-10-31,M,38,Recepción,Anual,FitZone Circunvalación,619,9,3,2.42,1,0.612,0.5,0.0518742142139472,Bajo
+1093,Paola Mejía,2026-10-31,F,30,App,Mensual,FitZone Circunvalación,143,5,1,0.98,1,0.2,0.2,0.6135020682470719,Alto
+1094,Carlos Ortez,2026-10-31,M,20,Recepción,Trimestral,FitZone Circunvalación,339,13,2,2.75,6,0.466,0.0,0.1741713374847405,Bajo
+1095,Lourdes Martínez,2026-10-31,F,30,App,Mensual,FitZone Los Próceres,664,12,-2,2.55,1,0.455,0.043,0.0774599124133139,Bajo
+1096,Daniela Zelaya,2026-10-31,F,38,App,Mensual,FitZone Centro,530,3,-3,1.7,14,0.109,0.111,0.2998882529103205,Bajo
+1098,Alejandra Mejía,2026-10-31,F,36,App,Trimestral,FitZone Centro,615,17,3,3.36,3,0.383,0.0,0.0457671603873921,Bajo
+1099,Lesly Rodríguez,2026-10-31,F,21,App,Estudiante,FitZone Norte,86,18,10,3.42,4,0.214,0.0,0.3346002112777805,Bajo
+1100,Francisco López,2026-10-31,M,30,Web,Mensual,FitZone Circunvalación,181,8,-5,2.24,6,0.517,0.286,0.4456700018509804,Medio
+1101,Luis Ortez,2026-10-31,M,39,Recepción,Mensual,FitZone Centro,182,16,4,3.5,2,0.308,0.0,0.2591003393999729,Bajo
+1102,Fátima Fúnez,2026-10-31,F,17,App,Estudiante,FitZone La Ceiba,330,16,5,3.18,3,0.54,0.182,0.1804615259656081,Bajo
+1103,Óscar Banegas,2026-10-31,M,31,Web,Anual,FitZone Norte,222,2,-1,1.39,5,0.409,0.0,0.2506688393122485,Bajo
+1104,Karla Cálix,2026-10-31,F,23,Web,Mensual,FitZone La Ceiba,211,4,1,1.16,10,0.571,0.375,0.6291111393886418,Alto
+1106,Juan Zelaya,2026-10-31,M,17,App,Anual,FitZone La Ceiba,420,4,1,0.83,4,0.24,0.0,0.1620716508372524,Bajo
+1108,Edgardo Euceda,2026-10-31,M,32,App,Trimestral,FitZone Circunvalación,356,12,4,2.18,3,0.099,0.0,0.2078926941371688,Bajo
+1109,Sofía Ortez,2026-10-31,F,32,App,Mensual,FitZone Los Próceres,286,4,-8,2.4,3,0.133,0.3,0.3438823269795537,Bajo
+1110,Mario Castillo,2026-10-31,M,26,App,Mensual,FitZone Circunvalación,165,6,-4,1.74,5,0.122,0.667,0.595697625129627,Alto
+1111,Nicole Aguilar,2026-10-31,F,30,App,Mensual,FitZone Los Próceres,259,11,4,2.78,3,0.039,0.222,0.3341731244368791,Bajo
+1114,Roberto Fúnez,2026-10-31,M,32,App,Anual,FitZone Los Próceres,79,5,-8,2.13,4,0.208,0.0,0.220764383447965,Bajo
+1115,Ricardo Castillo,2026-10-31,M,27,App,Mensual,FitZone Norte,659,7,-4,2.43,1,0.231,0.273,0.1149221440525238,Bajo
+1116,Valeria Rodríguez,2026-10-31,F,41,App,Anual,FitZone Los Próceres,98,6,-1,2.07,4,0.414,0.0,0.2147280664075575,Bajo
+1117,Fátima Ortez,2026-10-31,F,34,Recepción,Mensual,FitZone Centro,628,8,4,2.06,3,0.481,0.286,0.1738239697078485,Bajo
+1119,Sofía Pineda,2026-10-31,F,36,Recepción,Mensual,FitZone Norte,569,13,-5,3.67,2,0.174,0.105,0.084594298722662,Bajo
+1122,Valeria Murillo,2026-10-31,F,16,Web,Trimestral,FitZone Circunvalación,127,11,-4,2.59,3,0.383,0.5,0.3756833305330757,Bajo
+1125,Kevin Castillo,2026-10-31,M,16,Recepción,Anual,FitZone Norte,305,7,-4,1.9,4,0.169,0.0,0.1512288177162228,Bajo
+1126,Óscar Zelaya,2026-10-31,M,20,App,Trimestral,FitZone La Ceiba,206,12,2,2.89,2,0.129,0.0,0.2257810920835175,Bajo
+1128,Andrea Aguilar,2026-10-31,F,29,Recepción,Mensual,FitZone Los Próceres,64,10,4,1.86,1,0.529,0.0,0.5260134683579238,Alto
+1130,Andrea Mejía,2026-10-31,F,26,Recepción,Mensual,FitZone Norte,555,3,-4,1.64,2,0.738,0.158,0.1998229983013444,Bajo
+1132,Josué Fúnez,2026-10-31,M,31,Recepción,Mensual,FitZone Circunvalación,499,14,4,3.23,2,0.122,0.059,0.1408800704639803,Bajo
+1133,Ingrid Mejía,2026-10-31,F,16,App,Mensual,FitZone Circunvalación,177,17,8,3.24,2,0.28,0.0,0.2680985037527065,Bajo
+1136,Daniela Ramírez,2026-10-31,F,18,Recepción,Anual,FitZone Norte,444,1,-3,0.57,27,0.278,0.0,0.2998740361412285,Bajo
+1137,Kevin Martínez,2026-10-31,M,37,App,Mensual,FitZone Norte,171,3,-4,1.56,3,0.553,0.167,0.4793769335514213,Medio
+1138,Nicole Reyes,2026-10-31,F,27,Web,Mensual,FitZone Circunvalación,186,17,10,3.2,2,0.271,0.143,0.3316261316401055,Bajo
+1140,Daniela Mejía,2026-10-31,F,41,Web,Mensual,FitZone Norte,152,15,3,2.58,1,0.339,0.0,0.3668065550726098,Bajo
+1142,Óscar Flores,2026-10-31,M,42,App,Mensual,FitZone Los Próceres,124,10,-4,3.05,2,0.241,0.0,0.3182527136502683,Bajo
+1144,Luis Hernández,2026-10-31,M,22,App,Estudiante,FitZone Circunvalación,385,9,2,1.42,7,0.795,0.154,0.30621095114841,Bajo
+1145,Allan Castillo,2026-10-31,M,26,App,Mensual,FitZone Centro,646,27,9,4.51,1,0.115,0.0,0.034055836213168,Bajo
+1148,Fernando Sierra,2026-10-31,M,30,Recepción,Trimestral,FitZone Circunvalación,459,13,-3,3.07,4,0.488,0.0,0.0940903186910935,Bajo
+1151,Ingrid Aguilar,2026-10-31,F,30,App,Trimestral,FitZone Centro,525,11,-2,1.88,2,0.184,0.167,0.1397796159825796,Bajo
+1152,Ana Pineda,2026-10-31,F,35,Web,Anual,FitZone Los Próceres,415,10,-3,3.54,1,0.348,0.0,0.0456435359878744,Bajo
+1156,María Aguilar,2026-10-31,F,24,Recepción,Mensual,FitZone Los Próceres,151,13,4,2.83,1,0.197,0.0,0.3692510529691739,Bajo
+1158,Claudia Zelaya,2026-10-31,F,32,App,Mensual,FitZone Circunvalación,423,10,-2,3.49,5,0.578,0.067,0.1220584316211238,Bajo
+1159,Ricardo Sierra,2026-10-31,M,40,App,Trimestral,FitZone Centro,166,8,0,2.11,2,0.14,0.0,0.3354080727488757,Bajo
+1161,Ricardo Ramírez,2026-10-31,M,25,Recepción,Mensual,FitZone La Ceiba,86,19,2,4.15,1,0.157,0.0,0.2519707432825602,Bajo
+1162,María Ramírez,2026-10-31,F,40,Recepción,Anual,FitZone Circunvalación,657,4,-2,1.91,1,0.0,1.0,0.1075062948288797,Bajo
+1165,Jorge Ramírez,2026-10-31,M,40,Web,Trimestral,FitZone Los Próceres,543,16,7,2.58,1,0.34,0.286,0.1187440706687593,Bajo
+1166,Óscar Fúnez,2026-10-31,M,29,App,Mensual,FitZone Los Próceres,254,18,3,3.91,2,0.359,0.111,0.1608434847551066,Bajo
+1168,Ana Murillo,2026-10-31,F,48,Recepción,Trimestral,FitZone Los Próceres,363,15,2,2.97,3,0.429,0.2,0.1522439094238318,Bajo
+1169,Karla Banegas,2026-10-31,F,52,Recepción,Anual,FitZone Circunvalación,360,20,1,3.93,6,0.099,0.0,0.0481004527005666,Bajo
+1172,Sofía López,2026-10-31,F,35,App,Mensual,FitZone Los Próceres,624,10,-1,2.6,8,0.142,0.095,0.1291887762636051,Bajo
+1173,Óscar Hernández,2026-10-31,M,25,App,Estudiante,FitZone La Ceiba,170,14,8,1.85,2,0.022,0.0,0.4620477932879232,Medio
+1174,Paola Andino,2026-10-31,F,21,Recepción,Anual,FitZone La Ceiba,434,9,7,1.98,2,0.171,0.0,0.1096592217573488,Bajo
+1175,Daniela Flores,2026-10-31,F,17,App,Anual,FitZone Norte,332,13,7,3.12,1,0.054,1.0,0.1401115742986736,Bajo
+1176,Karla Murillo,2026-10-31,F,40,App,Trimestral,FitZone Circunvalación,150,20,4,3.5,1,0.613,0.0,0.1457809481304818,Bajo
+1177,Claudia Euceda,2026-10-31,F,22,Recepción,Estudiante,FitZone Los Próceres,645,10,-2,4.32,5,0.221,0.182,0.0635542529673177,Bajo
+1181,Lesly Pineda,2026-10-31,F,40,Recepción,Trimestral,FitZone Los Próceres,127,8,6,1.54,2,0.393,0.5,0.5441137804955679,Alto
+1183,Karla Ramírez,2026-10-31,F,27,App,Mensual,FitZone La Ceiba,552,12,0,2.65,5,0.397,0.263,0.1393245054498657,Bajo
+1184,Jorge Flores,2026-10-31,M,33,Recepción,Anual,FitZone Circunvalación,511,7,0,1.89,1,0.558,0.5,0.0927805031284592,Bajo
+1185,Ana Castillo,2026-10-31,F,28,Web,Mensual,FitZone Norte,83,10,-10,3.37,4,0.625,0.0,0.3000674120441339,Bajo
+1186,Jorge Ortez,2026-10-31,M,36,App,Mensual,FitZone Los Próceres,588,5,2,1.1,4,0.478,0.2,0.2439793762888732,Bajo
+1187,Allan Sierra,2026-10-31,M,29,App,Mensual,FitZone Centro,63,11,-2,3.11,3,0.429,0.0,0.3450339177881788,Bajo
+1190,Karla Cruz,2026-10-31,F,26,App,Mensual,FitZone Circunvalación,311,6,-1,2.54,5,0.292,0.182,0.3058251885516367,Bajo
+1191,Mario Euceda,2026-10-31,M,16,App,Estudiante,FitZone Centro,213,10,5,2.27,1,0.203,0.125,0.3844726197777304,Bajo
+1193,Mario Paz,2026-10-31,M,24,App,Anual,FitZone La Ceiba,512,9,1,1.96,2,0.259,0.5,0.0894088971989882,Bajo
+1195,Ricardo López,2026-10-31,M,40,Recepción,Mensual,FitZone Circunvalación,93,10,-9,4.14,2,0.236,0.0,0.2518306185807486,Bajo
+1197,Ingrid Martínez,2026-10-31,F,34,Web,Mensual,FitZone Norte,288,9,1,2.07,4,0.318,0.3,0.4115377599787622,Medio
+1199,Miguel Fúnez,2026-10-31,M,52,App,Trimestral,FitZone Norte,369,19,5,3.53,2,0.355,0.0,0.0899650873410961,Bajo
+1200,Francisco Zelaya,2026-10-31,M,43,App,Anual,FitZone Circunvalación,367,8,3,2.57,7,0.4,0.0,0.0898455965729708,Bajo
+1202,Juan Cruz,2026-10-31,M,18,App,Mensual,FitZone La Ceiba,333,13,3,2.94,2,0.036,0.083,0.2310757938069452,Bajo
+1203,José Fúnez,2026-10-31,M,36,Recepción,Trimestral,FitZone Los Próceres,83,7,-11,3.2,3,0.632,0.0,0.2405146187395153,Bajo
+1205,Alejandra Zelaya,2026-10-31,F,27,Recepción,Mensual,FitZone Norte,173,17,5,2.79,4,0.478,0.167,0.347717335465363,Bajo
+1206,Nicole Paz,2026-10-31,F,44,App,Mensual,FitZone Circunvalación,138,8,0,2.33,3,0.391,0.2,0.4328516067545186,Medio
+1207,María Ramírez,2026-10-31,F,32,Recepción,Mensual,FitZone Circunvalación,311,16,1,3.62,4,0.068,0.091,0.2045773157835366,Bajo
+1208,Jorge Pineda,2026-10-31,M,30,App,Trimestral,FitZone Circunvalación,349,18,5,3.73,2,0.532,0.0,0.0831670822294652,Bajo
+1210,Juan Aguilar,2026-10-31,M,27,App,Mensual,FitZone Centro,659,14,-4,3.78,1,0.312,0.136,0.048840163686798,Bajo
+1213,Sofía Aguilar,2026-10-31,F,16,App,Mensual,FitZone Norte,282,15,-3,3.3,3,0.331,0.0,0.1765896424562837,Bajo
+1214,Francisco Ortez,2026-10-31,M,21,Recepción,Mensual,FitZone Norte,391,11,-2,3.2,1,0.492,0.0,0.1517913945869958,Bajo
+1216,Ana Cálix,2026-10-31,F,48,App,Mensual,FitZone Circunvalación,69,14,2,2.74,1,0.667,0.0,0.3374499490670641,Bajo
+1219,José Andino,2026-10-31,M,43,Recepción,Anual,FitZone Circunvalación,390,8,-2,1.76,4,0.224,0.0,0.1229361685998009,Bajo
+1220,Jorge Castillo,2026-10-31,M,21,App,Mensual,FitZone Los Próceres,488,10,-1,2.27,1,0.411,0.294,0.1831865629373988,Bajo
+1221,Jorge Pineda,2026-10-31,M,26,Web,Mensual,FitZone Centro,64,20,2,4.27,6,0.128,0.0,0.2851893213190076,Bajo
+1222,María Aguilar,2026-10-31,F,50,Web,Mensual,FitZone Norte,177,6,2,1.15,3,0.379,0.0,0.5666510428774899,Alto
+1223,Óscar Martínez,2026-10-31,M,26,App,Anual,FitZone Centro,158,19,9,4.74,1,0.103,0.0,0.058503351859459,Bajo
+1224,Andrea Rodríguez,2026-10-31,F,25,Recepción,Trimestral,FitZone Los Próceres,81,8,-4,2.59,6,0.667,0.0,0.3320226530451698,Bajo
+1225,Andrea Ramírez,2026-10-31,F,37,Web,Mensual,FitZone Circunvalación,637,1,-6,1.23,12,0.357,0.136,0.2713849615737686,Bajo
+1227,Ana Andino,2026-10-31,F,37,App,Mensual,FitZone La Ceiba,544,9,-4,2.33,3,0.503,0.158,0.1388170638339693,Bajo
+1228,Josué Castillo,2026-10-31,M,36,App,Trimestral,FitZone Los Próceres,321,2,-3,0.94,3,0.209,0.25,0.3975107008359274,Bajo
+1229,Luis Ortez,2026-10-31,M,34,App,Mensual,FitZone Los Próceres,662,12,1,2.65,2,0.06,0.13,0.1023729305760756,Bajo
+1230,Mario Ortez,2026-10-31,M,22,App,Anual,FitZone Los Próceres,259,13,-4,3.32,1,0.569,0.0,0.0570463790135356,Bajo
+1232,Sofía Murillo,2026-10-31,F,33,App,Mensual,FitZone Circunvalación,62,11,3,2.37,1,0.381,0.0,0.4403923016300328,Medio
+1234,Andrea Castillo,2026-10-31,F,26,App,Mensual,FitZone Los Próceres,109,5,2,1.22,1,0.368,0.0,0.5664040084095289,Alto
+1235,Óscar Hernández,2026-10-31,M,28,Recepción,Mensual,FitZone Norte,269,17,1,3.83,1,0.224,0.0,0.1736573513198767,Bajo
+1240,Roberto Andino,2026-10-31,M,27,Recepción,Trimestral,FitZone Norte,457,11,-9,3.61,6,0.309,0.167,0.0908592244641045,Bajo
+1241,Valeria Banegas,2026-10-31,F,43,Recepción,Anual,FitZone Circunvalación,358,4,-4,2.17,8,0.189,0.0,0.1363350367221637,Bajo
+1242,Roberto López,2026-10-31,M,17,Web,Anual,FitZone Norte,387,7,1,2.84,1,0.274,0.5,0.1090992519839112,Bajo
+1245,Ingrid Euceda,2026-10-31,F,32,App,Mensual,FitZone La Ceiba,251,14,6,3.21,2,0.13,0.111,0.2599486776528986,Bajo
+1246,Wendy Sierra,2026-10-31,F,32,Web,Anual,FitZone Norte,341,10,-5,2.24,6,0.349,0.0,0.1080980242910204,Bajo
+1247,Wendy López,2026-10-31,F,22,App,Mensual,FitZone Norte,234,13,0,2.75,2,0.587,0.125,0.2509354576202706,Bajo
+1250,Juan Banegas,2026-10-31,M,16,Web,Trimestral,FitZone Los Próceres,211,5,1,1.09,5,0.667,0.0,0.4283664939170545,Medio
+1252,Fernando Murillo,2026-10-31,M,32,App,Mensual,FitZone La Ceiba,183,7,-1,1.57,2,0.171,0.286,0.5176325470488935,Alto
+1255,Gabriela Andino,2026-10-31,F,25,Recepción,Mensual,FitZone Circunvalación,621,15,4,3.04,1,0.785,0.048,0.0735936584274067,Bajo
+1256,Alejandra Ortez,2026-10-31,F,30,App,Trimestral,FitZone Circunvalación,442,13,1,2.99,1,0.238,0.0,0.0997464856900763,Bajo
+1258,Francisco Ortez,2026-10-31,M,36,Recepción,Trimestral,FitZone Los Próceres,85,8,1,1.98,4,0.667,0.0,0.4019400708405385,Medio
+1260,Josué Zelaya,2026-10-31,M,47,App,Mensual,FitZone Los Próceres,149,7,-2,2.44,3,0.404,0.2,0.4074267525890934,Medio
+1264,Lourdes Andino,2026-10-31,F,16,Web,Trimestral,FitZone Circunvalación,211,9,-6,3.55,4,0.346,0.333,0.2187434084225944,Bajo
+1265,Héctor Pineda,2026-10-31,M,37,Recepción,Anual,FitZone Norte,97,8,-6,2.74,2,0.737,0.0,0.1405023638261849,Bajo
+1266,Karla Banegas,2026-10-31,F,31,Recepción,Mensual,FitZone Norte,331,5,-1,1.65,1,0.41,0.167,0.3803325059142082,Bajo
+1269,Karla López,2026-10-31,F,41,App,Mensual,FitZone Norte,286,6,-11,2.47,3,0.386,0.2,0.2719506497338929,Bajo
+1270,Kevin Euceda,2026-10-31,M,44,Web,Trimestral,FitZone Los Próceres,635,16,2,4.17,3,0.116,0.0,0.0411729234446811,Bajo
+1271,Jorge Banegas,2026-10-31,M,27,App,Mensual,FitZone Circunvalación,197,11,-1,3.09,1,0.322,0.143,0.275463374223667,Bajo
+1272,Wendy Sierra,2026-10-31,F,41,App,Anual,FitZone Los Próceres,555,9,0,2.31,4,0.634,0.0,0.0424481828485791,Bajo
+1273,Mario Aguilar,2026-10-31,M,22,Recepción,Anual,FitZone Centro,548,3,-1,1.0,1,0.564,0.0,0.0947522477360735,Bajo
+1274,Claudia Andino,2026-10-31,F,20,Web,Estudiante,FitZone Centro,493,10,4,1.73,9,0.164,0.118,0.3141300235898363,Bajo
+1275,Jorge Cruz,2026-10-31,M,54,Web,Mensual,FitZone Circunvalación,544,9,1,2.59,3,0.333,0.211,0.1754416377031017,Bajo
+1277,Andrea Ramírez,2026-10-31,F,18,App,Estudiante,FitZone La Ceiba,380,8,-2,1.93,4,0.695,0.0,0.2290434816800521,Bajo
+1279,Wendy Pineda,2026-10-31,F,23,App,Trimestral,FitZone Centro,574,9,3,1.77,4,0.628,0.143,0.1221547335329699,Bajo
+1280,Francisco Cálix,2026-10-31,M,34,Web,Mensual,FitZone Los Próceres,260,11,-4,3.15,2,0.342,0.111,0.2513758449168072,Bajo
+1281,Fátima López,2026-10-31,F,31,Recepción,Mensual,FitZone La Ceiba,445,5,-11,2.94,1,0.048,0.267,0.1994369467639503,Bajo
+1284,Daniela Euceda,2026-10-31,F,33,App,Anual,FitZone Circunvalación,591,8,-7,2.52,6,0.352,0.0,0.0376812609672083,Bajo
+1285,Roberto Mejía,2026-10-31,M,41,Web,Mensual,FitZone Circunvalación,342,10,5,2.74,12,0.657,0.167,0.3022317478032818,Bajo
+1287,Francisco Sierra,2026-10-31,M,19,Recepción,Estudiante,FitZone La Ceiba,407,14,3,4.04,5,0.574,0.071,0.116067451025319,Bajo
+1288,Óscar Hernández,2026-10-31,M,30,App,Mensual,FitZone Los Próceres,557,8,-8,2.44,8,0.273,0.263,0.161899669769595,Bajo
+1291,Lourdes Aguilar,2026-10-31,F,35,Recepción,Trimestral,FitZone Los Próceres,571,20,11,3.14,1,0.016,0.0,0.0805912266823937,Bajo
+1296,Kevin Pineda,2026-10-31,M,23,App,Mensual,FitZone Circunvalación,92,18,4,3.8,1,0.58,0.25,0.2526799725404348,Bajo
+1299,Lesly Ramírez,2026-10-31,F,26,Recepción,Anual,FitZone Los Próceres,231,10,6,1.73,1,0.632,0.0,0.1670303791045983,Bajo
+1300,José Andino,2026-10-31,M,44,Web,Mensual,FitZone Norte,408,4,2,1.44,2,0.357,0.286,0.3991635944846242,Bajo
+1301,Miguel Ortez,2026-10-31,M,34,Recepción,Mensual,FitZone La Ceiba,494,8,-3,2.75,3,0.108,0.176,0.1923113505533054,Bajo
+1303,Luis Pineda,2026-10-31,M,34,App,Anual,FitZone Norte,207,8,-4,2.23,8,0.121,0.0,0.1696199890212199,Bajo
+1306,Josué Cruz,2026-10-31,M,41,App,Trimestral,FitZone Norte,120,8,1,2.45,4,0.548,0.5,0.3823789436608086,Bajo
+1308,Nicole Banegas,2026-10-31,F,26,App,Anual,FitZone Los Próceres,559,4,-4,1.98,9,0.266,0.0,0.0691143005250354,Bajo
+1310,Juan Pineda,2026-10-31,M,20,App,Mensual,FitZone Circunvalación,574,14,0,2.52,1,0.348,0.25,0.1210720705755647,Bajo
+1313,Alejandra Hernández,2026-10-31,F,16,Web,Estudiante,FitZone Los Próceres,85,8,0,2.55,3,0.258,0.0,0.4778147744466905,Medio
+1314,Andrea Pineda,2026-10-31,F,15,Recepción,Trimestral,FitZone Norte,216,11,5,2.4,3,0.595,0.0,0.2647418221315882,Bajo
+1317,Josué Aguilar,2026-10-31,M,29,App,Mensual,FitZone Los Próceres,326,11,-2,2.43,3,0.584,0.364,0.2584064891303916,Bajo
+1318,Daniela Pineda,2026-10-31,F,28,App,Mensual,FitZone Norte,281,10,4,2.34,3,0.532,0.2,0.308898789621237,Bajo
+1319,Andrea Pineda,2026-10-31,F,37,Web,Anual,FitZone Norte,61,4,-4,1.61,6,0.571,0.0,0.3061171509975245,Bajo
+1320,Fernando Pineda,2026-10-31,M,17,App,Mensual,FitZone La Ceiba,322,6,3,2.39,3,0.309,0.364,0.3422567395698352,Bajo
+1322,Ricardo Martínez,2026-10-31,M,16,Recepción,Trimestral,FitZone Centro,222,8,-1,1.95,3,0.452,0.333,0.3598491596585813,Bajo
+1323,Karla Ramírez,2026-10-31,F,37,Recepción,Mensual,FitZone Centro,197,13,-1,3.55,6,0.47,0.286,0.2849763569169482,Bajo
+1324,Ana Aguilar,2026-10-31,F,22,Web,Trimestral,FitZone La Ceiba,113,13,0,2.97,1,0.771,0.5,0.2971414576087133,Bajo
+1325,Carlos López,2026-10-31,M,17,App,Mensual,FitZone La Ceiba,425,10,-4,3.44,3,0.153,0.2,0.1489063664522738,Bajo
+1329,Carlos Paz,2026-10-31,M,24,Web,Mensual,FitZone Centro,127,12,0,2.98,4,0.037,0.0,0.4054205865847649,Medio
+1331,Ricardo Banegas,2026-10-31,M,20,Recepción,Mensual,FitZone Circunvalación,413,13,0,3.22,1,0.489,0.214,0.1579846234338135,Bajo
+1332,Héctor Cálix,2026-10-31,M,37,Web,Trimestral,FitZone Los Próceres,552,4,-6,1.27,10,0.61,0.143,0.2038028172058157,Bajo
+1333,Josué Mejía,2026-10-31,M,33,Recepción,Mensual,FitZone Norte,290,14,-7,3.09,1,0.289,0.1,0.2081654308624393,Bajo
+1335,Karla Mejía,2026-10-31,F,25,App,Estudiante,FitZone La Ceiba,277,9,-2,2.3,1,0.484,0.2,0.2892814965550045,Bajo
+1336,Ricardo Pineda,2026-10-31,M,29,App,Trimestral,FitZone La Ceiba,156,4,-1,1.35,16,0.4,0.0,0.5065215707471059,Alto
+1338,Carlos Rodríguez,2026-10-31,M,33,App,Anual,FitZone Norte,103,10,0,2.58,4,0.237,0.0,0.1764727556093566,Bajo
+1340,Josué Banegas,2026-10-31,M,29,App,Mensual,FitZone Los Próceres,313,12,-3,3.94,2,0.034,0.091,0.1590535563381664,Bajo
+1341,Edgardo Andino,2026-10-31,M,29,App,Mensual,FitZone Centro,492,1,-1,0.61,17,0.605,0.176,0.433772581187857,Medio
+1342,Nicole Martínez,2026-10-31,F,37,App,Trimestral,FitZone Circunvalación,519,5,-2,1.73,17,0.438,0.0,0.1971087762299271,Bajo
+1344,Juan Mejía,2026-10-31,M,32,App,Anual,FitZone La Ceiba,250,8,-3,2.18,1,0.564,0.0,0.1084024002440758,Bajo
+1345,Óscar Ramírez,2026-10-31,M,26,App,Estudiante,FitZone Centro,519,13,-3,2.76,2,0.385,0.333,0.132507310492187,Bajo
+1347,Ana Castillo,2026-10-31,F,32,App,Anual,FitZone Norte,91,9,-2,1.92,1,0.64,0.0,0.1821645919718627,Bajo
+1350,Lourdes Ortez,2026-10-31,F,27,Recepción,Mensual,FitZone Circunvalación,168,7,0,1.96,1,0.17,0.167,0.5022710226630587,Alto
+1351,Wendy López,2026-10-31,F,19,Recepción,Mensual,FitZone Centro,255,4,-2,1.59,4,0.31,0.222,0.4929305440180409,Medio
+1352,José Zelaya,2026-10-31,M,45,App,Trimestral,FitZone Circunvalación,367,9,0,1.3,7,0.074,0.0,0.2985711054143204,Bajo
+1355,José Andino,2026-10-31,M,31,App,Mensual,FitZone Los Próceres,622,16,-6,3.89,2,0.194,0.238,0.0557414191465741,Bajo
+1357,Óscar Martínez,2026-10-31,M,24,App,Mensual,FitZone Circunvalación,81,6,1,1.38,8,0.5,0.0,0.5905021040824581,Alto
+1359,Daniela Fúnez,2026-10-31,F,30,Recepción,Mensual,FitZone La Ceiba,393,19,5,4.19,3,0.647,0.071,0.0970866333582918,Bajo
+1360,María Ortez,2026-10-31,F,31,App,Anual,FitZone Circunvalación,172,12,-6,3.58,1,0.568,0.0,0.0666111079925789,Bajo
+1361,Andrea Aguilar,2026-10-31,F,23,App,Anual,FitZone La Ceiba,447,21,3,4.02,1,0.759,0.0,0.0192613255123815,Bajo
+1362,Claudia Banegas,2026-10-31,F,42,App,Mensual,FitZone Los Próceres,562,12,6,2.25,4,0.061,0.0,0.1688838874186732,Bajo
+1363,Luis Zelaya,2026-10-31,M,27,Recepción,Anual,FitZone Centro,467,9,-4,2.37,7,0.367,0.5,0.0981882965306085,Bajo
+1364,Wendy Paz,2026-10-31,F,29,App,Mensual,FitZone La Ceiba,130,11,4,2.85,4,0.434,0.4,0.4155613001338318,Medio
+1366,Andrea Cruz,2026-10-31,F,41,Recepción,Anual,FitZone La Ceiba,631,15,5,2.53,1,0.254,0.0,0.0365209703680264,Bajo
+1368,Óscar Hernández,2026-10-31,M,37,App,Trimestral,FitZone Centro,591,10,-1,2.84,1,0.704,0.0,0.0557475656207935,Bajo
+1369,Ricardo Flores,2026-10-31,M,22,Recepción,Estudiante,FitZone Norte,474,11,7,2.3,4,0.013,0.063,0.2565864620095517,Bajo
+1373,Miguel Rodríguez,2026-10-31,M,35,Recepción,Trimestral,FitZone La Ceiba,309,10,-7,2.51,1,0.378,0.25,0.2041173920133926,Bajo
+1375,Francisco Fúnez,2026-10-31,M,16,Recepción,Trimestral,FitZone Norte,115,6,-4,1.64,4,0.481,0.0,0.4274014996330683,Medio
+1376,Francisco Cálix,2026-10-31,M,24,App,Trimestral,FitZone Circunvalación,140,8,-3,2.35,4,0.638,0.5,0.3488700686527768,Bajo
+1377,Gabriela Rodríguez,2026-10-31,F,29,Web,Trimestral,FitZone Norte,571,14,-2,3.64,2,0.582,0.0,0.0482502627105948,Bajo
+1378,Kevin Ramírez,2026-10-31,M,33,App,Mensual,FitZone Los Próceres,290,15,4,3.14,2,0.7,0.2,0.1912803248672438,Bajo
+1380,Lourdes Ortez,2026-10-31,F,22,App,Anual,FitZone Circunvalación,174,14,-4,3.74,1,0.645,0.0,0.05878378033669,Bajo
+1381,Andrea Ramírez,2026-10-31,F,36,App,Trimestral,FitZone Circunvalación,192,13,0,2.73,1,0.427,0.0,0.2046754357615894,Bajo
+1382,Óscar Aguilar,2026-10-31,M,34,App,Mensual,FitZone Circunvalación,505,3,-5,1.32,7,0.2,0.176,0.3050455644037904,Bajo
+1383,José Castillo,2026-10-31,M,34,App,Trimestral,FitZone Norte,233,10,1,2.37,1,0.443,0.0,0.2240355666195903,Bajo
+1385,Sofía Zelaya,2026-10-31,F,32,Web,Mensual,FitZone Norte,128,13,-8,3.94,1,0.486,0.0,0.2129666212326163,Bajo
+1386,Mario Hernández,2026-10-31,M,25,App,Mensual,FitZone Norte,61,10,2,2.18,4,0.053,0.333,0.5817615449465295,Alto
+1387,Fernando Castillo,2026-10-31,M,49,App,Trimestral,FitZone Norte,465,1,-2,0.44,17,0.379,0.333,0.4301026897988751,Medio
+1389,Lesly Ortez,2026-10-31,F,41,App,Trimestral,FitZone Norte,469,11,3,1.94,3,0.485,0.333,0.1715327297747351,Bajo
+1392,Fernando Cruz,2026-10-31,M,26,Recepción,Mensual,FitZone Norte,392,15,8,2.88,1,0.224,0.143,0.2203370177405144,Bajo
+1394,Fernando Murillo,2026-10-31,M,28,App,Trimestral,FitZone La Ceiba,619,10,-8,2.79,1,0.279,0.143,0.0617129364295423,Bajo
+1396,Lourdes Zelaya,2026-10-31,F,17,App,Anual,FitZone Circunvalación,388,7,-4,2.2,4,0.148,0.0,0.0928454965416605,Bajo
+1397,Edgardo Paz,2026-10-31,M,31,App,Anual,FitZone Los Próceres,329,15,3,3.55,2,0.222,0.0,0.054159981774992,Bajo
+1398,Mario Castillo,2026-10-31,M,25,Recepción,Mensual,FitZone Los Próceres,98,9,-3,2.79,8,0.282,0.0,0.4454677837433373,Medio
+1404,Josué Hernández,2026-10-31,M,31,Web,Anual,FitZone Los Próceres,377,13,6,2.12,1,0.482,0.5,0.1284774017917488,Bajo
+1405,Claudia Cruz,2026-10-31,F,34,App,Mensual,FitZone Centro,227,13,-2,2.78,3,0.089,0.0,0.2839740200790211,Bajo
+1406,María Paz,2026-10-31,F,26,App,Trimestral,FitZone Circunvalación,438,12,5,3.58,2,0.705,0.0,0.0717792423751926,Bajo
+1408,Carlos Cruz,2026-10-31,M,37,App,Anual,FitZone La Ceiba,285,9,5,1.74,1,0.366,0.0,0.1417751933937597,Bajo
+1409,Gabriela Flores,2026-10-31,F,35,App,Mensual,FitZone Centro,130,10,-5,3.07,1,0.316,0.2,0.3228833559790491,Bajo
+1410,Óscar Fúnez,2026-10-31,M,43,Web,Anual,FitZone Norte,257,15,6,2.45,2,0.444,0.0,0.1188771600621378,Bajo
+1411,Lourdes Paz,2026-10-31,F,49,Recepción,Mensual,FitZone Centro,159,9,-2,2.95,5,0.597,0.0,0.3275963215362767,Bajo
+1412,Karla Hernández,2026-10-31,F,24,Web,Trimestral,FitZone Circunvalación,63,6,0,1.44,3,0.692,0.0,0.4848950983081687,Medio
+1413,Alejandra Pineda,2026-10-31,F,54,App,Anual,FitZone Los Próceres,205,20,11,3.04,1,0.337,0.0,0.0927111299544727,Bajo
+1416,Luis Zelaya,2026-10-31,M,31,App,Trimestral,FitZone Circunvalación,146,12,-5,3.6,2,0.267,0.5,0.2286456271353938,Bajo
+1418,Wendy Murillo,2026-10-31,F,32,Recepción,Trimestral,FitZone Circunvalación,469,2,-5,1.19,16,0.138,0.167,0.3587297935428087,Bajo
+1420,Edgardo Cálix,2026-10-31,M,29,Recepción,Trimestral,FitZone Los Próceres,350,9,0,2.0,8,0.26,0.25,0.2974317961018889,Bajo
+1421,Mario Castillo,2026-10-31,M,23,App,Anual,FitZone Circunvalación,194,21,8,3.57,1,0.061,0.0,0.0812691370888752,Bajo
+1423,Alejandra Paz,2026-10-31,F,44,App,Mensual,FitZone Centro,243,10,9,1.56,3,0.296,0.333,0.4945899058150962,Medio
+1427,Wendy Ramírez,2026-10-31,F,16,App,Trimestral,FitZone Centro,186,13,1,3.69,2,0.204,0.0,0.1668035697195421,Bajo
+1430,Héctor Andino,2026-10-31,M,44,App,Mensual,FitZone Norte,132,4,-4,1.43,6,0.63,0.0,0.5024311467661281,Alto
+1431,Paola Paz,2026-10-31,F,27,Web,Anual,FitZone Norte,182,17,7,2.81,1,0.479,0.0,0.1200574308770667,Bajo
+1432,Ana Cruz,2026-10-31,F,37,Recepción,Mensual,FitZone Centro,335,19,11,3.03,2,0.159,0.0,0.226982567243589,Bajo
+1436,Mario Cruz,2026-10-31,M,23,Recepción,Mensual,FitZone Los Próceres,642,9,1,2.53,6,0.091,0.136,0.1516256059369828,Bajo
+1437,José Euceda,2026-10-31,M,30,Web,Mensual,FitZone La Ceiba,195,10,-7,3.73,1,0.548,0.143,0.2185662713545735,Bajo
+1438,Roberto Cálix,2026-10-31,M,24,App,Anual,FitZone Circunvalación,132,4,-6,1.75,4,0.364,0.0,0.2169467975324084,Bajo
+1439,Daniela Sierra,2026-10-31,F,19,Recepción,Mensual,FitZone Los Próceres,607,6,-8,2.16,4,0.283,0.238,0.1662531131002989,Bajo
+1440,Paola Sierra,2026-10-31,F,35,Web,Mensual,FitZone Centro,463,18,3,3.42,1,0.283,0.25,0.1354936732643021,Bajo
+1441,Valeria Pineda,2026-10-31,F,30,App,Mensual,FitZone Circunvalación,217,9,-1,2.58,1,0.075,0.125,0.3457340050732521,Bajo
+1443,Alejandra López,2026-10-31,F,16,Web,Mensual,FitZone Circunvalación,181,12,-6,3.17,1,0.159,0.286,0.3284797937602239,Bajo
+1444,Karla Cálix,2026-10-31,F,30,Web,Mensual,FitZone Los Próceres,84,7,-8,2.33,1,0.571,0.0,0.4210660484211314,Medio
+1445,Andrea Martínez,2026-10-31,F,22,App,Estudiante,FitZone Los Próceres,113,9,0,2.6,7,0.429,0.0,0.40425307921837,Medio
+1446,José Zelaya,2026-10-31,M,21,Web,Mensual,FitZone Los Próceres,86,16,3,3.58,1,0.705,0.0,0.2716038359371376,Bajo
+1447,Jorge Martínez,2026-10-31,M,22,Recepción,Mensual,FitZone Norte,299,4,-5,1.29,13,0.382,0.3,0.5401491171711953,Alto
+1448,Fátima Reyes,2026-10-31,F,29,Recepción,Mensual,FitZone La Ceiba,261,11,8,2.47,1,0.304,0.111,0.3557581134950239,Bajo
+1449,Alejandra Hernández,2026-10-31,F,22,App,Trimestral,FitZone Los Próceres,379,14,5,2.47,1,0.418,0.2,0.1595008859968185,Bajo
+1451,Óscar Castillo,2026-10-31,M,28,App,Mensual,FitZone La Ceiba,598,27,12,3.63,1,0.065,0.15,0.0688535638685046,Bajo
+1452,Josué Hernández,2026-10-31,M,15,Recepción,Anual,FitZone Circunvalación,160,3,-1,1.05,7,0.542,1.0,0.4686685631540768,Medio
+1454,Edgardo Fúnez,2026-10-31,M,29,Web,Mensual,FitZone Centro,148,7,-1,1.8,8,0.5,0.6,0.6149481622901133,Alto
+1455,Ingrid Cálix,2026-10-31,F,42,App,Mensual,FitZone Centro,282,11,1,2.61,4,0.295,0.2,0.2961039782452161,Bajo
+1456,Edgardo Pineda,2026-10-31,M,46,App,Mensual,FitZone La Ceiba,92,7,-4,2.43,9,0.063,0.0,0.4963147347607787,Medio
+1457,Ana Paz,2026-10-31,F,42,App,Mensual,FitZone Circunvalación,131,11,-3,2.62,6,0.469,0.2,0.3839023602895534,Bajo
+1458,Fernando Aguilar,2026-10-31,M,21,Web,Mensual,FitZone Circunvalación,345,5,-2,1.77,12,0.149,0.167,0.4622280041128608,Medio
+1459,Ingrid Mejía,2026-10-31,F,50,Web,Mensual,FitZone Los Próceres,335,7,0,1.46,7,0.614,0.25,0.4229548814885901,Medio
+1460,Allan Reyes,2026-10-31,M,29,Recepción,Mensual,FitZone Norte,193,4,-8,1.99,1,0.909,0.143,0.3649925709447562,Bajo
+1461,José Euceda,2026-10-31,M,55,App,Mensual,FitZone Circunvalación,236,18,10,2.67,1,0.2,0.25,0.3201201856244128,Bajo
+1464,Paola Euceda,2026-10-31,F,32,App,Mensual,FitZone Norte,542,19,3,4.24,3,0.582,0.105,0.0528005729245521,Bajo
+1465,Claudia Zelaya,2026-10-31,F,36,App,Anual,FitZone Centro,563,6,-3,1.94,6,0.635,0.5,0.0715721329550995,Bajo
+1466,José Flores,2026-10-31,M,32,App,Mensual,FitZone Norte,634,1,-2,0.82,9,0.324,0.318,0.3024888938759503,Bajo
+1468,Nicole Hernández,2026-10-31,F,39,Recepción,Anual,FitZone Los Próceres,256,7,1,1.5,2,0.164,0.0,0.2080471325690185,Bajo
+1469,Fernando Cálix,2026-10-31,M,31,App,Anual,FitZone Norte,440,3,-7,1.91,3,0.675,0.5,0.0968362310087837,Bajo
+1470,Roberto Mejía,2026-10-31,M,27,Recepción,Mensual,FitZone Norte,233,16,-6,4.87,1,0.222,0.25,0.1366999479061753,Bajo
+1471,Mario Paz,2026-10-31,M,29,App,Mensual,FitZone Los Próceres,631,12,-5,2.93,2,0.064,0.045,0.0857790610237295,Bajo
+1475,Ingrid Ortez,2026-10-31,F,34,Recepción,Mensual,FitZone Circunvalación,278,14,9,2.44,4,0.742,0.1,0.2997588662436542,Bajo
+1476,Mario Cálix,2026-10-31,M,34,App,Trimestral,FitZone Los Próceres,562,8,-6,2.72,2,0.491,0.0,0.0701741322396027,Bajo
+1477,Alejandra Murillo,2026-10-31,F,27,Recepción,Anual,FitZone Los Próceres,599,6,0,1.41,6,0.14,0.5,0.1207648741732051,Bajo
+1478,Sofía Mejía,2026-10-31,F,43,App,Mensual,FitZone Los Próceres,363,16,1,2.97,3,0.461,0.231,0.1787098138101842,Bajo
+1480,Jorge Euceda,2026-10-31,M,35,Recepción,Mensual,FitZone Norte,240,6,3,0.99,7,0.147,0.125,0.6064608387268503,Alto
+1481,Kevin Flores,2026-10-31,M,33,Recepción,Trimestral,FitZone Norte,424,4,-1,1.22,8,0.351,0.2,0.3266383528686314,Bajo
+1482,Sofía Andino,2026-10-31,F,31,App,Mensual,FitZone Centro,566,11,-1,2.75,2,0.162,0.158,0.1259306736437307,Bajo
+1483,Lesly Cruz,2026-10-31,F,32,Recepción,Anual,FitZone La Ceiba,158,6,-4,2.44,8,0.273,1.0,0.3281821225321707,Bajo
+1484,Fernando Rodríguez,2026-10-31,M,34,Web,Mensual,FitZone La Ceiba,497,10,-2,3.35,1,0.761,0.059,0.1006764168616757,Bajo
+1485,Andrea López,2026-10-31,F,27,Recepción,Trimestral,FitZone Centro,106,5,-1,1.45,4,0.909,0.0,0.4228329898420309,Medio
+1488,José Castillo,2026-10-31,M,22,App,Anual,FitZone Circunvalación,344,11,1,2.1,3,0.359,1.0,0.1738299410323708,Bajo
+1490,Karla Murillo,2026-10-31,F,26,App,Mensual,FitZone Norte,66,8,-2,2.55,7,0.458,0.333,0.499759226396382,Medio
+1491,Lesly Rodríguez,2026-10-31,F,40,Recepción,Mensual,FitZone Los Próceres,623,9,1,1.81,3,0.335,0.19,0.1818475271970734,Bajo
+1493,Edgardo Ortez,2026-10-31,M,26,App,Anual,FitZone La Ceiba,192,9,4,2.19,8,0.183,0.0,0.1937534647311832,Bajo
+1494,Miguel Murillo,2026-10-31,M,30,App,Anual,FitZone La Ceiba,422,21,13,3.12,5,0.596,0.0,0.0448029622804592,Bajo
+1496,Gabriela Martínez,2026-10-31,F,37,Web,Anual,FitZone Circunvalación,299,7,1,1.71,8,0.205,0.0,0.1964750840567359,Bajo
+1497,María Ortez,2026-10-31,F,29,Web,Anual,FitZone Los Próceres,227,9,-3,3.48,2,0.265,0.0,0.0924350106597668,Bajo
+1499,Fátima Sierra,2026-10-31,F,45,Web,Mensual,FitZone Centro,218,11,2,2.5,1,0.205,0.25,0.3996131445131458,Bajo
+1503,Fátima López,2026-10-31,F,24,App,Mensual,FitZone Los Próceres,143,9,-6,2.84,1,0.328,0.0,0.3069908570936971,Bajo
+1504,Miguel Hernández,2026-10-31,M,16,Web,Mensual,FitZone Norte,299,13,-3,3.89,6,0.741,0.1,0.1555070938681441,Bajo
+1505,Andrea Cálix,2026-10-31,F,33,Web,Trimestral,FitZone Los Próceres,325,18,11,3.1,1,0.431,0.0,0.1517587518807272,Bajo
+1507,Paola Hernández,2026-10-31,F,30,Web,Trimestral,FitZone Circunvalación,486,4,1,1.04,8,0.583,0.667,0.3564228657457512,Bajo
+1509,Carlos Cruz,2026-10-31,M,45,App,Trimestral,FitZone Los Próceres,360,6,-2,1.77,2,0.0,0.25,0.2832155223078694,Bajo
+1511,Miguel Flores,2026-10-31,M,24,App,Trimestral,FitZone Centro,517,9,-4,3.21,4,0.532,0.167,0.0761765272275249,Bajo
+1512,Josué Paz,2026-10-31,M,25,App,Mensual,FitZone Circunvalación,531,3,-2,1.42,9,0.88,0.0,0.2124934559763925,Bajo
+1513,Daniela Rodríguez,2026-10-31,F,19,Recepción,Mensual,FitZone Centro,605,10,-11,2.8,4,0.475,0.238,0.1038187808835209,Bajo
+1515,Fátima Cruz,2026-10-31,F,34,Recepción,Mensual,FitZone Los Próceres,611,8,-2,1.97,6,0.215,0.095,0.1843266002471026,Bajo
+1517,Miguel Fúnez,2026-10-31,M,28,App,Mensual,FitZone Circunvalación,596,6,-3,2.5,9,0.178,0.15,0.1605557674596911,Bajo
+1519,Mario Euceda,2026-10-31,M,32,Recepción,Trimestral,FitZone Los Próceres,658,8,0,2.93,1,0.098,0.125,0.0773838637255458,Bajo
+1520,Alejandra Castillo,2026-10-31,F,19,App,Anual,FitZone La Ceiba,548,11,2,3.07,3,0.467,0.0,0.032567990233458,Bajo
+1521,Paola Martínez,2026-10-31,F,40,App,Mensual,FitZone La Ceiba,269,3,-2,0.99,13,0.421,0.111,0.545458128829982,Alto
+1522,Ana Rodríguez,2026-10-31,F,30,App,Mensual,FitZone Centro,371,5,-4,2.02,12,0.234,0.077,0.3385000637120482,Bajo
+1523,Wendy Martínez,2026-10-31,F,20,App,Trimestral,FitZone Los Próceres,655,14,5,3.2,1,0.599,0.0,0.0412515542832789,Bajo
+1525,Nicole Banegas,2026-10-31,F,36,App,Trimestral,FitZone Centro,480,10,1,2.3,2,0.222,0.0,0.1298446963629876,Bajo
+1526,Ricardo Murillo,2026-10-31,M,19,App,Mensual,FitZone La Ceiba,349,10,-1,1.34,1,0.582,0.25,0.3260228468971446,Bajo
+1528,Óscar Flores,2026-10-31,M,38,App,Trimestral,FitZone Centro,491,7,1,2.0,3,0.371,0.167,0.1596951178464397,Bajo
+1532,Valeria Reyes,2026-10-31,F,33,Recepción,Mensual,FitZone Norte,343,6,0,1.63,3,0.35,0.25,0.4045560860099016,Medio
+1536,Mario Murillo,2026-10-31,M,40,Recepción,Mensual,FitZone Circunvalación,510,9,1,2.5,1,0.22,0.176,0.1917797246953701,Bajo
+1537,Luis Paz,2026-10-31,M,30,App,Trimestral,FitZone Centro,343,10,-10,3.14,2,0.058,0.0,0.1251436766137161,Bajo
+1538,Ana Pineda,2026-10-31,F,26,App,Anual,FitZone Los Próceres,615,13,0,2.6,1,0.206,0.0,0.0317231304985293,Bajo
+1539,Kevin Fúnez,2026-10-31,M,29,App,Mensual,FitZone Centro,309,10,-4,2.63,2,0.034,0.182,0.2753829810486445,Bajo
+1540,Gabriela Ortez,2026-10-31,F,36,Recepción,Mensual,FitZone La Ceiba,316,10,4,1.66,4,0.707,0.091,0.3538203445703374,Bajo
+1542,Ricardo Flores,2026-10-31,M,44,App,Anual,FitZone Los Próceres,552,14,3,3.54,1,0.215,0.0,0.0265222617905077,Bajo
+1544,Carlos Ortez,2026-10-31,M,30,Web,Mensual,FitZone Los Próceres,78,14,-2,3.5,3,0.462,0.0,0.3127692387207714,Bajo
+1548,Juan Pineda,2026-10-31,M,30,App,Trimestral,FitZone Centro,406,11,3,2.45,1,0.514,0.0,0.131772487190599,Bajo
+1549,Edgardo Aguilar,2026-10-31,M,34,App,Trimestral,FitZone Norte,606,15,-7,3.52,1,0.105,0.0,0.0419537643809347,Bajo
+1551,Luis Martínez,2026-10-31,M,33,Recepción,Trimestral,FitZone La Ceiba,75,11,4,3.08,2,0.455,0.0,0.3042546532192117,Bajo
+1552,Fátima Andino,2026-10-31,F,24,App,Anual,FitZone Norte,438,11,-3,2.64,1,0.2,0.0,0.0551351169861245,Bajo
+1553,Andrea Sierra,2026-10-31,F,16,App,Estudiante,FitZone Circunvalación,668,11,-3,3.01,1,0.348,0.174,0.0721199696766862,Bajo
+1554,Nicole Ramírez,2026-10-31,F,36,Web,Mensual,FitZone Los Próceres,240,15,2,3.35,2,0.522,0.0,0.2186920122674159,Bajo
+1555,Allan Paz,2026-10-31,M,35,Recepción,Trimestral,FitZone Centro,132,17,0,4.72,1,0.517,0.0,0.1139100218015332,Bajo
+1556,Mario Murillo,2026-10-31,M,30,App,Mensual,FitZone La Ceiba,117,11,-4,3.41,4,0.386,0.0,0.2795822763169114,Bajo
+1560,Edgardo Hernández,2026-10-31,M,37,Recepción,Mensual,FitZone La Ceiba,275,8,2,2.6,2,0.118,0.2,0.3655571778206925,Bajo
+1561,Mario Paz,2026-10-31,M,37,App,Mensual,FitZone Norte,330,14,1,3.27,1,0.474,0.0,0.1529321742002117,Bajo
+1563,Nicole Ramírez,2026-10-31,F,41,Web,Mensual,FitZone Circunvalación,594,18,-2,4.31,1,0.399,0.1,0.049758803693174,Bajo
+1564,Josué Zelaya,2026-10-31,M,43,App,Trimestral,FitZone La Ceiba,630,10,-1,2.5,9,0.684,0.143,0.076937923475495,Bajo
+1571,Karla Reyes,2026-10-31,F,27,App,Mensual,FitZone Los Próceres,130,10,3,1.78,2,0.485,0.0,0.4495333818862678,Medio
+1573,Héctor Banegas,2026-10-31,M,41,Web,Mensual,FitZone Los Próceres,106,8,-3,2.11,4,0.625,0.0,0.4572632155492262,Medio
+1574,Paola Euceda,2026-10-31,F,47,App,Mensual,FitZone Centro,227,15,-5,4.44,2,0.382,0.0,0.1237013345139806,Bajo
+1575,Lesly Zelaya,2026-10-31,F,20,Recepción,Mensual,FitZone Los Próceres,136,10,-8,4.17,1,0.481,0.4,0.2478021671418855,Bajo
+1577,Luis Aguilar,2026-10-31,M,27,Recepción,Mensual,FitZone Circunvalación,192,9,-1,1.93,2,0.415,0.286,0.4629397565091876,Medio
+1578,Luis Ortez,2026-10-31,M,17,Web,Trimestral,FitZone La Ceiba,199,8,-6,2.53,5,0.583,0.0,0.25617204941138,Bajo
+1579,Mario Pineda,2026-10-31,M,47,Web,Anual,FitZone Centro,120,14,2,3.79,1,0.154,0.0,0.1117923497774494,Bajo
+1580,Josué Rodríguez,2026-10-31,M,24,Web,Estudiante,FitZone La Ceiba,468,12,-3,3.26,1,0.743,0.188,0.1154790332405292,Bajo
+1581,Josué Rodríguez,2026-10-31,M,29,App,Anual,FitZone Los Próceres,550,12,-9,3.36,6,0.568,0.5,0.0323614857019794,Bajo
+1582,Lesly Paz,2026-10-31,F,26,Recepción,Estudiante,FitZone La Ceiba,500,7,0,1.93,3,0.275,0.294,0.2657479724795403,Bajo
+1584,Daniela Reyes,2026-10-31,F,38,Recepción,Anual,FitZone Circunvalación,165,6,-2,1.91,1,0.067,1.0,0.366240827506692,Bajo
+1585,Valeria Hernández,2026-10-31,F,28,App,Trimestral,FitZone Circunvalación,285,12,-1,3.49,7,0.162,0.25,0.1768760827047203,Bajo
+1587,Ana Cruz,2026-10-31,F,25,App,Mensual,FitZone Circunvalación,222,15,-1,3.28,2,0.365,0.0,0.2083297372877187,Bajo
+1589,Alejandra Martínez,2026-10-31,F,37,Recepción,Anual,FitZone Centro,442,8,0,2.3,3,0.71,0.0,0.067902438814886,Bajo
+1592,Andrea Rodríguez,2026-10-31,F,34,Recepción,Mensual,FitZone Centro,628,9,-2,2.54,3,0.075,0.095,0.1373780981271316,Bajo
+1594,Gabriela Andino,2026-10-31,F,31,App,Trimestral,FitZone La Ceiba,373,11,0,2.66,2,0.204,0.0,0.1492359706761703,Bajo
+1596,Jorge Ramírez,2026-10-31,M,23,Recepción,Estudiante,FitZone Norte,258,6,-3,2.17,15,0.175,0.111,0.4782017757291781,Medio
+1597,Ricardo Ramírez,2026-10-31,M,28,Recepción,Anual,FitZone Los Próceres,153,2,1,0.55,21,0.333,1.0,0.6622974626017191,Alto
+1598,Juan Paz,2026-10-31,M,46,App,Mensual,FitZone Los Próceres,462,15,1,3.89,1,0.28,0.063,0.0894873540804733,Bajo
+1599,María Castillo,2026-10-31,F,31,Recepción,Mensual,FitZone Centro,277,16,-1,2.91,1,0.252,0.3,0.2695482758246306,Bajo
+1600,Jorge Zelaya,2026-10-31,M,30,Recepción,Mensual,FitZone Centro,83,9,-2,2.78,1,0.091,0.333,0.4968296860420785,Medio
+1601,Miguel Pineda,2026-10-31,M,18,App,Anual,FitZone Centro,468,17,4,3.11,1,0.284,0.0,0.0382886100692077,Bajo
+1602,Ingrid Ramírez,2026-10-31,F,21,App,Anual,FitZone Norte,651,4,-4,1.4,7,0.208,0.0,0.0645200973412047,Bajo
+1604,Miguel Rodríguez,2026-10-31,M,29,App,Mensual,FitZone Norte,499,9,4,2.29,1,0.681,0.118,0.1577326914781754,Bajo
+1606,Juan Andino,2026-10-31,M,44,Recepción,Trimestral,FitZone Circunvalación,229,7,3,1.53,1,0.1,0.0,0.3996217727060386,Bajo
+1607,Jorge Martínez,2026-10-31,M,43,App,Trimestral,FitZone Los Próceres,108,4,-8,1.62,1,0.92,1.0,0.48387904421495,Medio
+1608,Óscar Castillo,2026-10-31,M,27,Web,Trimestral,FitZone Los Próceres,457,6,-6,1.78,4,0.388,0.333,0.2232400653654599,Bajo
+1609,Miguel Reyes,2026-10-31,M,41,App,Mensual,FitZone La Ceiba,199,3,-10,2.22,18,0.476,0.0,0.4367177016124014,Medio
+1610,Lesly López,2026-10-31,F,31,Web,Anual,FitZone Norte,236,2,-4,1.36,1,0.739,0.0,0.1880715285355988,Bajo
+1611,Lesly Rodríguez,2026-10-31,F,16,Web,Mensual,FitZone Norte,145,8,-4,2.66,3,0.4,0.2,0.4143000364413023,Medio
+1612,Carlos Banegas,2026-10-31,M,31,App,Mensual,FitZone Circunvalación,211,10,-1,2.62,7,0.139,0.0,0.350516737310603,Bajo
+1614,Héctor Flores,2026-10-31,M,37,App,Anual,FitZone Norte,554,10,0,1.71,4,0.474,0.5,0.0793459643579875,Bajo
+1615,Mario Euceda,2026-10-31,M,38,Web,Mensual,FitZone La Ceiba,320,7,-2,2.17,1,0.636,0.091,0.2894137954774249,Bajo
+1616,Andrea Paz,2026-10-31,F,24,Recepción,Trimestral,FitZone La Ceiba,220,14,-3,3.47,1,0.495,0.0,0.1478394346099958,Bajo
+1618,Claudia Euceda,2026-10-31,F,23,Recepción,Estudiante,FitZone Centro,113,7,0,1.86,4,0.2,0.5,0.627585652701759,Alto
+1621,Fátima Mejía,2026-10-31,F,27,App,Mensual,FitZone Circunvalación,458,14,1,3.3,5,0.403,0.063,0.1224988555337344,Bajo
+1622,Valeria Pineda,2026-10-31,F,35,App,Mensual,FitZone Circunvalación,391,15,7,2.83,1,0.348,0.0,0.1725588233956052,Bajo
+1623,Valeria Martínez,2026-10-31,F,34,App,Mensual,FitZone Circunvalación,609,4,-8,1.9,2,0.109,0.238,0.1729037950184697,Bajo
+1625,Daniela Andino,2026-10-31,F,30,App,Trimestral,FitZone Norte,236,8,-2,2.76,13,0.323,0.333,0.3057059828223987,Bajo
+1626,Francisco Banegas,2026-10-31,M,27,App,Mensual,FitZone Norte,574,16,-8,3.33,1,0.088,0.05,0.072125349717497,Bajo
+1627,Daniela Ortez,2026-10-31,F,24,Recepción,Mensual,FitZone Centro,117,6,-7,2.75,2,0.174,0.25,0.4502284453773042,Medio
+1628,Francisco Zelaya,2026-10-31,M,40,App,Anual,FitZone Centro,384,10,-5,2.79,6,0.516,0.5,0.0811526268373225,Bajo
+1629,Josué Hernández,2026-10-31,M,26,App,Anual,FitZone La Ceiba,179,15,3,3.28,1,0.286,0.0,0.091641731197307,Bajo
+1632,Andrea Mejía,2026-10-31,F,27,Recepción,Mensual,FitZone La Ceiba,468,10,1,1.91,1,0.0,0.375,0.3073559692616418,Bajo
+1633,Ana Reyes,2026-10-31,F,29,App,Mensual,FitZone Circunvalación,643,25,14,4.19,1,0.595,0.0,0.036013037193306,Bajo
+1634,Daniela Ramírez,2026-10-31,F,35,App,Mensual,FitZone Centro,275,11,-4,2.44,3,0.396,0.2,0.2809162563435609,Bajo
+1635,Edgardo Fúnez,2026-10-31,M,30,Recepción,Trimestral,FitZone Los Próceres,153,9,2,1.51,4,0.182,0.5,0.5403270921834767,Alto
+1636,Lesly Cruz,2026-10-31,F,47,App,Anual,FitZone Los Próceres,568,12,5,3.61,1,0.556,0.0,0.0225238604092348,Bajo
+1638,María Fúnez,2026-10-31,F,31,App,Mensual,FitZone Centro,78,7,-5,2.15,10,0.292,0.0,0.5123417564819667,Alto
+1641,Paola Ortez,2026-10-31,F,34,App,Anual,FitZone Circunvalación,112,20,-1,4.94,1,0.367,0.0,0.044553454092041,Bajo
+1642,José Cálix,2026-10-31,M,37,Recepción,Mensual,FitZone Los Próceres,462,10,2,2.26,1,0.423,0.188,0.2188592247649999,Bajo
+1644,Sofía Castillo,2026-10-31,F,30,Recepción,Trimestral,FitZone Los Próceres,111,15,2,3.91,5,0.855,0.0,0.1694989894662159,Bajo
+1645,Francisco Castillo,2026-10-31,M,19,App,Anual,FitZone Circunvalación,554,16,-7,3.83,3,0.205,0.0,0.0193634868650339,Bajo
+1646,Luis Pineda,2026-10-31,M,30,App,Mensual,FitZone Circunvalación,291,7,-4,1.92,9,0.113,0.3,0.430790222198452,Medio
+1647,Héctor Ramírez,2026-10-31,M,20,Web,Mensual,FitZone Norte,65,6,1,1.18,2,0.818,0.0,0.5894239341312444,Alto
+1648,Josué Sierra,2026-10-31,M,33,App,Mensual,FitZone Centro,83,7,-4,2.28,3,0.148,0.0,0.4692867907215438,Medio
+1649,Mario Martínez,2026-10-31,M,38,App,Mensual,FitZone Centro,405,5,-3,1.19,1,0.42,0.286,0.34422173936881,Bajo
+1650,Jorge Reyes,2026-10-31,M,32,Web,Anual,FitZone La Ceiba,173,8,-2,1.98,11,0.592,1.0,0.3471645365195582,Bajo
+1651,Nicole Cálix,2026-10-31,F,17,Recepción,Mensual,FitZone Circunvalación,80,5,-1,1.23,8,0.0,0.333,0.7419303238576296,Alto
+1653,Andrea Zelaya,2026-10-31,F,30,App,Trimestral,FitZone Circunvalación,389,2,-5,1.46,19,0.84,0.0,0.2742232563893204,Bajo
+1655,Gabriela Murillo,2026-10-31,F,31,Recepción,Trimestral,FitZone Los Próceres,140,9,2,2.05,1,0.049,0.0,0.4042628623946311,Medio
+1656,Fátima Ramírez,2026-10-31,F,17,App,Mensual,FitZone Circunvalación,483,16,8,2.87,2,0.556,0.176,0.1343222514144997,Bajo
+1658,Óscar Ramírez,2026-10-31,M,30,Recepción,Anual,FitZone Norte,305,14,-3,3.44,2,0.233,1.0,0.1194264956386092,Bajo
+1662,Josué Ramírez,2026-10-31,M,39,App,Trimestral,FitZone Los Próceres,520,16,4,2.8,1,0.438,0.167,0.0839504528424723,Bajo
+1663,Óscar Zelaya,2026-10-31,M,29,App,Mensual,FitZone Centro,561,12,-3,2.88,4,0.177,0.053,0.1122286805489111,Bajo
+1664,Alejandra Mejía,2026-10-31,F,33,App,Trimestral,FitZone Circunvalación,360,16,4,3.17,5,0.067,0.0,0.1379374981025392,Bajo
+1665,Sofía Reyes,2026-10-31,F,17,App,Mensual,FitZone Norte,437,12,8,2.29,1,0.594,0.133,0.1952592607059116,Bajo
+1666,María Paz,2026-10-31,F,26,Recepción,Mensual,FitZone Centro,87,7,0,1.29,7,0.438,0.333,0.6727087605420103,Alto
+1667,Edgardo Cruz,2026-10-31,M,31,Recepción,Mensual,FitZone Circunvalación,634,10,2,2.27,2,0.578,0.136,0.1253484630913194,Bajo
+1669,Roberto Flores,2026-10-31,M,24,App,Anual,FitZone La Ceiba,178,11,-3,3.15,3,0.225,0.0,0.1039718206475387,Bajo
+1670,Gabriela Mejía,2026-10-31,F,19,App,Anual,FitZone Centro,648,11,1,2.59,1,0.708,0.5,0.0332041456481586,Bajo
+1673,Juan Hernández,2026-10-31,M,29,Recepción,Trimestral,FitZone La Ceiba,357,6,0,1.24,8,0.238,0.25,0.3893358934528134,Bajo
+1674,Fernando Sierra,2026-10-31,M,31,Recepción,Anual,FitZone La Ceiba,349,2,0,0.88,1,0.136,0.0,0.2194097674711208,Bajo
+1675,Luis Sierra,2026-10-31,M,19,Recepción,Mensual,FitZone Circunvalación,506,13,2,2.46,4,0.556,0.118,0.1645985209230401,Bajo
+1677,Alejandra Ortez,2026-10-31,F,16,Web,Anual,FitZone Circunvalación,68,10,5,1.65,15,0.688,0.0,0.3396352047668345,Bajo
+1678,Miguel Aguilar,2026-10-31,M,25,App,Trimestral,FitZone Centro,141,5,2,1.29,6,0.462,0.0,0.4579292483955886,Medio
+1680,Fátima Flores,2026-10-31,F,30,App,Mensual,FitZone Circunvalación,423,11,-9,3.74,7,0.858,0.0,0.0847556776039013,Bajo
+1683,Claudia Zelaya,2026-10-31,F,48,Recepción,Mensual,FitZone Circunvalación,210,9,4,2.3,3,0.043,0.143,0.4601945379997231,Medio
+1687,Roberto Pineda,2026-10-31,M,32,Recepción,Mensual,FitZone Los Próceres,76,10,-5,3.04,1,0.364,0.0,0.3650105226189343,Bajo
+1689,Paola Martínez,2026-10-31,F,38,Web,Mensual,FitZone Centro,127,10,2,1.98,2,0.528,0.4,0.5307242607334266,Alto
+1691,José Hernández,2026-10-31,M,35,App,Mensual,FitZone La Ceiba,153,12,-3,2.84,1,0.613,0.0,0.2657153411066312,Bajo
+1693,Juan Mejía,2026-10-31,M,40,App,Trimestral,FitZone Norte,243,7,-2,1.53,1,0.208,0.0,0.3196138444648217,Bajo
+1695,Héctor Euceda,2026-10-31,M,28,App,Anual,FitZone Los Próceres,387,12,0,3.51,1,0.67,0.0,0.0366230740061953,Bajo
+1696,Carlos Cálix,2026-10-31,M,18,Recepción,Trimestral,FitZone Los Próceres,385,7,2,2.05,3,0.54,0.0,0.2050604578137112,Bajo
+1703,Ana Hernández,2026-10-31,F,39,App,Trimestral,FitZone Circunvalación,632,9,-5,3.09,5,0.251,0.0,0.0578756822160172,Bajo
+1705,Wendy Castillo,2026-10-31,F,30,Recepción,Anual,FitZone Los Próceres,143,11,-8,2.79,4,0.456,0.0,0.1290484989554821,Bajo
+1706,Edgardo López,2026-10-31,M,38,Recepción,Anual,FitZone Circunvalación,316,2,-1,1.11,5,0.16,0.0,0.2342838797209727,Bajo
+1707,Carlos Fúnez,2026-10-31,M,35,Recepción,Anual,FitZone Los Próceres,466,13,-1,3.64,2,0.285,0.0,0.0367761541233084,Bajo
+1709,Nicole Andino,2026-10-31,F,41,Recepción,Trimestral,FitZone Norte,130,1,-2,1.08,9,0.35,0.5,0.6502563144049955,Alto
+1710,Juan Flores,2026-10-31,M,32,App,Mensual,FitZone La Ceiba,433,10,1,2.39,1,0.662,0.133,0.1733359896016592,Bajo
+1711,Luis López,2026-10-31,M,31,App,Mensual,FitZone Los Próceres,363,8,-4,2.62,2,0.375,0.231,0.2258263773081153,Bajo
+1712,Sofía Reyes,2026-10-31,F,32,Web,Mensual,FitZone Los Próceres,402,7,2,1.83,1,0.467,0.214,0.3151614109952073,Bajo
+1713,Sofía Pineda,2026-10-31,F,41,Web,Mensual,FitZone Los Próceres,565,11,-2,2.99,1,0.237,0.053,0.117073327869426,Bajo
+1715,Alejandra Aguilar,2026-10-31,F,22,Recepción,Mensual,FitZone Centro,572,10,-5,2.57,6,0.671,0.2,0.1303178045216921,Bajo
+1716,Alejandra Euceda,2026-10-31,F,16,Web,Anual,FitZone La Ceiba,274,11,0,2.71,1,0.208,0.0,0.109974871081859,Bajo
+1717,Sofía Paz,2026-10-31,F,29,App,Trimestral,FitZone La Ceiba,373,10,-5,3.49,1,0.323,0.0,0.0936599443298483,Bajo
+1718,Juan Zelaya,2026-10-31,M,43,App,Anual,FitZone Norte,602,10,-6,2.65,13,0.395,0.0,0.0390756177858545,Bajo
+1719,Claudia Banegas,2026-10-31,F,26,Recepción,Mensual,FitZone Circunvalación,113,18,6,4.03,10,0.631,0.0,0.2650349269896297,Bajo
+1720,José Cálix,2026-10-31,M,24,App,Trimestral,FitZone Circunvalación,227,9,5,1.94,3,0.111,0.333,0.3827634093062285,Bajo
+1722,Edgardo Euceda,2026-10-31,M,33,App,Mensual,FitZone Los Próceres,297,5,1,1.84,2,0.141,0.3,0.4211793130469334,Medio
+1723,Héctor Ramírez,2026-10-31,M,18,App,Estudiante,FitZone La Ceiba,264,11,1,2.52,1,0.411,0.222,0.2894015866183533,Bajo
+1724,Ingrid Pineda,2026-10-31,F,26,App,Mensual,FitZone Centro,323,8,-4,2.04,2,0.649,0.182,0.2670435120984157,Bajo
+1727,Allan Rodríguez,2026-10-31,M,30,Recepción,Mensual,FitZone Circunvalación,185,12,6,2.12,4,0.536,0.143,0.43506441622429,Medio
+1728,Miguel Mejía,2026-10-31,M,44,Recepción,Anual,FitZone Norte,226,7,0,1.39,3,0.511,0.0,0.2050015031054273,Bajo
+1729,Paola Cruz,2026-10-31,F,30,App,Mensual,FitZone Circunvalación,436,17,3,4.01,1,0.016,0.133,0.1071752561653139,Bajo
+1732,José Euceda,2026-10-31,M,35,App,Mensual,FitZone Los Próceres,312,17,8,3.57,1,0.704,0.182,0.1509029014118578,Bajo
+1733,Josué Reyes,2026-10-31,M,22,Recepción,Trimestral,FitZone Norte,533,4,-4,1.96,6,0.342,0.333,0.1915773550151433,Bajo
+1734,Ricardo Castillo,2026-10-31,M,33,Recepción,Trimestral,FitZone Los Próceres,194,8,3,1.8,2,0.0,0.333,0.4663773150827243,Medio
+1737,Josué López,2026-10-31,M,26,App,Mensual,FitZone Los Próceres,74,11,1,3.22,2,0.206,0.333,0.4112002178267539,Medio
+1742,Lesly Reyes,2026-10-31,F,43,Recepción,Mensual,FitZone Centro,273,8,1,2.54,7,0.071,0.1,0.3906279801904898,Bajo
+1743,Juan López,2026-10-31,M,33,App,Mensual,FitZone Centro,83,14,2,3.29,1,0.308,0.0,0.3130852986063338,Bajo
+1744,Karla Paz,2026-10-31,F,24,Recepción,Anual,FitZone Norte,662,10,-7,3.17,1,0.583,0.0,0.0193212357701011,Bajo
+1746,Francisco Paz,2026-10-31,M,27,Recepción,Mensual,FitZone Centro,77,6,-1,1.82,8,0.35,0.0,0.5917576949235113,Alto
+1747,Miguel Martínez,2026-10-31,M,35,Recepción,Mensual,FitZone Los Próceres,637,6,-2,2.76,2,0.478,0.136,0.1099777803358488,Bajo
+1748,Paola Sierra,2026-10-31,F,41,App,Trimestral,FitZone Centro,357,6,-7,2.16,3,0.3,0.0,0.1849052640921727,Bajo
+1749,Francisco Aguilar,2026-10-31,M,26,Recepción,Mensual,FitZone Norte,398,14,7,2.94,4,0.299,0.214,0.2293112420592301,Bajo
+1752,Héctor López,2026-10-31,M,31,App,Mensual,FitZone Los Próceres,273,2,-6,1.23,24,0.313,0.1,0.5883996371106346,Alto
+1753,Héctor Aguilar,2026-10-31,M,27,Recepción,Mensual,FitZone Circunvalación,171,11,-1,3.48,4,0.082,0.167,0.3353965287939978,Bajo
+1756,Juan Aguilar,2026-10-31,M,28,App,Mensual,FitZone Los Próceres,464,16,-2,3.15,2,0.029,0.25,0.1422158561558757,Bajo
+1758,Allan Reyes,2026-10-31,M,38,App,Trimestral,FitZone Centro,290,6,-5,2.05,5,0.259,0.25,0.2835827404240474,Bajo
+1759,Ricardo Banegas,2026-10-31,M,45,Recepción,Anual,FitZone Centro,248,11,8,1.89,3,0.463,0.0,0.1702032708299125,Bajo
+1763,Carlos Banegas,2026-10-31,M,24,App,Mensual,FitZone La Ceiba,465,7,-8,3.3,9,0.297,0.125,0.1452652668434464,Bajo
+1764,Paola Flores,2026-10-31,F,41,Recepción,Mensual,FitZone Centro,365,8,0,1.76,3,0.13,0.231,0.3838713990229495,Bajo
+1766,Edgardo Reyes,2026-10-31,M,23,Recepción,Trimestral,FitZone Los Próceres,159,9,-3,2.38,1,0.222,0.0,0.3135728187831647,Bajo
+1768,Miguel Martínez,2026-10-31,M,53,Recepción,Mensual,FitZone Circunvalación,94,6,-10,3.13,2,0.452,0.5,0.4198335723906975,Medio
+1769,Lesly Flores,2026-10-31,F,26,Recepción,Anual,FitZone Circunvalación,159,9,-2,2.25,4,0.078,0.0,0.2042568622486707,Bajo
+1770,Kevin Mejía,2026-10-31,M,26,App,Trimestral,FitZone Los Próceres,390,8,6,1.11,3,0.387,0.2,0.3019157787358354,Bajo
+1771,Andrea Paz,2026-10-31,F,33,App,Mensual,FitZone La Ceiba,223,7,-1,1.85,10,0.424,0.0,0.4267903960472582,Medio
+1772,Carlos Rodríguez,2026-10-31,M,31,Recepción,Trimestral,FitZone Los Próceres,218,10,3,2.06,5,0.25,0.0,0.3414988946487834,Bajo
+1775,Mario Pineda,2026-10-31,M,36,App,Trimestral,FitZone Los Próceres,169,5,3,0.75,5,0.222,0.5,0.606152007268009,Alto
+1777,Ricardo Ortez,2026-10-31,M,52,Web,Mensual,FitZone La Ceiba,166,3,0,0.72,13,0.647,0.167,0.6872980977879354,Alto
+1780,Wendy Fúnez,2026-10-31,F,44,App,Trimestral,FitZone Centro,112,1,-9,2.06,13,0.485,0.0,0.4154462763734538,Medio
+1782,Óscar Reyes,2026-10-31,M,35,Recepción,Mensual,FitZone La Ceiba,344,9,-5,3.09,8,0.724,0.0,0.1907299204612308,Bajo
+1783,María Martínez,2026-10-31,F,22,Recepción,Mensual,FitZone Circunvalación,88,11,2,3.02,5,0.211,0.667,0.5393459308713331,Alto
+1786,Kevin Rodríguez,2026-10-31,M,20,App,Anual,FitZone Centro,346,7,-2,2.02,2,0.02,1.0,0.2085512867598941,Bajo
+1788,Juan Hernández,2026-10-31,M,31,Recepción,Mensual,FitZone La Ceiba,405,14,-8,3.92,1,0.335,0.0,0.0992266642716703,Bajo
+1789,Jorge Rodríguez,2026-10-31,M,26,Recepción,Anual,FitZone Los Próceres,102,10,-3,3.02,2,0.5,0.0,0.1383274191500423,Bajo
+1790,Allan Mejía,2026-10-31,M,38,Recepción,Anual,FitZone Centro,162,2,-3,1.17,19,0.593,1.0,0.5254019364652992,Alto
+1791,Ingrid Aguilar,2026-10-31,F,33,App,Mensual,FitZone Los Próceres,454,12,4,1.77,2,0.765,0.188,0.2076555860185435,Bajo
+1792,María Flores,2026-10-31,F,25,App,Mensual,FitZone Norte,431,4,-4,2.19,6,0.348,0.067,0.2406799938266348,Bajo
+1794,Sofía Cálix,2026-10-31,F,30,Recepción,Anual,FitZone Circunvalación,539,7,-7,2.45,2,0.286,0.0,0.0506586272713386,Bajo
+1795,Ingrid Rodríguez,2026-10-31,F,39,Recepción,Mensual,FitZone Centro,470,12,-5,3.6,1,0.161,0.188,0.1240564670078469,Bajo
+1796,Josué Ramírez,2026-10-31,M,28,Recepción,Trimestral,FitZone Circunvalación,226,16,2,3.53,1,0.333,0.0,0.1578315604623178,Bajo
+1801,Carlos Castillo,2026-10-31,M,22,Recepción,Mensual,FitZone La Ceiba,359,8,1,1.4,1,0.167,0.167,0.4041022329600837,Medio
+1804,Josué Martínez,2026-10-31,M,31,Recepción,Mensual,FitZone Los Próceres,565,14,-1,2.78,1,0.161,0.0,0.1181496899478462,Bajo
+1805,Nicole Euceda,2026-10-31,F,29,App,Mensual,FitZone Circunvalación,211,6,4,0.73,2,0.909,0.25,0.5187512930081289,Alto
+1807,Carlos Fúnez,2026-10-31,M,26,Recepción,Trimestral,FitZone Norte,133,4,-2,1.42,1,0.296,0.0,0.4627148827970422,Medio
+1811,Juan Aguilar,2026-10-31,M,35,Recepción,Anual,FitZone Circunvalación,360,7,2,1.81,10,0.118,0.0,0.1726856811592271,Bajo
+1813,Nicole Fúnez,2026-10-31,F,34,App,Mensual,FitZone Norte,296,11,-1,2.2,1,0.785,0.1,0.2376423761913794,Bajo
+1814,Kevin Cruz,2026-10-31,M,23,App,Mensual,FitZone Los Próceres,182,11,2,2.5,1,0.6,0.143,0.3238386004506496,Bajo
+1816,Wendy Aguilar,2026-10-31,F,17,App,Estudiante,FitZone Circunvalación,328,10,-1,2.35,3,0.127,0.182,0.2938905515939444,Bajo
+1817,Mario Cálix,2026-10-31,M,40,Recepción,Anual,FitZone Centro,368,7,4,1.05,5,0.182,0.0,0.2006476450231402,Bajo
+1818,Carlos Zelaya,2026-10-31,M,24,App,Mensual,FitZone Norte,78,13,2,2.69,3,0.167,0.0,0.4142378689018893,Medio
+1820,Wendy Zelaya,2026-10-31,F,30,App,Mensual,FitZone Los Próceres,294,22,7,4.02,6,0.296,0.1,0.1500957179173088,Bajo
+1821,Fernando Paz,2026-10-31,M,32,Recepción,Mensual,FitZone Circunvalación,446,11,2,1.9,1,0.504,0.0,0.2224154143318659,Bajo
+1823,Ana Martínez,2026-10-31,F,26,App,Anual,FitZone La Ceiba,258,9,-3,2.88,6,0.802,0.0,0.0786200986522896,Bajo
+1824,Wendy Euceda,2026-10-31,F,35,Recepción,Trimestral,FitZone Norte,432,7,-8,2.63,9,0.432,0.2,0.1663424725671547,Bajo
+1825,Juan Paz,2026-10-31,M,20,App,Mensual,FitZone Los Próceres,393,7,-6,2.71,6,0.191,0.286,0.2413262758599564,Bajo
+1826,Lesly Euceda,2026-10-31,F,32,App,Trimestral,FitZone Los Próceres,243,14,6,3.34,2,0.578,0.333,0.1764181697870457,Bajo
+1827,Juan Ortez,2026-10-31,M,26,Web,Mensual,FitZone Los Próceres,498,4,-3,1.91,6,0.574,0.176,0.2507236100230769,Bajo
+1828,María Banegas,2026-10-31,F,39,App,Mensual,FitZone La Ceiba,447,6,2,1.68,6,0.598,0.067,0.2610600995302421,Bajo
+1829,Allan Pineda,2026-10-31,M,45,Recepción,Anual,FitZone Circunvalación,246,5,0,1.54,13,0.426,0.0,0.2456235446562308,Bajo
+1830,Fátima Sierra,2026-10-31,F,35,App,Mensual,FitZone Centro,305,2,-6,1.45,23,0.27,0.273,0.5652056495726113,Alto
+1833,Luis Cruz,2026-10-31,M,22,App,Estudiante,FitZone Circunvalación,245,7,-5,2.66,2,0.161,0.0,0.2891591150926133,Bajo
+1835,Juan Hernández,2026-10-31,M,30,App,Anual,FitZone Los Próceres,640,3,0,0.84,5,0.195,0.0,0.0886665520020877,Bajo
+1837,Claudia Castillo,2026-10-31,F,21,Recepción,Mensual,FitZone Circunvalación,168,18,9,3.46,1,0.735,0.333,0.276032359867994,Bajo
+1839,Josué Sierra,2026-10-31,M,28,App,Trimestral,FitZone Circunvalación,465,12,4,3.13,1,0.221,0.0,0.0955494586582228,Bajo
+1841,Óscar Mejía,2026-10-31,M,36,Recepción,Mensual,FitZone Centro,361,12,2,3.59,5,0.292,0.0,0.17726492987893,Bajo
+1842,Gabriela Pineda,2026-10-31,F,40,Recepción,Mensual,FitZone Centro,347,9,3,2.0,2,0.323,0.083,0.3284235187374871,Bajo
+1843,Alejandra Pineda,2026-10-31,F,34,App,Trimestral,FitZone Circunvalación,662,11,5,1.74,1,0.376,0.125,0.0966303153359646,Bajo
+1844,Fernando Pineda,2026-10-31,M,17,Recepción,Mensual,FitZone La Ceiba,591,9,-4,2.05,2,0.295,0.15,0.1634251695119603,Bajo
+1845,Ricardo Ramírez,2026-10-31,M,43,App,Mensual,FitZone Los Próceres,573,16,4,3.49,5,0.042,0.3,0.1096969595247519,Bajo
+1846,Paola Paz,2026-10-31,F,38,App,Anual,FitZone Centro,85,7,-2,1.73,1,0.0,0.0,0.2657771555599268,Bajo
+1847,Ricardo Mejía,2026-10-31,M,23,App,Estudiante,FitZone Los Próceres,107,15,-3,3.73,1,0.456,0.25,0.2495628248451736,Bajo
+1848,Lesly Flores,2026-10-31,F,30,Recepción,Mensual,FitZone Norte,164,8,2,1.79,2,0.333,0.5,0.5692313216453961,Alto
+1849,José Fúnez,2026-10-31,M,31,App,Mensual,FitZone Los Próceres,253,9,-1,3.07,13,0.243,0.333,0.3544806960206177,Bajo
+1850,Francisco Ramírez,2026-10-31,M,48,Recepción,Mensual,FitZone La Ceiba,304,19,5,3.57,1,0.368,0.091,0.1750317051178142,Bajo
+1851,Kevin Rodríguez,2026-10-31,M,20,Recepción,Estudiante,FitZone Los Próceres,165,11,-4,2.93,4,0.478,0.0,0.3108471831080554,Bajo
+1852,Kevin Mejía,2026-10-31,M,37,Web,Mensual,FitZone Los Próceres,183,11,1,2.41,6,0.635,0.143,0.3955799619158877,Bajo
+1853,Héctor Cruz,2026-10-31,M,19,Recepción,Mensual,FitZone Norte,62,8,2,1.58,4,0.143,0.0,0.6295562535838573,Alto
+1854,Jorge Ramírez,2026-10-31,M,39,App,Mensual,FitZone Los Próceres,185,12,4,2.04,1,0.87,0.143,0.3393812218388652,Bajo
+1855,Miguel Paz,2026-10-31,M,35,App,Mensual,FitZone La Ceiba,314,9,5,1.4,10,0.333,0.182,0.4578043997986225,Medio
+1856,Ingrid Pineda,2026-10-31,F,42,Recepción,Mensual,FitZone Norte,228,10,2,2.09,5,0.471,0.5,0.4714950032572922,Medio
+1859,Wendy Murillo,2026-10-31,F,35,App,Trimestral,FitZone Los Próceres,482,12,-2,3.08,2,0.462,0.5,0.1038173661772153,Bajo
+1860,Lesly Rodríguez,2026-10-31,F,22,Web,Trimestral,FitZone La Ceiba,502,15,1,3.46,2,0.258,0.167,0.0862296378563409,Bajo
+1861,Edgardo Cálix,2026-10-31,M,21,Web,Trimestral,FitZone Los Próceres,121,13,6,2.37,1,0.341,1.0,0.5131182613749811,Alto
+1864,María Paz,2026-10-31,F,36,Web,Mensual,FitZone Centro,521,13,-10,4.47,2,0.387,0.0,0.0558079509290739,Bajo
+1866,Allan Pineda,2026-10-31,M,33,Web,Anual,FitZone Circunvalación,458,6,1,1.54,4,0.495,0.5,0.1468385007299493,Bajo
+1867,Óscar Andino,2026-10-31,M,25,Recepción,Mensual,FitZone Centro,135,8,-8,3.32,3,0.016,0.2,0.3740090765285281,Bajo
+1869,Juan Cruz,2026-10-31,M,53,App,Anual,FitZone Los Próceres,557,6,0,2.59,1,0.267,0.0,0.0446898760471948,Bajo
+1870,Héctor López,2026-10-31,M,16,Recepción,Mensual,FitZone La Ceiba,126,8,-5,2.72,2,0.327,0.2,0.4148877821400757,Medio
+1871,Fernando López,2026-10-31,M,33,Recepción,Anual,FitZone Norte,598,5,-4,1.85,4,0.127,0.5,0.0930883395113936,Bajo
+1872,Héctor Martínez,2026-10-31,M,41,App,Anual,FitZone Norte,338,17,2,3.85,1,0.161,0.0,0.0433627312819116,Bajo
+1873,Daniela Murillo,2026-10-31,F,28,App,Anual,FitZone Centro,92,9,-6,3.04,2,0.025,1.0,0.2555173238862599,Bajo
+1874,Héctor Fúnez,2026-10-31,M,21,App,Anual,FitZone Los Próceres,89,6,3,0.87,2,0.091,1.0,0.5333863162003607,Alto
+1876,Claudia Ortez,2026-10-31,F,35,Web,Mensual,FitZone Norte,325,11,-2,2.65,3,0.154,0.182,0.2939110518830258,Bajo
+1877,Luis Pineda,2026-10-31,M,23,App,Mensual,FitZone Centro,244,8,0,2.38,5,0.807,0.333,0.3278856912141436,Bajo
+1879,Fernando Mejía,2026-10-31,M,33,Recepción,Anual,FitZone La Ceiba,216,16,3,3.69,1,0.728,0.0,0.0627543368815843,Bajo
+1880,Kevin Murillo,2026-10-31,M,39,App,Trimestral,FitZone Norte,162,15,4,2.51,3,0.241,0.0,0.2717387110050464,Bajo
+1881,Miguel Martínez,2026-10-31,M,36,Recepción,Trimestral,FitZone Los Próceres,113,6,-1,1.3,1,0.381,0.5,0.5575028396924057,Alto
+1882,Edgardo Cruz,2026-10-31,M,55,App,Mensual,FitZone Centro,266,6,-12,3.29,2,0.688,0.0,0.1650898318034875,Bajo
+1884,Andrea Aguilar,2026-10-31,F,49,App,Mensual,FitZone La Ceiba,412,8,-2,1.87,3,0.364,0.071,0.2502841041440161,Bajo
+1887,Paola Cruz,2026-10-31,F,35,Recepción,Trimestral,FitZone Los Próceres,215,15,0,3.94,4,0.174,0.0,0.1583534170603369,Bajo
+1888,Mario Andino,2026-10-31,M,31,App,Mensual,FitZone Centro,383,11,6,2.16,1,0.72,0.077,0.2159531204475698,Bajo
+1889,Lourdes Sierra,2026-10-31,F,29,Recepción,Mensual,FitZone Norte,390,15,5,2.39,1,0.496,0.154,0.2269914799858705,Bajo
+1890,Miguel Hernández,2026-10-31,M,38,App,Mensual,FitZone Circunvalación,181,11,-2,2.86,1,0.189,0.0,0.297850786312153,Bajo
+1893,Edgardo Cruz,2026-10-31,M,29,Web,Mensual,FitZone Circunvalación,141,14,0,3.43,2,0.145,0.2,0.3406911530920683,Bajo
+1895,Nicole Banegas,2026-10-31,F,30,Web,Mensual,FitZone Circunvalación,536,8,-1,3.3,4,0.285,0.111,0.133922257541468,Bajo
+1896,Carlos Rodríguez,2026-10-31,M,18,App,Mensual,FitZone Circunvalación,84,20,10,3.67,2,0.068,0.0,0.306063947409,Bajo
+1904,Óscar Reyes,2026-10-31,M,42,App,Trimestral,FitZone Norte,155,17,5,3.16,2,0.3,0.5,0.2672077903523526,Bajo
+1905,Francisco Euceda,2026-10-31,M,41,App,Mensual,FitZone Los Próceres,399,15,5,2.67,2,0.349,0.071,0.1844751101341257,Bajo
+1906,José Paz,2026-10-31,M,16,Recepción,Anual,FitZone Centro,149,6,2,0.89,1,0.158,0.0,0.3360864238885187,Bajo
+1907,Roberto Euceda,2026-10-31,M,26,App,Mensual,FitZone Los Próceres,549,11,-3,1.84,3,0.076,0.053,0.1810274459643278,Bajo
+1908,Fátima Cruz,2026-10-31,F,17,App,Estudiante,FitZone Circunvalación,296,11,2,2.55,3,0.333,0.3,0.2986294498859065,Bajo
+1910,Luis Zelaya,2026-10-31,M,17,Recepción,Anual,FitZone Los Próceres,387,15,1,3.69,8,0.078,0.0,0.0590044619514483,Bajo
+1911,Gabriela Sierra,2026-10-31,F,17,Web,Mensual,FitZone Los Próceres,369,3,-3,1.35,19,0.014,0.077,0.5470860484423764,Alto
+1912,María Rodríguez,2026-10-31,F,19,Recepción,Trimestral,FitZone Los Próceres,262,17,11,2.38,3,0.236,0.0,0.2629657583453064,Bajo
+1913,Valeria Hernández,2026-10-31,F,26,Web,Mensual,FitZone Los Próceres,206,15,1,2.51,8,0.068,0.286,0.4467984939178062,Medio
+1914,Fernando Sierra,2026-10-31,M,36,App,Mensual,FitZone Los Próceres,402,12,1,2.96,1,0.571,0.0,0.1405492862084581,Bajo
+1917,Allan Martínez,2026-10-31,M,45,App,Anual,FitZone Norte,332,7,0,1.5,1,0.239,0.0,0.1384855291333813,Bajo
+1920,Ana Cálix,2026-10-31,F,28,App,Mensual,FitZone La Ceiba,99,12,-1,3.54,1,0.5,0.0,0.2585720022303958,Bajo
+1921,Mario Fúnez,2026-10-31,M,30,App,Mensual,FitZone Circunvalación,83,7,-2,1.6,4,0.158,0.0,0.5603456259322802,Alto
+1924,Ricardo Euceda,2026-10-31,M,37,Web,Mensual,FitZone Los Próceres,332,2,-4,1.48,22,0.214,0.167,0.575109717425019,Alto
+1927,Fátima Cruz,2026-10-31,F,31,Recepción,Mensual,FitZone La Ceiba,166,13,-1,3.33,1,0.506,0.0,0.2566529747714128,Bajo
+1929,Roberto Euceda,2026-10-31,M,24,Web,Estudiante,FitZone Circunvalación,349,10,-5,3.29,2,0.232,0.083,0.1952110406418489,Bajo
+1931,Kevin Paz,2026-10-31,M,20,Recepción,Mensual,FitZone Circunvalación,328,11,4,2.52,1,0.322,0.273,0.3061937010741492,Bajo
+1932,José Murillo,2026-10-31,M,36,Recepción,Mensual,FitZone Los Próceres,480,11,7,2.01,4,0.377,0.313,0.2762652683039807,Bajo
+1934,Francisco Aguilar,2026-10-31,M,28,Recepción,Mensual,FitZone Norte,260,10,3,2.07,1,0.156,0.111,0.4004009484763001,Medio
+1936,Lourdes Mejía,2026-10-31,F,17,App,Trimestral,FitZone Los Próceres,521,15,3,3.25,2,0.715,0.0,0.0565505224020409,Bajo
+1938,Alejandra Ortez,2026-10-31,F,21,Recepción,Estudiante,FitZone Circunvalación,111,3,-8,1.2,8,0.579,0.75,0.7033728094993319,Alto
+1939,Allan Sierra,2026-10-31,M,18,App,Anual,FitZone Circunvalación,238,22,5,4.59,1,0.449,0.0,0.0351146260050186,Bajo
+1940,Sofía Ramírez,2026-10-31,F,30,App,Mensual,FitZone La Ceiba,205,15,-2,3.69,1,0.296,0.286,0.2175330213681632,Bajo
+1941,Juan Reyes,2026-10-31,M,36,App,Mensual,FitZone Circunvalación,105,1,-4,0.93,15,0.071,0.0,0.7180077139262234,Alto
+1943,José Fúnez,2026-10-31,M,27,Recepción,Anual,FitZone Norte,404,9,4,1.47,6,0.424,0.0,0.1368125817971167,Bajo
+1945,Gabriela Aguilar,2026-10-31,F,32,App,Mensual,FitZone Los Próceres,83,7,-3,1.6,6,0.368,0.333,0.5975118007251196,Alto
+1946,Fátima Martínez,2026-10-31,F,24,App,Estudiante,FitZone Norte,177,10,1,2.53,4,0.172,0.0,0.3705950982071562,Bajo
+1948,Lesly Murillo,2026-10-31,F,29,App,Mensual,FitZone La Ceiba,399,10,-1,2.61,2,0.215,0.071,0.2023964999979734,Bajo
+1952,Lourdes Martínez,2026-10-31,F,32,Web,Anual,FitZone Centro,361,17,5,3.06,2,0.589,0.0,0.0587586156493457,Bajo
+1953,Daniela Aguilar,2026-10-31,F,16,App,Trimestral,FitZone Circunvalación,76,6,0,1.29,3,0.214,0.0,0.5075917318794627,Alto
+1954,Jorge Martínez,2026-10-31,M,20,App,Estudiante,FitZone Centro,119,10,0,2.35,1,0.55,0.0,0.3666144069324081,Bajo
+1955,Sofía Hernández,2026-10-31,F,17,Web,Mensual,FitZone Circunvalación,365,10,-1,2.97,5,0.6,0.077,0.2053687237413492,Bajo
+1959,Óscar Paz,2026-10-31,M,30,App,Mensual,FitZone Los Próceres,164,11,-1,3.67,2,0.488,0.167,0.2390413423094469,Bajo
+1963,Jorge Ortez,2026-10-31,M,30,App,Trimestral,FitZone Centro,186,14,6,2.94,3,0.167,0.0,0.2391987545492648,Bajo
+1966,Kevin Zelaya,2026-10-31,M,21,App,Trimestral,FitZone Los Próceres,189,7,-1,1.74,6,0.319,0.0,0.3611879251078059,Bajo
+1968,Kevin Mejía,2026-10-31,M,16,App,Estudiante,FitZone Centro,184,12,-3,3.16,2,0.349,0.143,0.2661737010545252,Bajo
+1969,Ana Mejía,2026-10-31,F,17,App,Estudiante,FitZone Centro,625,6,-11,2.91,12,0.346,0.143,0.1085881112278824,Bajo
+1970,Ana Flores,2026-10-31,F,44,Recepción,Trimestral,FitZone Los Próceres,434,4,-8,2.11,18,0.405,0.4,0.286584904542537,Bajo
+1972,Paola Sierra,2026-10-31,F,17,App,Mensual,FitZone Centro,368,20,6,4.24,3,0.202,0.0,0.1045223760994663,Bajo
+1973,Juan Euceda,2026-10-31,M,50,Recepción,Anual,FitZone Centro,325,9,-2,3.75,6,0.517,0.0,0.0594061046401764,Bajo
+1974,Sofía Murillo,2026-10-31,F,25,App,Anual,FitZone Centro,289,9,3,1.67,2,0.058,1.0,0.2764182947082419,Bajo
+1975,Héctor Fúnez,2026-10-31,M,37,App,Mensual,FitZone Circunvalación,373,6,-3,2.21,6,0.11,0.231,0.3174979437254447,Bajo
+1976,Fernando Mejía,2026-10-31,M,27,App,Mensual,FitZone Norte,548,3,-8,2.72,6,0.211,0.158,0.1545946658294471,Bajo
+1977,Paola Cruz,2026-10-31,F,16,Recepción,Mensual,FitZone La Ceiba,171,6,-5,2.42,5,0.644,0.0,0.3723501023006687,Bajo
+1978,Ana Fúnez,2026-10-31,F,30,App,Mensual,FitZone Los Próceres,170,14,6,2.47,2,0.75,0.333,0.3525649216732099,Bajo
+1982,Edgardo Mejía,2026-10-31,M,33,App,Mensual,FitZone Circunvalación,344,14,7,1.83,1,0.767,0.167,0.2622040608339268,Bajo
+1985,Francisco Rodríguez,2026-10-31,M,39,App,Mensual,FitZone La Ceiba,477,9,1,2.0,5,0.213,0.188,0.243466653360701,Bajo
+1986,José Ramírez,2026-10-31,M,35,Recepción,Anual,FitZone Los Próceres,406,6,2,1.4,7,0.222,0.0,0.1617999515944028,Bajo
+1987,Jorge Paz,2026-10-31,M,41,Recepción,Mensual,FitZone Circunvalación,582,14,-4,3.6,3,0.231,0.1,0.0826482252016364,Bajo
+1988,Lourdes Cálix,2026-10-31,F,35,App,Mensual,FitZone Norte,351,15,4,3.17,1,0.522,0.0,0.1503775214046539,Bajo
+1989,Josué Pineda,2026-10-31,M,38,Web,Trimestral,FitZone Circunvalación,541,18,6,3.77,1,0.378,0.0,0.0564084039904417,Bajo
+1990,Gabriela Murillo,2026-10-31,F,18,Web,Mensual,FitZone Circunvalación,139,11,1,2.12,9,0.143,0.4,0.5890340692969397,Alto
+1991,Valeria Ramírez,2026-10-31,F,27,Web,Trimestral,FitZone Circunvalación,226,9,-5,3.04,7,0.602,0.0,0.2060079485885521,Bajo
+1992,Carlos Banegas,2026-10-31,M,28,Recepción,Trimestral,FitZone Los Próceres,588,9,-1,1.86,1,0.295,0.429,0.1539987571680063,Bajo
+1993,Gabriela Reyes,2026-10-31,F,24,Recepción,Mensual,FitZone Circunvalación,473,23,11,4.08,3,0.743,0.0,0.0731330198360121,Bajo
+1994,Valeria Castillo,2026-10-31,F,31,App,Mensual,FitZone La Ceiba,384,14,-1,3.12,1,0.257,0.308,0.1756777881096833,Bajo
+1995,Roberto Andino,2026-10-31,M,23,App,Mensual,FitZone La Ceiba,569,9,-1,2.84,1,0.394,0.053,0.104276475682366,Bajo
+1997,Sofía Banegas,2026-10-31,F,24,App,Estudiante,FitZone Circunvalación,265,16,5,3.62,2,0.409,0.111,0.1823874811437755,Bajo
+1998,Claudia Zelaya,2026-10-31,F,40,App,Mensual,FitZone Circunvalación,451,3,-6,1.35,10,0.506,0.125,0.3135950473942946,Bajo
+1999,Roberto Martínez,2026-10-31,M,20,App,Mensual,FitZone Los Próceres,563,15,-3,3.02,3,0.584,0.263,0.0901913419045843,Bajo
+2000,Karla López,2026-10-31,F,36,App,Mensual,FitZone Centro,104,6,-4,2.22,1,0.515,0.0,0.4058068310110409,Medio

@@ -1,0 +1,10 @@
+# KNIME
+.metadata/
+*.knwf.bak
+# Python
+__pycache__/
+.venv/
+# Sistema
+.DS_Store
+Thumbs.db
+~$*
